@@ -1,6 +1,6 @@
 import fa from '../i18n/fa.js'
 
-import {dec,fmt} from '../core/decimal.js'
+import {dec,fmt,digits} from '../core/decimal.js'
 let locale='fa-IR',calendar='persian',privateMode=false
 export const isPrivate=()=>privateMode
 export function preferences(settings) {
@@ -48,7 +48,8 @@ export const num=(v,suffix='',precision=2,cls='')=>{
   if(privateMode&&v!=null){
     return h('bdi','amount '+cls,'••••')
   }
-  const e=h('bdi','amount '+cls,v==null?'ناموجود':n(v,precision)+(suffix?' '+suffix:''))
+  const e=h('bdi','amount '+cls,v==null?'ناموجود':n(v,precision))
+  if(v!=null&&suffix)e.append(' ',h('span','unit',suffix))
   if(e.textContent.length>=18)e.classList.add('long')
   if(v!=null){e.dataset.value=fmt(v);e.title=fmt(v)}
   return e
@@ -106,13 +107,13 @@ export function select(options,value,change,label) {
 export function field(name,label,value='',kind='text',required=false) {
   const el=Array.isArray(kind)?select(kind,value):h('input')
   if(!Array.isArray(kind)){
-    el.type=kind==='decimal'?'text':kind
+    el.type=kind==='decimal'?(privateMode?'hidden':'text'):kind
     if(kind==='decimal'){el.inputMode='decimal';el.dir='ltr'}
     if(kind==='checkbox')el.checked=!!value
     else el.value=value??''
   }
   el.name=name;el.required=required
-  return h('label','',label,el)
+  return h('label','',label,el,privateMode&&kind==='decimal'?h('bdi','amount','••••'):null)
 }
 export function form(fields,action,submit=fa.t3) {
   const error=h('div','loss wide')
@@ -138,15 +139,26 @@ export function modal(title,...body) {
   const d=document.querySelector('dialog')
   d.replaceChildren(between(h('h2','',title),tool(fa.t5,'close',close)),...body)
   d.setAttribute('aria-label',title)
-  d.onclose=()=>d.replaceChildren()
+  d.onclose=()=>{if(!d.open)d.replaceChildren()}
   if(!d.open)d.showModal()
 }
 export function confirmAction(fn) {
   modal(fa.t6,h('div','actions',button(fa.t7,async()=>{await fn();close()},'loss'),button(fa.t8,close)))
 }
 export function pills(options,value,change) {
-  return h('div','pills',options.map(x=>button(x,()=>change(x),x===value?'active':'flat')))
+  return h('div','pills',options.map(x=>{
+    const b=button(x,()=>{
+      for(const el of b.parentElement.children){
+        el.className=el===b?'active':'flat'
+        el.setAttribute('aria-pressed',String(el===b))
+      }
+      return change(x)
+    },x===value?'active':'flat')
+    b.setAttribute('aria-pressed',String(x===value))
+    return b
+  }))
 }
+export const searchKey=value=>digits(value??'').toLowerCase().replace(/[يى]/g,'ی').replace(/ك/g,'ک').replace(/[\s\u200c\u064b-\u065f]/g,'')
 export function table(heads,rows,message) {
  if(!rows.length)return empty(message)
  let current=0,col=-1,direction=1,filterKey=''
@@ -171,12 +183,15 @@ export function table(heads,rows,message) {
  wrap.append(el)
  const read=(tr,i)=>tr.cells[i]?.querySelector('bdi[data-value]')?.dataset.value??tr.cells[i]?.textContent??''
  function render(){
-   const options=data.filter(r=>!filterKey||r.textContent.toLowerCase().includes(filterKey))
+   const options=data.filter(r=>!filterKey||searchKey(r.textContent).includes(filterKey))
    const total=options.length
    count.textContent=n(String(total))+' مورد'
    blank.hidden=total>0;wrap.hidden=!total
    body.replaceChildren(...options.slice(current*perPage,(current+1)*perPage))
-   el._print=()=>body.replaceChildren(...options)
+   el._print=()=>{
+     wrap.hidden=false;blank.hidden=true
+     body.replaceChildren(...data)
+   }
    el._restore=render
    page.replaceChildren()
    if(total>perPage){
@@ -187,7 +202,7 @@ export function table(heads,rows,message) {
  }
  function reset(){current=0;render()}
  filterBox._setFilter=q=>{
-   const next=(q??'').trim().toLowerCase()
+   const next=searchKey(q)
    if(next===filterKey)return
    filterKey=next;current=0;render()
  }
@@ -210,5 +225,5 @@ export function table(heads,rows,message) {
  return filterBox
 }
 export function bar(value,max=100) {
-  const p=h('progress','amount');p.max=max;p.value=Number(fmt(value));p.setAttribute('aria-label',privateMode?'مخفی':n(value));return p
+  const p=h('progress','amount');p.max=max;p.value=privateMode?0:Number(fmt(value));p.setAttribute('aria-label',privateMode?'مخفی':n(value));return p
 }

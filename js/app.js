@@ -1,20 +1,15 @@
-import {shell,art} from './ui/studio.js'
-import {h,button,field,form,row,stack,between,grid,panel,num,pct,table,when,today,n,toast,modal,close,select,tone,bar,pills,empty,confirmAction} from './ui/dom.js'
-import {classes,units,editor,remove,opts,money,age,dateField,download,names,now} from './ui/financial.js'
-import {dec,fmt,mul,div,sum,digits} from './core/decimal.js'
-import {dateAt,jalali,month,exchange,schedule,xirr,orders,csv,parseCSV} from './core/books.js'
-import {forecast,simulation,goalsAt,radar} from './core/finance.js'
-import {chart,spark} from './ui/chart.js'
-
+import {shell,topbar} from './ui/studio.js'
+import {h,button,stack,panel,today,n,toast,modal,close,preferences,icon,searchKey} from './ui/dom.js'
+import {units,age,now} from './ui/financial.js'
+import {dec,fmt,mul,div} from './core/decimal.js'
 import {home,report,balance,alertsView} from './views/wealth.js'
 import {treasury,goals,opportunities,risk} from './views/planning.js'
-import {accounts,entry,ledger,stocks,loans,budget} from './views/books.js'
+import {accounts,ledger,stocks,loans,budget} from './views/books.js'
 import {settings,sources,activity,wallets} from './views/control.js'
 import {markets,news} from './views/markets.js'
 import {value} from './core/books.js'
 import {sample} from './services/sample.js'
-import {fresh,check,timeseries} from './core/finance.js'
-import {preferences,tool,icon} from './ui/dom.js'
+import {check,timeseries} from './core/finance.js'
 import {openDB,read,write,persist} from './services/db.js'
 
 import {startProfile,commitProfile} from './services/profile.js'
@@ -31,7 +26,6 @@ const routes={
  opportunities:['فرصت‌ها و رادار',opportunities],markets:['بازارها',markets],risk:['آزمایشگاه ریسک',risk],
  goals:['اهداف',goals],report:['گزارش عملکرد',report],news:['اخبار',news],bell:['هشدارها',alertsView],
  sources:['قیمت‌ها و منابع',sources],settings:['تنظیمات',settings]}
-const icons={accounts:'wallet',activity:'arrow',stocks:'markets',loans:'balance',budget:'ledger',treasury:'wallet',opportunities:'search',sources:'refresh'}
 const go=k=>{close();location.hash=k}
 const c={save,replace,toggle,go,refresh,backups,pwa:pwaState,
  saveExt:async fn=>{
@@ -51,12 +45,13 @@ const c={save,replace,toggle,go,refresh,backups,pwa:pwaState,
    render()
  },
  undo:async()=>{
-   if(c.f.demo){if(c.undoState){c.f=c.undoState;c.undoState=null;render()}return}
+   if(c.f.demo){if(c.undoState){await replace(c.undoState);c.undoState=null}return}
    const [before]=c.state.history
    if(before)await replace(before.data)
    else toast('نسخهٔ قبلی وجود ندارد.')
  },extend:async()=>{}}
 function backups(){
+ if(c.f.demo)return toast('نسخه‌های محلی فقط در فضای شخصی در دسترس‌اند.')
  modal('نسخه‌های محلی',stack(c.state.history.map(s=>button(new Date(s.ts).toLocaleString('fa-IR'),async()=>{
   if(c.f.demo)return
   await replace(s.data);close()
@@ -64,9 +59,9 @@ function backups(){
 }
 async function replace(next){
  check(next)
- if(c.f.demo){c.undoState=c.f;c.f=next
-   const {theme,digits}=next.settings
-   try{localStorage.setItem('portfolio-v3-demo-display',JSON.stringify({theme,digits}))}catch{}}
+ if(c.f.demo){c.undoState=c.f;c.demo.f=c.f=next
+   const {theme,digits,unit}=next.settings
+   try{localStorage.setItem('portfolio-v3-demo-display',JSON.stringify({theme,digits,unit}))}catch{}}
  else{
    if(next.demo)throw Error('demo')
    await commitProfile(c,next)
@@ -81,22 +76,35 @@ async function save(fn){
 }
 async function toggle(){
  lock(c)
- if(c.f.demo){c.f=c.state.data;await write(c.db,'mode','private')}
- else {c.f=c.demo.f;await write(c.db,'mode','demo')}
- c.undoState=null;go('home');render()
+ const personal=c.f.demo
+ await write(c.db,'mode',personal?'private':'demo')
+ c.f=personal?c.state.data:c.demo.f
+ c.undoState=null
+ if(location.hash==='#home'||!location.hash)render()
+ else go('home')
+ scrollTo(0,0)
 }
-async function get(path,fallback){
+async function get(path){
  try{
    const r=await fetch('./'+path,{cache:'no-cache',signal:AbortSignal.timeout(10000)})
    if(!r.ok)throw Error()
    return await r.json()
- }catch{return fallback}
+ }catch{return null}
 }
+let requestId=0
 async function refresh(){
- const [market,news,briefing]=await Promise.all([get('data/market.json',c.live?.market),get('data/news.json',[]),get('data/briefing.json',{bullets:[]})])
+ const id=++requestId
+ const [market,news,briefing]=await Promise.all(['market','news','briefing'].map(k=>get('data/'+k+'.json')))
+ if(id!==requestId)return
  const recent=ts=>Date.parse(ts)<=Date.now()&&Date.now()-Date.parse(ts)<=72*3600000
- const filtered=news.filter(n=>recent(n.ts))
- c.live={market:market??{quotes:{},sources:{},history:[]},news:filtered,briefing:{...briefing,bullets:briefing.bullets.filter(b=>filtered.some(n=>n.title===b.text))}}
+ const filtered=(Array.isArray(news)?news:c.live?.news??[]).filter(n=>n&&recent(n.ts)&&Array.isArray(n.assets))
+ const bullets=Array.isArray(briefing?.bullets)?briefing.bullets:c.live?.briefing.bullets??[]
+ const usable=market?.quotes&&market.sources&&Array.isArray(market.history)
+ c.live={
+   market:usable?market:c.live?.market??{quotes:{},sources:{},history:[]},
+   unavailable:!usable,news:filtered,
+   briefing:{...briefing,bullets:bullets.filter(b=>Array.isArray(b?.urls)&&filtered.some(n=>n.title===b.text))}
+ }
  render()
 }
 function compute(){
@@ -111,6 +119,8 @@ function compute(){
  c.chainSymbols=new Set(f.wallets.filter(w=>w.enabled&&w.role!=='watch').flatMap(w=>
    (c.latest(w)?.tokens??[]).filter(t=>!t.hidden&&dec(t.qty)>0n).map(t=>t.symbol.toUpperCase())))
  c.overlap=f.assets.filter(a=>a.start<=today()&&c.chainSymbols.has(a.id))
+ // Apply the selected exchange rate before valuing IRT accounts that track a USD quote.
+ if(f.manual.fx)prices.fx=f.manual.fx.value
  c.walletPrices={...prices}
  const manual=new Map()
  for(const a of f.assets){
@@ -132,7 +142,7 @@ function compute(){
    const label=age(q[id].asOf)
    return q[id].stale&&!label.startsWith('کهنه')?'کهنه · '+label:label
  }
- c.stale=!f.demo&&(!q.fx||Object.values(q).some(v=>v.stale||Date.now()-Date.parse(v.asOf)>129600000))
+ c.stale=!f.demo&&(data.unavailable||!prices.fx||Object.entries(q).some(([id,v])=>!manual.has(id)&&(v.stale||Date.now()-Date.parse(v.asOf)>maxAge)))
  c.market={...data.market,news:data.news,briefing:data.briefing}
  c.history=data.market.history.map(r=>({...r,usdIrt:r.prices.fx,usdtIrt:r.prices.usdtIrt}))
  const clock=Date.now()
@@ -160,35 +170,44 @@ function compute(){
  c.ext=f.demo?(c.demoExt??=demoWorkspace(today())):(c.privateExt??=normalizeWorkspace())
 }
 function menu(){
- const box=stack(),search=h('input')
+ if(document.querySelector('dialog').open)return
+ const box=h('div','menuLinks'),search=h('input')
+ search.type='search'
  search.placeholder='جست‌وجوی بخش‌ها'
- search.oninput=()=>box.replaceChildren(...Object.entries(routes).filter(([,v])=>v[0].includes(search.value)).map(([k,v])=>
-   button(v[0],()=>go(k),'flat',icons[k]??k)))
+ search.setAttribute('aria-label',search.placeholder)
+ search.oninput=()=>{
+   const matches=Object.entries(routes).filter(([,v])=>searchKey(v[0]).includes(searchKey(search.value)))
+   box.replaceChildren(...matches.map(([k,v])=>button(v[0],()=>go(k),'flat',k)))
+   if(!matches.length)box.append(h('p','muted','بخشی با این نام پیدا نشد.'))
+ }
+ search.onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing)box.querySelector('button')?.click()}
  search.oninput();modal('دسترسی سریع',stack(search,box));search.focus()
 }
 function attachScreenFilter(mainEl,viewId){
  if(mainEl.querySelector('input[type=search]'))return
- const hasTable=()=>mainEl.querySelectorAll('.tablebox').length>0
- if(!hasTable()&&viewId!=='risk')return
  const input=h('input');input.type='search'
- input.placeholder='جست‌وجو و فیلتر همهٔ جدول‌های این صفحه'
+ input.placeholder='جست‌وجو در جدول‌های این صفحه'
  input.setAttribute('aria-label',input.placeholder)
  const count=h('small','muted')
- const bar=h('div','screenfilter',input,count)
+ count.setAttribute('aria-live','polite')
+ const bar=h('div','screenfilter',icon('search'),input,count)
  const apply=()=>{
-   const q=input.value
-   const tables=[...mainEl.querySelectorAll('.tablebox')]
-   bar.hidden=!tables.length
-   for(const box of tables)box._setFilter?.(q)
-   count.textContent=q.trim()?n(String(tables.length),0)+' جدول فیلتر شد':''
+   const tables=mainEl.querySelectorAll('.tablebox')
+   bar.hidden=!tables.length&&!input.value
+   for(const box of tables)box._setFilter?.(input.value)
+   const label=input.value.trim()?n(String(tables.length),0)+' جدول فیلتر شد':''
+   if(count.textContent!==label)count.textContent=label
  }
  input.oninput=apply
- const introEl=mainEl.firstElementChild
- if(introEl)introEl.after(bar);else mainEl.prepend(bar)
+ const anchor=viewId==='home'?mainEl.querySelector('.breakdown'):null
+ if(anchor)anchor.before(bar)
+ else mainEl.firstElementChild.after(bar)
  apply()
- if(typeof MutationObserver!=='undefined'){
-   new MutationObserver(()=>{apply()}).observe(mainEl,{childList:true,subtree:true})
- }
+ // Only new or removed tables need the current query. Ignore row, SVG and counter updates.
+ const hasTable=node=>node.nodeType===1&&(node.matches('.tablebox')||node.querySelector('.tablebox'))
+ new MutationObserver(changes=>{
+   if(changes.some(m=>[...m.addedNodes,...m.removedNodes].some(hasTable)))apply()
+ }).observe(mainEl,{childList:true,subtree:true})
 }
 function render(){
  try{
@@ -196,17 +215,18 @@ function render(){
    const id=Object.hasOwn(routes,location.hash.slice(1))?location.hash.slice(1):'home'
    const [title,view]=routes[id],f=c.f
    const {rail,bottom,head:header,intro}=shell(c,id,routes,go,menu,save)
+   document.title=title+' | پرتفوی من'
    const bh=backupHealth(c.backupMeta)
    const hasData=f.accounts.length||f.assets.length||f.entries.length||f.wallets.length
    const backupNotice=!f.demo&&hasData&&bh.overdue?(bh.status==='missing'?
      'یادآوری پشتیبان · هنوز نسخهٔ پشتیبان رمزگذاری‌شده ثبت نشده است (تنظیمات).':
      'یادآوری هفتگی پشتیبان · '+n(String(bh.daysSince),0)+' روز از آخرین پشتیبان رمزگذاری‌شده گذشته است (تنظیمات).'):null
-   const banners=[f.demo?'حالت نمایشی · تمام اعداد فرضی‌اند. برای ثبت اطلاعات خودتان «شروع شخصی» را بزنید.':
-     (c.stale?'قیمت قدیمی یا ناقص · ':'')+'آخرین دریافت '+age(c.market.updated)+' · دفتر و مانده‌های دستی تا '+when(today()),
+   const banners=[!f.demo&&c.live.unavailable?'دریافت قیمت‌ها ممکن نشد. آخرین داده‌های موجود نمایش داده می‌شود.':
+     !f.demo&&c.stale&&!c.oldQuotes.length?'قیمت قدیمی یا ناقص · آخرین دریافت '+age(c.market.updated):null,
      backupNotice,
      !f.demo&&(Object.keys(f.manual).length||f.assets.some(a=>c.status(a.id).startsWith('دستی')))?'قیمت دستی فعال است · جزئیات در حساب‌ها و منابع':null,
      !f.demo&&f.wallets.some(w=>w.enabled&&c.latest(w)&&Date.now()-Date.parse(c.latest(w).ts)>129600000)?'موجودی قدیمی است. کیف را همگام کنید.':null,
-     c.oldQuotes.length?'قیمت کهنه · '+c.oldQuotes.map(k=>k+' '+c.status(k)).join('، '):null,
+     c.oldQuotes.length?'نرخ‌های قدیمی · '+c.oldQuotes.map(k=>({fx:'دلار',usdtIrt:'تتر'}[k]??k)+' '+c.status(k).replace('کهنه · ','')).join('، '):null,
      c.v.accounts.some(a=>a.cash<0n)?'هشدار · ماندهٔ نقد منفی است.':null,
      c.overlap.length?'نماد مشترک در کیف و ثبت دستی؛ هر دو در جمع هستند. اگر یک دارایی‌اند، ثبت تکراری را بررسی کنید · '+c.overlap.map(a=>a.id).join('، '):null,
      c.v.excluded.length?'جمع ناقص · موارد بدون قیمت یا موجودی حذف شده‌اند · '+c.v.excluded.join('، '):null,
@@ -215,7 +235,12 @@ function render(){
      view(c),h('footer','muted','پرتفوی شخصی · داده‌ها در این مرورگر ذخیره می‌شوند.'))
    mainEl.dataset.view=id
    attachScreenFilter(mainEl,id)
-   app.replaceChildren(art('texture'),rail,bottom,h('div','frame',header,banners.filter(Boolean).map(t=>h('div','strip',t)),mainEl))
+   const scroll=app.querySelector('.rail')?.scrollTop??0
+   app.replaceChildren(rail,bottom,h('div','frame',header,id==='home'?null:banners.filter(Boolean).map(t=>h('div','strip',t)),mainEl))
+   rail.scrollTop=scroll
+   const active=rail.querySelector('.current')
+   if(active.offsetTop<scroll||active.offsetTop+active.offsetHeight>scroll+rail.clientHeight)
+     active.scrollIntoView({block:'nearest'})
  }catch(err){
    console.error('Render failed',err.name,err.message)
    app.replaceChildren(panel(12,'نمایش داده‌ها ممکن نشد',button('تلاش دوباره',refresh),button('خانه',()=>go('home')),button('واگرد',c.undo)))
@@ -224,26 +249,36 @@ function render(){
 async function start(){
  try{
    c.db=await openDB()
-   if(!await startProfile(c,render))return
+   if(!await startProfile(c,render)){
+     // The frozen recovery view predates mandatory encrypted downloads.
+     const warning=app.querySelector('p.warn')
+     if(warning)warning.textContent='دادهٔ محلی خوانده نشد. پیش از جایگزینی یک نسخه در مرورگر بایگانی می‌شود. دانلود دادهٔ خام نیاز به رمز دارد.'
+     return
+   }
    c.backupMeta=await read(c.db,'backup-meta')
    c.privateExt=await loadWorkspace(c.db)
    c.demoExt=demoWorkspace(today())
    c.demo=await sample(today())
    c.f=await read(c.db,'mode')==='private'?c.state.data:c.demo.f
    let display;try{display=localStorage.getItem('portfolio-v3-demo-display')}catch{}
-   if(c.f.demo&&display)try{
-     const {theme,digits}=JSON.parse(display)
-     if(['dark','light'].includes(theme))c.f.settings.theme=theme
-     if(['fa','latin'].includes(digits))c.f.settings.digits=digits
+   if(display)try{
+     const {theme,digits,unit}=JSON.parse(display)
+     if(units.some(([k])=>k===unit))c.demo.f.settings.unit=unit
+     if(['dark','light'].includes(theme))c.demo.f.settings.theme=theme
+     if(['fa','latin'].includes(digits))c.demo.f.settings.digits=digits
    }catch{}
    await refresh()
-   setInterval(()=>{if(!c.f.demo&&!document.querySelector('dialog').open&&['','home','sources','news'].includes(location.hash.slice(1)))refresh().catch(()=>{})},900000)
-   window.onhashchange=()=>{render();scrollTo(0,0)}
-   window.onbeforeprint=()=>document.querySelectorAll('table').forEach(t=>t._print?.())
-   window.onafterprint=()=>document.querySelectorAll('table').forEach(t=>t._restore?.())
+   setInterval(()=>{if(!c.f.demo&&!document.querySelector('dialog').open&&!document.querySelector('main input:focus,main input[type=search]:not(:placeholder-shown)')&&['','home','sources','news'].includes(location.hash.slice(1)))refresh().catch(()=>{})},900000)
+   window.onhashchange=()=>{close();render();scrollTo(0,0)}
+   window.onbeforeprint=()=>document.querySelectorAll('.printReport table').forEach(t=>t._print?.())
+   window.onafterprint=()=>document.querySelectorAll('.printReport table').forEach(t=>t._restore?.())
    window.onkeydown=e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();menu()}}
    persist()
-   updates(()=>{if(c.live&&!document.querySelector('dialog')?.open)render()})
+   // Service worker state changes should never reset edits, searches or chart selections.
+   updates(()=>{
+     const header=app.querySelector('.top')
+     if(header)header.replaceWith(topbar(c,go,menu,save))
+   })
    window.addEventListener('pagehide',()=>lock(c))
  }catch{app.replaceChildren(button('تلاش دوباره',start))}
 }

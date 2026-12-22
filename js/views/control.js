@@ -1,5 +1,5 @@
 import {chip} from '../ui/studio.js'
-import {icon} from '../ui/dom.js'
+import {icon,searchKey} from '../ui/dom.js'
 import {h,button,field,form,row,stack,between,grid,panel,num,pct,table,when,today,n,toast,modal,close,select,tone,bar,pills,empty,confirmAction} from '../ui/dom.js'
 import {classes,units,editor,remove,opts,money,age,dateField,download,names,now} from '../ui/financial.js'
 import {dec,fmt,mul,div,sum,digits} from '../core/decimal.js'
@@ -139,14 +139,14 @@ export function wallets(c){
  }
 
  function applyTableFilter(root,w){
-   const q=searchInput.value.trim().toLowerCase()
-   const headerText=[w.name,w.address,chains[w.chain]?.[0]??w.chain].join(' ').toLowerCase()
-   const tokenText=(c.latest(w)?.tokens??[]).map(t=>t.symbol).join(' ').toLowerCase()
+   const q=searchKey(searchInput.value)
+   const headerText=searchKey([w.name,w.address,chains[w.chain]?.[0]??w.chain].join(' '))
+   const tokenText=searchKey((c.latest(w)?.tokens??[]).map(t=>t.symbol).join(' '))
    const tableQuery=q&&headerText.includes(q)&&!tokenText.includes(q)?'':q
    for(const box of root.querySelectorAll('.tablebox'))box._setFilter?.(tableQuery)
  }
  function renderList(){
-   const q=searchInput.value.trim().toLowerCase()
+   const q=searchKey(searchInput.value)
    const role=roleFilter.value,chain=chainFilter.value
    const filtered=c.f.wallets.filter(w=>{
      if(role&&w.role!==role)return false
@@ -155,7 +155,7 @@ export function wallets(c){
      const s=c.latest(w),prev=c.f.snaps.filter(a=>a.walletId===w.id).at(-2)
      const tokens=(s?.tokens??[]).map(t=>t.symbol).join(' ')
      const chg=prev?changes(prev,s).map(a=>a.id).join(' '):''
-     return [w.name,w.address,chains[w.chain]?.[0]??w.chain,tokens,chg].join(' ').toLowerCase().includes(q)
+     return searchKey([w.name,w.address,chains[w.chain]?.[0]??w.chain,tokens,chg].join(' ')).includes(q)
    })
    countLabel.textContent=n(String(filtered.length),0)+' کیف'
    const cards=filtered.map(w=>{const card=buildPanel(w);applyTableFilter(card,w);return card})
@@ -201,7 +201,7 @@ export function activity(c){
      const date=jalali(t.ts)
      return (!v.wallet||t.w.id===v.wallet)&&(!v.chain||t.w.chain===v.chain)&&(!v.asset||t.assetId===v.asset)&&
        (!v.type||t.type===v.type)&&(!v.start||date>=digits(v.start))&&(!v.end||date<=digits(v.end))&&
-       [t.txHash,t.assetId,t.w.name].join(' ').toLowerCase().includes(v.q.toLowerCase())
+       searchKey([t.txHash,t.assetId,t.w.name].join(' ')).includes(searchKey(v.q))
    })
    output.replaceChildren(table(['زمان','کیف','شبکه','نوع','نماد','تعداد','کارمزد','ثبت در دفتر'],list.map(t=>[
      row(when(t.ts),t.ts>(c.f.seen??'')?h('span','gain','تازه'):null),t.w.name,chip(chains[t.w.chain]?.[0]??t.w.chain),row(icon(t.type==='in'?'arrive':t.type==='out'?'depart':'activity'),names[t.type]),chip(t.assetId),num(t.qty,'',12),num(t.fee,'',10),
@@ -230,17 +230,18 @@ export function settings(c){
  const preferences=form([field('digits','اعداد',f.settings.digits,[['fa','فارسی'],['latin','انگلیسی']]),
    field('theme','پوسته',f.settings.theme,[['dark','تیره'],['light','روشن']]),
    field('unit','ارز',f.settings.unit,units)],v=>c.save(d=>Object.assign(d.settings,v)))
- const bh=backupHealth(c.backupMeta)
+ const bh=backupHealth(f.demo?null:c.backupMeta)
  const backupHealthBox=h('div','kpiStrip',
    h('div','kpiCard',h('small','','آخرین پشتیبان رمزگذاری‌شده'),
      h('strong','',bh.encryptedAt?when(bh.encryptedAt)+' ('+age(bh.encryptedAt)+')':'ثبت نشده')),
    h('div','kpiCard',h('small','','وضعیت سلامت هفتگی'),
      h('span','badge '+(bh.status==='ok'?'gain':'warn'),
        bh.status==='ok'?'سالم · کمتر از ۷ روز':bh.status==='due'?'یادآوری هفتگی · '+n(String(bh.daysSince),0)+' روز گذشته':'نیاز به پشتیبان رمزدار')))
- const backup=form([field('password','رمز اختیاری فایل','','password')],async v=>{
-   const payload=v.password?await encrypt(f,v.password):f
+ const backup=form([field('password','رمز الزامی فایل هسته','','password',true)],async(v,el)=>{
+   if(f.demo)throw Error('backup')
+   const payload=await encrypt(f,v.password)
    download('portfolio-v3.json',JSON.stringify(payload))
-   if(v.password&&!f.demo)await c.recordEncryptedBackup()
+   el.reset();await c.recordEncryptedBackup()
  },'دریافت JSON')
  const restore=restoreForm(c,c.replace)
  const testResult=h('div','stack')
@@ -276,25 +277,35 @@ export function settings(c){
    button('وام‌ها',()=>c.go('loans')),button('قیمت‌ها',()=>c.go('sources'))),
    button(f.demo?'خروج از نمونه و شروع شخصی':'نمایش اطلاعات نمونه',c.toggle,'primary'))),
    panel(6,'پشتیبان، سلامت و آزمون بازیابی',stack(backupHealthBox,
-    h('p','warn','بدون رمز، اطلاعات فایل خوانا است. رمز فراموش‌شده بازیابی نمی‌شود.'),
-    backup,f.demo?'برای بازیابی، از نمونه خارج شوید.':restore,
+    h('p','warn','برای انتقال کامل دو فایل رمزدار بگیرید. ابتدا هسته و سپس داده‌های تحلیلی را بازیابی کنید. بازیابی هسته تحلیل‌ها را تغییر نمی‌دهد. تاریخ بالا فقط برای هسته است. رمز فراموش‌شده بازیابی نمی‌شود.'),
+    f.demo?null:backup,f.demo?'برای بازیابی، از نمونه خارج شوید.':restore,
     h('h3','','آزمون بازیابی بدون تغییر داده'),
     h('small','muted','صحت رمز و ساختار فایل پشتیبان را بررسی می‌کند بدون اینکه دادهٔ فعلی را تغییر دهد.'),
     restoreDryRun,testResult,
-    row(button('نسخه‌های خودکار',c.backups),button('دفتر CSV',()=>c.go('ledger'))),
-    button('پشتیبان‌گیری / بازیابی داده‌های تحلیلی (سناریوها و دفترچه)',()=>{
-      const imp=form([field('wsfile','فایل JSON داده‌های تحلیلی','','file',true)],async(v,el)=>{
+    row(f.demo?null:button('نسخه‌های خودکار',c.backups),button('دفتر CSV',()=>c.go('ledger'))),
+    f.demo?null:button('پشتیبان‌گیری / بازیابی داده‌های تحلیلی (سناریوها و دفترچه)',()=>{
+      const save=form([field('wsPassword','رمز جدید تحلیل‌ها (حداقل ۱۲ نویسه و ۵ نویسهٔ متفاوت)','','password',true)],async(v,el)=>{
+        download('portfolio-nextgen-ext.enc.json',await serializeWorkspace(c.ext,v.wsPassword))
+        el.reset()
+      },'دریافت تحلیل‌های رمزدار')
+      const imp=form([field('wsfile','فایل رمزدار تحلیل‌ها','','file',true),field('wsSecret','رمز فایل تحلیل‌ها','','password',true)],async(v,el)=>{
+        const base=c.ext
         try{
-          const parsed=parseWorkspace(await v.wsfile.text())
-          await c.saveExt(ext=>Object.assign(ext,parsed))
-          close();toast('داده‌های تحلیلی بازیابی شد.')
+          const parsed=await parseWorkspace(await v.wsfile.text(),v.wsSecret)
+          if(base!==c.ext||c.f.demo)throw Error('backup')
+          modal('تأیید جایگزینی تحلیل‌ها',stack(
+            h('p','',parsed.scenarios.length+' سناریو و '+parsed.decisions.length+' تصمیم به همراه مفروضات و وضعیت هشدارها جایگزین تحلیل‌های موجود می‌شوند.'),
+            button('تأیید جایگزینی تحلیل‌ها',async()=>{
+              if(base!==c.ext||c.f.demo)throw Error('backup')
+              await c.saveExt(ext=>Object.assign(ext,parsed))
+              close();toast('داده‌های تحلیلی بازیابی شد.')
+            },'primary'),button('انصراف',close)))
         }catch{throw Error('backup')}
         finally{el.reset()}
       },'بازیابی داده‌های تحلیلی')
       modal('داده‌های تحلیلی مستقل (کلید nextgen-ext)',stack(
-        h('small','muted','سناریوهای ذخیره‌شده، مفروضات اختصاصی اهداف، دفترچهٔ تصمیم‌ها و وضعیت اعلان‌ها در کلید مستقل نگهداری می‌شوند تا سازگاری کامل پشتیبان‌های v3 حفظ شود.'),
-        button('دریافت JSON داده‌های تحلیلی',()=>download('portfolio-nextgen-ext.json',serializeWorkspace(c.ext)),'primary'),
-        imp))
+        h('small','muted','این فایل مکمل پشتیبان هسته است و سناریوها، مفروضات، دفترچهٔ تصمیم‌ها و وضعیت اعلان‌ها را نگه می‌دارد.'),
+        save,imp))
     },'flat'))),
    panel(12,'کلید اختیاری شبکه',f.demo?'برای تنظیم کلید از نمونه خارج شوید.':stack(
     h('p','muted','فقط برای سرویس سازگار با X-API-Key و نشانی دقیق ثبت‌شده در کیف. برای باز کردن دوباره، قسمت کلید را خالی بگذارید.'),

@@ -1,3 +1,4 @@
+import {encrypt,validateEnvelope} from '../services/crypto.js'
 import {h,field,form,modal,close,button,confirmAction,num,when,today,toast,select,row} from './dom.js'
 import {gregorian,jalali,exchange} from '../core/books.js'
 import {dec,fmt,digits} from '../core/decimal.js'
@@ -57,7 +58,18 @@ export function editor(c,key,title,spec,r={},prepare=x=>x){
 }
 export const remove=(c,key,id)=>button('حذف',()=>confirmAction(()=>c.save(d=>{d[key]=d[key].filter(x=>x.id!==id)})),'flat loss')
 export function download(name,content){
- const blob=new Blob([content],{type:name.endsWith('csv')?'text/csv;charset=utf-8':'application/json'})
+ if(name==='portfolio-raw.json'||name.endsWith('.csv')||name.endsWith('.txt')){
+   const value=name==='portfolio-raw.json'?JSON.parse(content):{name,content}
+   const prompt=form([field('secret','رمز فایل (حداقل ۱۲ نویسه و ۵ نویسهٔ متفاوت)','','password',true)],async(v,el)=>{
+     const encrypted=await encrypt(value,v.secret)
+     download(name+'.enc.json',JSON.stringify(encrypted))
+     el.reset();close()
+   },'ذخیرهٔ رمزدار')
+   modal('رمزگذاری فایل',prompt)
+   return
+ }
+ validateEnvelope(JSON.parse(content))
+ const blob=new Blob([content],{type:'application/json'})
  const a=h('a');a.href=URL.createObjectURL(blob);a.download=name;a.click()
  setTimeout(()=>URL.revokeObjectURL(a.href),30000)
 }

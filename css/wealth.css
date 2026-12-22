@@ -79,13 +79,17 @@ tbody tr:hover td{background:color-mix(in srgb,var(--accent) 6%,var(--raised))}
 }
 @media(max-width:780px){
  .grid>.panel{grid-column:span 12}
- .herotext{grid-template-columns:minmax(0,1fr);gap:14px}
- .heroSide{justify-items:start}
- .distribution{grid-template-columns:1fr 2fr;align-items:center}
- .heroArt{object-position:25% center}
- .hero:after{background:linear-gradient(90deg,#0c121d26 0%,#0c121db3 38%,#0c121d 78%)}
- .top{padding:8px 14px}
+ .distribution{grid-template-columns:minmax(0,1fr) minmax(0,2fr);align-items:center}
+ .top{padding:8px 14px;min-height:60px;gap:4px}
+ .top .searchbtn{width:38px;padding:7px;justify-content:center}
+ .searchbtn span{display:none}
+ .mode{gap:10px}
+ .herotext{padding:18px;gap:14px}
+ .metric{padding-inline:15px}
+ .metric bdi{font-size:.95rem}
  main{padding-inline:14px}
+ .hero:after{background:linear-gradient(90deg,transparent 8%,#02192744 18%,#021927f2 50%)}
+ .heroArt{width:100%}
  .sectionhead{align-items:flex-start}
  .panel>.row>.amount,.between>.amount{max-width:100%}
  .wrap{max-height:none;overflow:visible;border:0;border-radius:0}
@@ -97,49 +101,69 @@ tbody tr:hover td{background:color-mix(in srgb,var(--accent) 6%,var(--raised))}
  .tablebox:not(:has(.warm,.cold)) td:last-child{border:0}
  td>.row{flex-wrap:wrap}
  .tablebox:has(.warm,.cold) .wrap{overflow:auto;border:1px solid var(--line);border-radius:var(--radius-sm)}
- .toolbar input{flex:1}
+ .toolbar input{flex:1;min-width:min(160px,100%)}
  .toolbar select{max-width:46%}
  .toolbar small{display:none}
  .top .desktop,.top kbd{display:none}
 }
 @media(max-width:600px){
- html{scrollbar-gutter:auto}
  .desktop,.top .searchbtn{display:none}
- .top{min-height:56px;padding:calc(6px + env(safe-area-inset-top)) 10px 6px;gap:4px}
+ .top{padding:calc(6px + env(safe-area-inset-top)) 12px 6px;gap:3px}
+ .top .flat{padding:6px;min-width:35px}
+ .top select{padding-inline:8px 27px}
  .top .spacer{display:none}
- .top button,.top select{padding-inline:8px;min-height:40px}
- .top select{padding-left:28px}
- .switcher{margin-inline-start:auto}
- .date{font-size:.76rem;padding:4px 8px}
- .welcome,.sectionhead{margin-bottom:12px;padding-bottom:10px}
- .welcome p{display:none}
+ .mode{margin-inline-start:auto;gap:1px;flex-direction:column;padding:0;border:0}
+ .mode .switcher{font-size:.78rem;min-height:30px;padding:2px 9px}
+ .demoLabel{font-size:.67rem;gap:5px}
+ .demoLabel:before{width:4px;height:4px}
+ .offline{font-size:.7rem}
+ .titleBlock{align-items:start;flex-direction:column;gap:3px}
+ .date{font-size:.74rem;gap:4px;padding:0;border:0}
+ .date .icon{height:14px;width:14px}
+ .welcome,.sectionhead{margin-bottom:14px}
  h1{font-size:1.2rem}
- h2{font-size:.94rem}
- main{padding-top:12px;padding-inline:10px}
- .grid{gap:12px}
- .panel{padding:13px 14px;border-radius:10px}
- .hero{padding:0;min-height:208px}
- .heroArt{height:100%;width:100%;object-position:14% center}
- .hero:after{background:linear-gradient(90deg,#0c121d22,#0c121dc4 42%,#0c121df5 80%),linear-gradient(0deg,#0c121d 8%,transparent 90%)}
- .herotext{width:100%;padding:16px 14px}
- .big{font-size:clamp(1.25rem,6.4vw,1.85rem)}
- .eyebrow,.herotext>.row,.heroMain>.row{font-size:.82rem}
- .daily{max-width:100%;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 10px;width:fit-content;font-size:.78rem}
- .daily i{display:none}
- .quick{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:6px;width:100%}
- .quick button{padding:6px 4px;font-size:.78rem;min-height:42px;gap:4px}
- .quick .ghost .icon{display:none}
- .quick .ghost:last-child{font-size:.74rem}
- .hero .daily bdi{width:fit-content}
- .distribution{grid-template-columns:minmax(90px,1fr) 1.55fr;gap:6px}
- .allocItem{font-size:.78rem;padding-inline:2px;gap:4px;flex-wrap:wrap}
- .allocItem small{display:none}
- .allocItem bdi{font-size:.78rem}
+ h2{font-size:1rem}
+ main{padding:16px 12px calc(88px + env(safe-area-inset-bottom))}
+ .grid{gap:14px}
+ .panel{padding:15px;border-radius:16px}
+ .hero{padding:0}
+ .heroArt{width:100%;height:100%;object-position:23% center}
+ .hero:after{background:linear-gradient(90deg,transparent 2%,#02192766 28%,#021927ed 60%),linear-gradient(0deg,#021927 0%,#021927d9 25%,transparent 64%)}
+ .herotext{padding:14px 15px 16px;justify-items:stretch;gap:21px}
+ .big{font-size:clamp(1.52rem,7.8vw,2.3rem)}
+ .hero .big:has(.long){font-size:clamp(1.12rem,5.2vw,1.6rem)}
+ .eyebrow{font-size:.8rem;gap:10px}
+ .equivalents{gap:7px;font-size:clamp(.7rem,3.15vw,.85rem)}
+ .walletLink{font-size:.7rem}
+ .daily{justify-content:space-between;gap:10px 4px}
+ .metric{padding:0}
+ .metric small{font-size:.7rem}
+ .metric bdi{font-size:clamp(.75rem,3.28vw,.92rem)}
+ .metric+.metric{border:0}
+ .quick{gap:6px}
+ .quick button{padding:6px 10px;font-size:.8rem;min-height:39px;gap:4px}
+ .quick .reportLink span{display:none}
+ .distribution{grid-template-columns:minmax(0,1fr) 1.55fr;gap:14px}
+ .allocLegend{grid-template-columns:1fr;gap:0}
+ .allocItem,.allocItem bdi{font-size:.8rem}
+ .periods{width:100%;justify-content:space-between}
+ .periods button{flex:1;padding-inline:3px;white-space:nowrap}
+ .periodSummary small{font-size:.72rem}
+ .periodSummary .stack{align-content:space-between}
+ .periodSummary bdi{font-size:.92rem}
+ .trend .readout{font-size:.74rem;padding-inline:0;gap:4px 8px}
+ .trend .keylist{gap:6px}
+ .screenfilter{flex-wrap:wrap}
+ .screenfilter input[type=search]{flex-basis:180px}
+ .screenfilter small{font-size:.72rem}
+ .tablebox td .amount{max-width:100%;overflow-wrap:anywhere;white-space:normal}
+ .decisionTable td{max-width:none}
+ .pills:not(.periods) button{min-height:32px}
  .sectionhead .art{width:42px;height:42px}
  .subnav{flex-wrap:wrap;max-width:100%;gap:4px}
  .subnav button{font-size:.76rem;padding:4px 8px;white-space:nowrap;flex-shrink:0}
  .hero .big:has(.long){font-size:1.1rem}
- .pills button{padding-inline:8px;min-height:32px}
+ .pills button{min-height:32px}
  .panel>form:not(.actions){padding:11px}
  form,dialog form{grid-template-columns:minmax(0,1fr)}
  dialog{margin:auto 0 0;width:100%;max-width:100%;padding:16px 14px calc(20px + env(safe-area-inset-bottom));border-radius:16px 16px 0 0}
@@ -149,12 +173,42 @@ tbody tr:hover td{background:color-mix(in srgb,var(--accent) 6%,var(--raised))}
  .strip{font-size:.74rem;padding:5px 10px}
  .readout{min-height:54px;align-content:center}
 }
+@media(max-width:380px){
+ .top{padding-inline:8px;gap:1px}
+ .top .flat{min-width:33px}
+ .top .icon{width:18px;height:18px}
+ .offline{position:absolute;top:100%;background:var(--surface);padding:0 5px;border-radius:5px}
+ .panel:not(.hero){padding-inline:12px}
+ .herotext{padding-inline:12px}
+ .periods button{font-size:.73rem}
+ .bottom .navlink{font-size:.71rem}
+}
 @keyframes drawer{from{transform:translateY(25%);opacity:.2}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media print{
- .rail,.bottom,.top,.toolbar,.pager,button,footer,.textureArt{display:none!important}
+ .rail,.bottom,.top,.toolbar,.pager,button,footer,.heroArt,.hero:after{display:none!important}
  .frame{margin:0}
+ .hero *{color:black!important}
  .wrap{max-height:none;overflow:visible;border:0}
  body,.panel,th{background:white;color:black}
  .panel{border:0;box-shadow:none}
+}
+
+.priorities .placeholder{display:grid;place-items:center;border-style:dashed}
+@media print{
+ body:has(main[data-view="report"])>:not(#app),
+ #app:has(main[data-view="report"])>:not(.frame),
+ .frame:has(main[data-view="report"])>:not(main),
+ main[data-view="report"]>:not(.grid),
+ main[data-view="report"]>.grid>:not(.printReport),
+ .printReport .tablemeta,.printReport .pager{display:none!important}
+ body:has(.printReport) :is(#app,.frame,main,.grid,.printReport,.stack,.tablebox,.wrap){
+   display:block!important;overflow:visible!important;max-height:none!important;
+   width:auto!important;margin:0!important;padding:0!important;break-before:auto!important
+ }
+ .printReport *{color:#111!important;background:white!important;box-shadow:none!important}
+ .printReport th button{display:inline!important;border:0;padding:0;font:inherit}
+ .printReport table{table-layout:fixed;width:100%!important;min-width:0!important}
+ .printReport :is(td,th,button,bdi){white-space:normal!important;overflow-wrap:anywhere;min-width:0!important;font-size:9pt;padding:3px}
+ .printReport tr{break-inside:avoid}
 }

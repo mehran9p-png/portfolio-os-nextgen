@@ -1,6 +1,6 @@
 import {dec,fmt,mul,div,sum} from '../core/decimal.js'
 import {dateAt,exchange} from '../core/books.js'
-import {drift} from '../core/plan.js'
+import {drift,allocate} from '../core/plan.js'
 import {backupHealth,dailyBreakdown,monthlyBreakdown,riskSummary,freshnessSummary} from './analytics.js'
 import {runScenarioStress} from './scenarios.js'
 import {evaluateAllGoals,goalSlippageLabel} from './goals.js'
@@ -306,7 +306,7 @@ export function evaluateSmartAlerts(c,ext=null,nowMs=Date.now()){
 
  // Rule 2: Allocation & concentration risk
  const stopNum=toNum(dec(String(f.params?.stop??'20')))
- for(const item of exp.daily.overConcentrated.slice(0,3)){
+ for(const item of exp.daily.overConcentrated){
    const w=toNum(item.weight)
    const over=w-stopNum
    push('stop:'+item.id,'allocation_risk',over>15?'high':'medium',over>15?82:62,'تمرکز',
@@ -320,11 +320,10 @@ export function evaluateSmartAlerts(c,ext=null,nowMs=Date.now()){
      'سطح تمرکز کلی سبد: '+exp.risk.concentration.tier+' ('+exp.risk.concentration.hhi+').',
      'risk','تحلیل تمرکز')
  }
- if(exp.allocation.breaches.length){
-   const worst=[...exp.allocation.breaches].sort((a,b)=>(b.deltaPct<0n?-b.deltaPct:b.deltaPct)>(a.deltaPct<0n?-a.deltaPct:a.deltaPct)?1:-1)[0]
-   push('drift:'+worst.id,'allocation_risk','low',40,'تخصیص',
-     'انحراف از وزن هدف در '+exp.allocation.breaches.length+' دارایی',
-     'بیشترین انحراف: '+worst.label+' ('+(worst.deltaPct>0n?'+':'')+toNum(worst.deltaPct).toFixed(1)+'٪).',
+ for(const item of exp.allocation.breaches){
+   push('drift:'+item.id,'allocation_risk','low',40,'تخصیص',
+     'انحراف از وزن هدف در '+item.label,
+     'اختلاف وزن فعلی و هدف '+(item.deltaPct>0n?'+':'')+toNum(item.deltaPct).toFixed(1)+'٪ است.',
      'balance','برنامهٔ بازتخصیص')
  }
 
@@ -417,7 +416,26 @@ export function evaluateSmartAlerts(c,ext=null,nowMs=Date.now()){
      'settings','ثبت پشتیبان')
  }
 
- const alerts=[...byKey.values()].sort((a,b)=>{
+ // Keep all rule details and actions. Attribute portfolio HHI to the
+ // largest holding while preserving its portfolio-wide description.
+ const groups=new Map()
+ for(const signal of byKey.values()){
+   const key=signal.dedupeKey
+   const assetId=key==='hhi'?exp.allocation.byItem[0]?.id
+     :key.startsWith('price:')?key.slice(6,key.lastIndexOf(':'))
+     :/^(stop|drift):/.test(key)?key.slice(key.indexOf(':')+1):null
+   const groupKey=assetId?'asset:'+assetId:key
+   if(!groups.has(groupKey))groups.set(groupKey,[])
+   groups.get(groupKey).push(signal)
+ }
+ const alerts=Array.from(groups,([key,signals])=>{
+   signals.sort((a,b)=>rank[a.severity]-rank[b.severity]||b.score-a.score)
+   const lead=signals[0]
+   return {...lead,id:key,dedupeKey:key,signals,
+     rules:[...new Set(signals.map(s=>s.rule))],
+     detail:signals.map((s,i)=>i?s.title+' — '+s.detail:s.detail).join(' · '),
+     suppressed:isAlertSuppressed(ext,key,nowMs)||signals.every(s=>s.suppressed)}
+ }).sort((a,b)=>{
    if(rank[a.severity]!==rank[b.severity])return rank[a.severity]-rank[b.severity]
    return b.score-a.score
  })
@@ -591,8 +609,9 @@ export function topAttentionItems(c,ext=null,maxItems=3){
  const merged=new Map()
 
  for(const d of decisions){
-   const key=d.dedupeKey??d.id
-   if(isAlertSuppressed(ext??c?.ext??null,key))continue
+   const raw=d.dedupeKey??d.id
+   const key=raw.replace(/^(stop|drift):/,'asset:')
+   if(merged.has(key)||isAlertSuppressed(ext??c?.ext??null,key)||isAlertSuppressed(ext??c?.ext??null,raw))continue
    merged.set(key,{
      id:key,
      severity:d.priority,
@@ -670,4 +689,57 @@ export function simulateDecision(c,scenario={}){
    methodology:res.methodology,
    disclaimer:'شبیه‌سازی فرضی و بدون تغییر در داده‌های ذخیره‌شده؛ صرفاً برای بررسی حساسیت تصمیم پیش از اجرا و بدون قطعیت.'
  }
+}
+
+// Settle estimated sales before purchases. Solve for the investable total
+// after both costs, then reconcile each rounded fee against the cash ledger.
+export function rebalancePlan(items,targets,feePct,taxPct,cash='0',freshOnly=false){
+ const fee=div(feePct,HUNDRED),tax=div(taxPct,HUNDRED)
+ const weights=items.map(r=>dec(targets[r.id]??'0'))
+ let free=dec(cash)
+ if(sum(weights)!==HUNDRED||weights.some(v=>v<0n)||free<0n||
+    fee<0n||tax<0n||tax>ONE/2n||fee+tax>=ONE)throw Error('targets')
+ const gross=sum(items.map(r=>r.usd)),total=gross+free
+ const expense=trade=>({
+   charge:mul(trade<0n?-trade:trade,fee),
+   tax:trade<0n?mul(-trade,tax):0n
+ })
+ const tradesAt=net=>items.map((r,i)=>net*weights[i]/HUNDRED-r.usd)
+ let trades
+ if(freshOnly){
+   const budget=free*ONE/(ONE+fee)
+   if(items.every(r=>r.usd>=0n)){
+     trades=allocate(items.map((r,i)=>({id:r.id,value:r.usd,target:weights[i]})),budget).rows.map(r=>r.buy)
+   }else{
+     const gaps=tradesAt(gross+budget).map(x=>x>0n?x:0n)
+     const need=sum(gaps)
+     trades=gaps.map(x=>need?budget*x/need:0n)
+   }
+ }else{
+   let low=0n,high=total
+   const cost=net=>sum(tradesAt(net).map(trade=>{
+     const e=expense(trade)
+     return trade+e.charge+e.tax
+   }))
+   if(high<0n||cost(0n)>free)throw Error('cash')
+   while(low<high){
+     const mid=(low+high+1n)/2n
+     if(cost(mid)<=free)low=mid
+     else high=mid-1n
+   }
+   trades=tradesAt(low)
+ }
+ const rows=items.map((r,i)=>({...r,trade:trades[i]}))
+   .sort((a,b)=>a.trade<b.trade?-1:a.trade>b.trade?1:0)
+   .map(r=>{
+     let trade=r.trade
+     if(trade>0n&&trade+mul(trade,fee)>free)trade=free*ONE/(ONE+fee)
+     const e=expense(trade)
+     free-=trade+e.charge+e.tax
+     return {...r,trade,...e,after:r.usd+trade,free}
+   })
+ const fees=sum(rows.map(r=>r.charge)),taxes=sum(rows.map(r=>r.tax))
+ const after=sum(rows.map(r=>r.after))
+ if(free<0n||after+free!==total-fees-taxes)throw Error('cash')
+ return {rows,fees,taxes,free,after,net:after+free}
 }

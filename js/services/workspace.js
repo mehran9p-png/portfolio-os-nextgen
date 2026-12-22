@@ -1,3 +1,4 @@
+import {encrypt,decrypt} from './crypto.js'
 import {dec,fmt,div} from '../core/decimal.js'
 import {dateAt,month} from '../core/books.js'
 import {read,write} from './db.js'
@@ -325,12 +326,18 @@ export function restoreAllAlerts(ext){
   return ext
 }
 
-export function serializeWorkspace(ext){
-  return JSON.stringify({kind:'portfolio-os-nextgen-ext',...normalizeWorkspace(ext)},null,2)
+export async function serializeWorkspace(ext,password){
+  const data={kind:'portfolio-os-nextgen-ext',...normalizeWorkspace(ext)}
+  return JSON.stringify(await encrypt(data,password))
 }
 
-export function parseWorkspace(text){
-  const obj=JSON.parse(text)
-  if(!isObj(obj)||obj.kind!=='portfolio-os-nextgen-ext')throw Error('workspace')
-  return normalizeWorkspace(obj)
+export async function parseWorkspace(text,password){
+  const obj=await decrypt(JSON.parse(text),password)
+  if(!isObj(obj)||obj.kind!=='portfolio-os-nextgen-ext'||obj.version!==1||
+    !Array.isArray(obj.scenarios)||!Array.isArray(obj.decisions)||!isObj(obj.goalPlans)||
+    !isObj(obj.alerts)||!isObj(obj.rebalanceAssumptions))throw Error('backup')
+  const clean=normalizeWorkspace(obj)
+  if(clean.scenarios.length!==obj.scenarios.length||clean.decisions.length!==obj.decisions.length||
+    Object.keys(clean.goalPlans).length!==Object.keys(obj.goalPlans).length)throw Error('backup')
+  return clean
 }

@@ -14,6 +14,7 @@ const server=http.createServer((req,res)=>{
  }
  if(req.url==='/app/data/news.json')return res.end('[]')
  if(req.url==='/app/data/briefing.json')return res.end('{"bullets":[]}')
+ if(req.url.startsWith('/app/data/'))return res.end('{}')
  fs.createReadStream(file).pipe(res)
 })
 async function run(){
@@ -35,7 +36,7 @@ async function run(){
  const visit=async id=>{await page.evaluate(id=>location.hash=id,id);await page.locator('main[data-view="'+id+'"]').waitFor()}
  const shot=async label=>page.screenshot({path:path.join(out,label+'.png')})
  await page.waitForFunction(()=>navigator.serviceWorker.controller!=null)
- for(const width of [1366,340,390,768]){
+ for(const width of [1366,320,340,390,768,1024]){
    await page.setViewportSize({width,height:960})
    for(const theme of ['dark','light']){
      if(await page.locator('html').getAttribute('data-theme')!==theme)await click('تغییر پوسته')
@@ -110,23 +111,32 @@ async function run(){
  await visit('loans');await click('افزودن وام')
  await fill('name','نمونه');await fill('amount','۱۲۰۰۰۰۰');await submit()
  await visit('settings')
+ const secret='Synthetic-test-42'
+ await page.locator('input[name=password]').first().fill(secret)
  const pending=page.waitForEvent('download')
  await click('دریافت JSON')
  const backup=await (await pending).path()
- await page.locator('input[type=file]').setInputFiles(backup)
+ const dryRun=page.getByLabel('فایل پشتیبان برای آزمون',{exact:true})
+ await dryRun.setInputFiles(backup)
+ await dryRun.locator('xpath=ancestor::form').locator('[name=password]').fill(secret)
+ await click('آزمون فایل پشتیبان')
+ await page.getByText(/آزمون موفق/).waitFor()
+ assert.equal(await dryRun.inputValue(),'')
+ await page.getByLabel('فایل JSON',{exact:true}).setInputFiles(backup)
+ await page.getByLabel('رمز فایل',{exact:true}).fill(secret)
  await click('بازیابی و جایگزینی')
  await page.getByRole('dialog',{name:'تأیید جایگزینی'}).waitFor()
  await click('تأیید جایگزینی')
  await page.locator('dialog').waitFor({state:'hidden'})
- await page.locator('input[type=file]').evaluate(el=>new Promise(resolve=>{if(!el.files.length)return resolve();const o=new MutationObserver(()=>{if(!el.isConnected){o.disconnect();resolve()}});o.observe(document.body,{childList:true,subtree:true});setTimeout(resolve,3000)}))
- assert.equal(await page.locator('input[type=file]').inputValue(),'')
+ await page.getByLabel('فایل JSON',{exact:true}).evaluate(el=>new Promise(resolve=>{if(!el.files.length)return resolve();const o=new MutationObserver(()=>{if(!el.isConnected){o.disconnect();resolve()}});o.observe(document.body,{childList:true,subtree:true});setTimeout(resolve,3000)}))
+ assert.equal(await page.getByLabel('فایل JSON',{exact:true}).inputValue(),'')
  await visit('ledger')
  await ctx.setOffline(true);await page.reload();await page.locator('tbody').first().waitFor()
  await click('واگرد')
  await click('نمایش نمونه')
  await page.locator('.hero').waitFor()
  if(errors.length)throw Error('browser issues')
- console.log('PASS 19 routes × 4 widths × 2 themes, local font, charts, layout, profile, account, stock, event, loan, backup, offline reload, undo')
+ console.log('PASS 19 routes × 6 widths × 2 themes, local font, charts, layout, profile, account, stock, event, loan, backup, offline reload, undo')
  console.log('PASS no external requests or browser errors')
  }catch(e){console.error(step,errors.slice(0,12),String(e).slice(0,650));process.exitCode=1}finally{await browser.close()}
 }

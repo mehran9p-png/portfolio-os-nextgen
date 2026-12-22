@@ -1,14 +1,13 @@
-import {chip,insights,hero,allocation} from '../ui/studio.js'
+import {chip,insights,attentionPanel,hero,allocation,welcome} from '../ui/studio.js'
 import {entry} from './books.js'
 import {h,button,field,form,row,stack,between,grid,panel,num,pct,table,when,today,n,toast,modal,close,select,tone,bar,pills,empty,confirmAction} from '../ui/dom.js'
 import {classes,units,editor,remove,opts,money,age,dateField,download,names,now} from '../ui/financial.js'
 import {dec,fmt,mul,div,sum,digits} from '../core/decimal.js'
-import {dateAt,jalali,month,exchange,xirrDetail,orders} from '../core/books.js'
-import {allocate} from '../core/plan.js'
+import {dateAt,jalali,month,exchange,xirrDetail} from '../core/books.js'
 import {chart} from '../ui/chart.js'
 import {drawdown} from '../core/ledger.js'
 import {dailyBreakdown,monthlyBreakdown,performanceAttribution} from '../services/analytics.js'
-import {explainWealth,evaluateSmartAlerts,topAttentionItems,allocationDrift} from '../services/intelligence.js'
+import {rebalancePlan,explainWealth,evaluateSmartAlerts,topAttentionItems,allocationDrift} from '../services/intelligence.js'
 import {evaluateAllGoals,goalSlippageLabel} from '../services/goals.js'
 import {createDecision,computeDecisionComparison,reviewDecision,dismissAlert,snoozeAlert,restoreAllAlerts} from '../services/workspace.js'
 
@@ -25,8 +24,17 @@ function summary(c,points){
  const xs=points.slice(gap+1),first=xs[0],last=xs.at(-1),d=drawdown(xs)
  if(xs.length<2||!first?.usd||last.usd==null||xs.some(r=>r.usd==null||r.flow==null))return empty('برای بازده، سابقهٔ پیوستهٔ قیمت و جریان پول لازم است.')
  const {rate,reason}=xirrDetail([{date:first.date,amount:-first.usd},...xs.slice(1).map(r=>({date:r.date,amount:-r.flow})),{date:last.date,amount:last.usd}])
- return row(gap>=0?'بازهٔ ناقص حذف شد · از '+when(first.date):null,'بازده سرمایه‌گذاری بدون درآمد و هزینه',pct(first.twr?div(last.twr-first.twr,first.twr)*100n:null),rate==null?'XIRR ناموجود · '+reason:row('بازده پول‌وزن سالانه',pct(rate*100n)),
-   'بیشترین افت',pct(-d.worst*100n),d.from?when(d.from)+' ← '+when(d.trough):null)
+ const metric=(title,val,hint)=>{
+   const el=stack(h('small','',title),val)
+   if(hint)el.title=hint
+   return el
+ }
+ return h('div','periodSummary',
+   gap>=0?h('small','wide','بازهٔ پیوسته از '+when(first.date)):null,
+   metric('بازده سرمایه‌گذاری',pct(first.twr?div(last.twr-first.twr,first.twr)*100n:null),'بدون درآمد و هزینه'),
+   metric('بازده پول‌وزن سالانه',rate==null?h('small','muted','ناموجود · '+reason):pct(rate*100n),'XIRR'),
+   metric('بیشترین افت',pct(-d.worst*100n),d.from?when(d.from)+' تا '+when(d.trough):null))
+
 }
 
 function decompositionPanel(c){
@@ -52,12 +60,6 @@ function decompositionPanel(c){
      :'برای تفکیک '+ (isMonth?'ماهانه':'روزانه') +'، سابقهٔ پیوستهٔ قیمت لازم است.'
 
    if(!isMonth){
-     const alertChips=[
-       ...(d.overConcentrated??[]).slice(0,3).map(x=>h('span','badge warn',row('تمرکز بالا · '+x.label,pct(x.weight,'warn')))),
-       d.staleQuotes?.length?h('span','badge warn','نرخ کهنه · '+d.staleQuotes.slice(0,3).join('، ')):null,
-       d.excluded?.length?h('span','badge warn','بدون قیمت · '+d.excluded.slice(0,3).join('، ')):null,
-       ...(d.upcomingLoans??[]).slice(0,2).map(l=>h('span','badge warn',(l.overdue?'قسط معوق · ':'قسط پیش‌رو · ')+l.loan+' ('+when(l.date)+')'))
-     ].filter(Boolean)
      const rows=(d.byClass??[]).map(g=>[
        classes[g.kind]??g.label??g.kind,
        g.isResidual?'—':money(c,g.usd,'USD'),
@@ -68,7 +70,6 @@ function decompositionPanel(c){
        between(h('h2','','تفکیک تغییر ثروت'),pills(['روزانه','ماهانه'],isMonth?'ماهانه':'روزانه',x=>show(x==='ماهانه'?'month':'day'))),
        h('small','muted',reconNote),
        kpis,
-       alertChips.length?row(alertChips):null,
        rows.length?table(['گروه دارایی','ارزش فعلی','سود/زیان قیمتی امروز','وضعیت داده'],rows):null)
    }else{
      const rows=(d.attribution??[]).map(g=>[
@@ -88,11 +89,13 @@ function decompositionPanel(c){
    }
  }
  show('day')
- return panel(12,null,box)
+ const section=panel(12,null,box)
+ section.classList.add('breakdown')
+ return section
 }
 
 function intelligencePanel(c){
- const exp=explainWealth(c),smart=evaluateSmartAlerts(c,c.ext)
+ const exp=explainWealth(c)
  const drift=exp.allocation
  const rw=exp.runway
  const db=exp.debt
@@ -112,9 +115,6 @@ function intelligencePanel(c){
  }
 
  const kpis=h('div','kpiStrip',
-   h('div','kpiCard',h('small','','وضعیت سلامت سبد'),
-     h('strong',smart.highCount?'loss':smart.mediumCount?'warn':'gain',smart.status),
-     h('small','muted',n(String(smart.highCount),0)+' بحرانی · '+n(String(smart.mediumCount),0)+' هشدار · '+n(String(smart.lowCount),0)+' توجه')),
    h('div','kpiCard',h('small','','تفکیک ارزی / ریالی'),
      row(num(exp.currencyExposure.fxPct,'٪ ارزی',1),h('span','muted','·'),num(exp.currencyExposure.irtPct,'٪ ریالی',1)),
      h('small','muted',row('ارزی',money(c,exp.currencyExposure.fxUsd,'USD'),'· ریالی',money(c,exp.currencyExposure.irtUsd,'USD')))),
@@ -138,7 +138,7 @@ function intelligencePanel(c){
        pct(g.actualPct,'muted'),
        g.targetPct!=null?pct(g.targetPct,'muted'):'—',
        g.deltaPct!=null?pct(g.deltaPct):'—',
-       h('span','badge '+driftTone[g.status],driftLabel[g.status])
+       h('span',driftTone[g.status],driftLabel[g.status])
      ])))
    :null
 
@@ -150,46 +150,61 @@ function intelligencePanel(c){
        exp.topGain?'· بیشترین رشد: '+(classes[exp.topGain.kind]??exp.topGain.kind):null,
        exp.topLoss?'· بیشترین افت: '+(classes[exp.topLoss.kind]??exp.topLoss.kind):null))
 
- const brief=h('div','intelBrief',
-   driverLine,
-   exp.caveats.length?h('small','muted','شفافیت داده: '+exp.caveats.join(' · ')):null)
+ const brief=h('div','intelBrief',driverLine)
 
  return panel(12,'هوشمندی ثروت: نقدینگی، بدهی و انحراف تخصیص',stack(kpis,brief,driftTable))
 }
 
 export function home(c){
- const v=c.v,p=c.points,box=h('div'),distribution=h('div','distribution')
+ const v=c.v,p=c.points,box=h('div','trend'),distribution=h('div','distribution')
+ const emptyBook=!c.f.demo&&![c.f.accounts,c.f.assets,c.f.entries,c.f.wallets,c.f.loans,c.f.goals].some(list=>list.length)
+ const attention=attentionPanel(c,topAttentionItems(c,c.ext,3))
+ if(emptyBook)return [welcome(c,entry),grid(hero(c,null),attention,
+   panel(12,'شروع ثبت دارایی‌ها',h('p','muted','برای شروع، ماندهٔ یک حساب یا دارایی را ثبت کنید. اگر از قبل فایل پشتیبان دارید، آن را از تنظیمات بازیابی کنید.'),
+     h('div','actions',
+       button('حساب‌ها و دارایی‌ها',()=>c.go('accounts'),'','accounts'),
+       button('بررسی قیمت‌ها',()=>c.go('sources'),'','sources'),
+       button('بازیابی پشتیبان',()=>c.go('settings'),'','refresh'))))]
  function draw(range){
    const rows=p.slice(-({'1M':30,'3M':90,'6M':180,'1Y':365,All:Infinity}[range]))
    const first=rows.find(r=>r.usd&&r.irt)
-   box.replaceChildren(between(h('h2','','روند ثروت خالص'),pills(['1M','3M','6M','1Y','All'],range,draw)),
-    h('small','baseline','شاخص شروع ۱۰۰'),
-    first&&rows.length>1?chart(rows.map(r=>({date:jalali(r.date),usd:r.usd!=null?div(r.usd,first.usd)*100n:null,
-      irt:r.irt!=null?div(r.irt,first.irt)*100n:null})),['usd','irt']):empty('برای مقایسه، قیمت دو روز را ثبت کنید.'),summary(c,rows))
+   const canPlot=!!first&&rows.filter(r=>r.usd!=null&&r.irt!=null).length>1
+   const labels={'1M':n('1')+' ماه','3M':n('3')+' ماه','6M':n('6')+' ماه','1Y':n('1')+' سال',All:'همه'}
+   const periods=pills(Object.keys(labels),range,draw)
+   periods.classList.add('periods')
+   for(const el of periods.children){
+     const code=el.textContent
+     el.setAttribute('aria-label',code)
+     el.textContent=labels[code]
+   }
+   box.replaceChildren(between(h('h2','','روند ثروت خالص'),periods),
+    canPlot?h('small','baseline','شاخص پایه ۱۰۰'):null,
+    canPlot?chart(rows.map(r=>({date:jalali(r.date),usd:r.usd!=null?div(r.usd,first.usd)*100n:null,
+      irt:r.irt!=null?div(r.irt,first.irt)*100n:null})),['usd','irt']):empty('برای مقایسه، قیمت دو روز و نرخ دلار لازم است.'),canPlot?summary(c,rows):null)
  }
  draw('3M')
  function group(key){
    const groups=new Map()
    for(const i of v.items){
      const label=(key==='kind'?classes[i.kind]:i[key])||'دستی'
-     const g=groups.get(label)??{v:0n,t:0n}
-     g.v+=i.usd;g.t+=dec(c.f.targets[i.id]??'0');groups.set(label,g)
+     const g=groups.get(label)??{v:0n}
+     g.v+=i.usd;groups.set(label,g)
    }
    allocation(distribution,groups,v.gross)
  }
  group('kind')
  const delta=returns(c,1)
- const top3=topAttentionItems(c,c.ext,3)
  const ranked=v.assets.filter(a=>a.units&&a.cost&&c.p[a.id])
    .map(a=>({name:a.name,rate:div(mul(a.units,c.p[a.id])-a.cost,a.cost)*100n}))
    .sort((a,b)=>a.rate>b.rate?-1:1)
- return grid(hero(c,delta,entry),
-   panel(8,null,box),panel(4,null,between(h('h2','','ترکیب سبد'),select([['kind','گروه'],['network','شبکه'],['wallet','کیف'],['ccy','ارز']],'kind',group,'تفکیک')),distribution),
+ return [welcome(c,entry),grid(hero(c,delta),
+   panel(8,null,box),panel(4,null,between(h('h2','','ترکیب سبد'),select([['kind','گروه دارایی'],['network','شبکه'],['wallet','کیف'],['ccy','ارز']],'kind',group,'تفکیک')),distribution,button('مدیریت تخصیص',()=>c.go('balance'),'allocationLink','balance')),
+   attention,
    decompositionPanel(c),
    intelligencePanel(c),
-   insights(c,top3,returns),
+   insights(c,returns),
    ranked.length>1?panel(12,'بازده نسبت به بهای خرید',between(row('بهترین',ranked[0].name,pct(ranked[0].rate)),
-     row('ضعیف‌ترین',ranked.at(-1).name,pct(ranked.at(-1).rate)))):null)
+     row('ضعیف‌ترین',ranked.at(-1).name,pct(ranked.at(-1).rate)))):null)]
 }
 
 // Item 4: Calm Notification Center (all 5 rules incl. goal slippage, deduplicated, zero amounts in alert text)
@@ -209,14 +224,14 @@ export function alertsView(c){
  const listBox=stack()
  const draw=()=>{
    const pool=statusFilter==='active'?smart.active:statusFilter==='suppressed'?smart.suppressed:smart.alerts
-   const rowsData=pool.filter(a=>ruleFilter==='all'||a.rule===ruleFilter)
+   const rowsData=pool.filter(a=>ruleFilter==='all'||a.rules.includes(ruleFilter))
    const rows=rowsData.map(a=>[
      h('span','badge '+sevTone[a.severity],sevLabel[a.severity]),
-     ruleLabels[a.rule]??a.category,
+     a.rules.map(rule=>ruleLabels[rule]).join(' · '),
      a.title,
      a.detail,
      row(
-       button(a.actionLabel??'اقدام',()=>c.go(a.route),'flat'),
+       a.signals.map(signal=>button(signal.actionLabel,()=>c.go(signal.route),'flat')),
        !a.suppressed?button('تأیید مطالعه',()=>c.saveExt(ext=>dismissAlert(ext,a.dedupeKey)),'flat'):null,
        !a.suppressed?button('تعویق ۷ روزه',()=>c.saveExt(ext=>snoozeAlert(ext,a.dedupeKey,7)),'flat'):null)
    ])
@@ -341,22 +356,25 @@ export function balance(c){
    field('taxNote','یادداشت مفروضات مالیات/اجرا',rebAssump.note??'','text'),
    msg
  ],async v1=>{
-   const t=weights(v1)
-   if(sum(Object.values(t))!==HUNDRED)throw Error()
+   const t=validateInputs(v1)
    const taxPct=fmt(v1.taxPct||'0')
-   if(dec(taxPct)<0n||dec(taxPct)>dec('50'))throw Error()
    await c.save(f=>{f.targets=t;f.params.fee=fmt(v1.fee);f.params.tolerance=fmt(v1.tolerance)})
    await c.saveExt(ext=>{ext.rebalanceAssumptions={taxPct,note:String(v1.taxNote??'').slice(0,240)}})
  },'ذخیرهٔ اهداف و مفروضات')
 
+ function validateInputs(v1){
+   const t=weights(v1)
+   msg.textContent='جمع '+n(sum(Object.values(t)))+'٪'
+   if(sum(Object.values(t))!==HUNDRED||Object.values(t).some(x=>dec(x)<0n))throw Error('targets')
+   const fee=dec(v1.fee),tax=dec(v1.taxPct||'0'),cash=dec(v1.cash||'0')
+   if(cash<0n||fee<0n||fee+tax>=HUNDRED||tax<0n||tax>dec('50')||dec(v1.tolerance)<0n)throw Error('amount')
+   return t
+ }
  let lastPlanSummary=''
  function renderPlan(){
    try{
-     const v1=Object.fromEntries(new FormData(form1)),t=weights(v1)
-     const taxRate=div(dec(digits(v1.taxPct||'0')||'0'),HUNDRED)
-     if(taxRate<0n||taxRate>dec('0.5'))throw Error()
-     msg.textContent='جمع '+n(sum(Object.values(t)))+'٪'
-     if(sum(Object.values(t))!==HUNDRED)throw Error()
+     msg.textContent=''
+     const v1=Object.fromEntries(new FormData(form1)),t=validateInputs(v1)
 
      const freshCash=dec(digits(v1.cash||'0')||'0')
      const gross=v.gross??0n
@@ -369,64 +387,20 @@ export function balance(c){
        return {id:r.id,label:r.label,internalGap,freshNeeded}
      }).filter(x=>x.internalGap>0n).sort((a,b)=>(b.freshNeeded??b.internalGap)>(a.freshNeeded??a.internalGap)?1:-1)
 
-     let planRows=[],estTaxTotal=0n,estFeeTotal=0n
-     if(mode==='full'){
-       const plan=orders(v.items,t,digits(v1.fee||'0')||'0',fmt(freshCash))
-       planRows=plan.map(r=>{
-         const change=dec(t[r.id])-(gross?div(r.usd,gross)*100n:0n)
-         const unit=exchange(c.p[r.id]??'1',r.ccy,'USD',c.p)
-         const absTrade=r.trade<0n?-r.trade:r.trade
-         const estTax=r.trade<0n?mul(absTrade,taxRate):0n
-         estTaxTotal+=estTax
-         estFeeTotal+=r.charge
-         return [
-           r.label,
-           money(c,r.usd),
-           pct(t[r.id],'muted'),
-           pct(change),
-           r.trade<0n?'فروش':r.trade>0n?'خرید':'حفظ',
-           money(c,r.trade,'USD',tone(r.trade)),
-           num(unit?div(r.trade,unit):null,'',8),
-           money(c,r.charge,'USD'),
-           money(c,estTax,'USD'),
-           money(c,r.after,'USD')
-         ]
-       })
-       lastPlanSummary=plan.map(r=>r.label+' '+(r.trade<0n?'فروش ':r.trade>0n?'خرید ':'حفظ ')+fmt(r.trade)+' USD').join('\n')
-     }else{
-       const feeRate=div(dec(digits(v1.fee||'0')||'0'),HUNDRED)
-       const spendable=freshCash>0n?div(freshCash,ONE+feeRate):0n
-       const hasNeg=v.items.some(r=>r.usd<0n)
-       const allocRes=!hasNeg&&spendable>=0n
-         ?allocate(v.items.map(r=>({id:r.id,value:r.usd,target:t[r.id]??'0',price:'1'})),spendable)
-         :null
-       const sumGap=sum(underweightSuggestions.map(x=>x.internalGap))
-       planRows=v.items.map(r=>{
-         const allocRow=allocRes?.rows.find(x=>x.id===r.id)
-         const u=underweightSuggestions.find(x=>x.id===r.id)
-         const buy=allocRow?allocRow.buy:(u&&sumGap>0n&&spendable>0n?div(mul(spendable,u.internalGap),sumGap):0n)
-         const charge=mul(buy,feeRate)
-         estFeeTotal+=charge
-         const afterTotal=allocRes?allocRes.total:gross+freshCash
-         const afterVal=r.usd+buy
-         const change=dec(t[r.id])-(gross?div(r.usd,gross)*100n:0n)
-         const unit=exchange(c.p[r.id]??'1',r.ccy,'USD',c.p)
-         return [
-           r.label,
-           money(c,r.usd),
-           pct(t[r.id],'muted'),
-           pct(change),
-           buy>0n?'خرید':'حفظ',
-           money(c,buy,'USD',buy>0n?'gain':'muted'),
-           num(unit?div(buy,unit):null,'',8),
-           money(c,charge,'USD'),
-           money(c,0n,'USD'),
-           afterTotal>0n?row(money(c,afterVal,'USD'),pct(div(afterVal,afterTotal)*100n,'muted')):money(c,afterVal,'USD')
-         ]
-       })
-       lastPlanSummary='فقط با پول تازه: '+fmt(freshCash)+' USD'
-     }
-
+     const plan=rebalancePlan(v.items,t,v1.fee,v1.taxPct||'0',freshCash,mode==='fresh')
+     const planRows=plan.rows.map(r=>{
+       const change=dec(t[r.id])-(gross?div(r.usd,gross)*100n:0n)
+       const unit=exchange(c.p[r.id]??'1',r.ccy,'USD',c.p)
+       return [
+         r.label,money(c,r.usd),pct(t[r.id],'muted'),pct(change),
+         r.trade<0n?'فروش':r.trade>0n?'خرید':'حفظ',
+         money(c,r.trade,'USD',tone(r.trade)),num(unit?div(r.trade,unit):null,'',8),
+         money(c,r.charge,'USD'),money(c,r.tax,'USD'),
+         plan.net>0n?row(money(c,r.after,'USD'),pct(div(r.after,plan.net)*100n,'muted')):money(c,r.after,'USD')
+       ]
+     })
+     lastPlanSummary=plan.rows.map(r=>r.label+' '+(r.trade<0n?'فروش ':r.trade>0n?'خرید ':'حفظ ')+fmt(r.trade)+' USD').join('\n')+
+       '\nکارمزد '+fmt(plan.fees)+' · مالیات '+fmt(plan.taxes)+' · نقد باقی‌مانده '+fmt(plan.free)+' · خالص '+fmt(plan.net)+' USD'
      const topUnder=underweightSuggestions[0]
      const freshNote=topUnder&&topUnder.freshNeeded!=null
        ?h('div','intelBrief',row(
@@ -437,13 +411,15 @@ export function balance(c){
 
      out.replaceChildren(stack(
        h('div','kpiStrip',
-         h('div','kpiCard',h('small','','کل کارمزد فرضی'),money(c,estFeeTotal,'USD')),
-         h('div','kpiCard',h('small','','مالیات/اسپرد فرضی فروش'),money(c,estTaxTotal,'USD')),
+         h('div','kpiCard',h('small','','کل کارمزد فرضی'),money(c,plan.fees,'USD')),
+         h('div','kpiCard',h('small','','مالیات/اسپرد فرضی فروش'),money(c,plan.taxes,'USD')),
+         h('div','kpiCard',h('small','','نقد باقی‌مانده'),money(c,plan.free,'USD')),
+         h('div','kpiCard',h('small','','جمع پس از معامله با نقد باقی‌مانده'),money(c,plan.net,'USD')),
          h('div','kpiCard',h('small','','وضعیت اجرا'),h('strong','warn','فقط محاسباتی · بدون اجرای خودکار'))),
        freshNote,
        table(['نام','فعلی','هدف','انحراف','ترتیب','مبلغ معامله','تعداد','کارمزد','مالیات','پس از معامله'],planRows),
        row(
-         button('کپی برنامه',async()=>{await navigator.clipboard.writeText(lastPlanSummary);toast('کپی شد.')}),
+         button('ذخیرهٔ برنامهٔ رمزدار',()=>download('plan.txt',lastPlanSummary)),
          button('ثبت در دفترچهٔ تصمیم‌ها',()=>openDecisionModal(c,{
            title:'برنامهٔ بازتخصیص ('+(mode==='full'?'کامل':'فقط پول تازه')+')',
            category:'rebalance',
@@ -452,8 +428,12 @@ export function balance(c){
            assumptionsNote:'کارمزد '+(v1.fee||'0')+'٪ · مالیات/اسپرد فرضی '+(v1.taxPct||'0')+'٪ · بدون اجرای خودکار. '+(v1.taxNote||'')
          }),'primary'),
          button('آزمون در آزمایشگاه ریسک',()=>c.go('risk'),'flat'))))
-   }catch{
-     out.replaceChildren(empty('جمع اهداف باید صد درصد و ورودی‌ها معتبر باشد.'))
+   }catch(error){
+     if(error.message==='cash'){
+       out.replaceChildren(empty('ارزش سبد و واریز برای پوشش کسری و هزینه‌های معامله کافی نیست.'))
+       return
+     }
+     out.replaceChildren(empty('جمع اهداف باید ۱۰۰٪ باشد. واریز و درصدها باید نامنفی، جمع کارمزد و مالیات کمتر از ۱۰۰٪ و مالیات حداکثر ۵۰٪ باشد.'))
    }
  }
  form1.oninput=renderPlan
@@ -464,7 +444,7 @@ export function balance(c){
 
  return grid(
    panel(12,'دستیار بازتخصیص به وزن هدف (هرگز به‌صورت خودکار اجرا نمی‌شود)',stack(
-     h('small','muted','تمام کارمزدها، مالیات و اسپردها فقط به‌عنوان مفروضات قابل ویرایش نمایش داده می‌شوند. برای آزمون شوک و سناریوها از «آزمایشگاه ریسک» استفاده کنید.'),
+     h('small','muted','کارمزد از خرید و فروش و مالیات یا اسپرد فرضی فقط از فروش کسر می‌شود. جمع نهایی شامل نقد باقی‌مانده است. برای آزمون شوک و سناریوها از «آزمایشگاه ریسک» استفاده کنید.'),
      form1)),
    panel(12,'برنامهٔ پیشنهادی خرید و فروش',stack(modeBar,out)),
    decisionJournalPanel(c))
@@ -495,7 +475,7 @@ export function report(c){
    out.replaceChildren(row(when(start),'تا',when(today()),'سود خالص',money(c,pl),'کارمزد',money(c,fees.fee),'گس',money(c,fees.gas)),
      chart(rows.map(r=>({...r,date:jalali(r.date)})),['usd','net']),
      table(['روز','خالص دلار','خالص تومان','جریان خارجی'],rows.map(r=>[when(r.date),num(r.usd),num(r.irt,'',0),num(r.flow)])),
-     row(button('چاپ گزارش ماهانه (PDF / کاغذ)',()=>window.print(),'primary'),button('خروجی CSV',()=>download('report.csv','date,usd,irt,flow\n'+rows.map(r=>
+     row(button('چاپ گزارش ماهانه (PDF / کاغذ)',()=>window.print(),'primary'),button('خروجی CSV رمزدار',()=>download('report.csv','date,usd,irt,flow\n'+rows.map(r=>
        [r.date,...[r.usd,r.irt,r.flow].map(v=>v==null?'':fmt(v))].join(',')).join('\n')))))
 
    const attr=performanceAttribution(c,days)

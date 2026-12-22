@@ -336,13 +336,17 @@ test('A1) Smart alerts (all 5 rules incl. goal slippage), deduplication, calm su
     }
   }
   const smart=evaluateSmartAlerts(ctx)
-  const rulesSeen=new Set(smart.active.map(a=>a.rule))
+  const rulesSeen=new Set(smart.active.flatMap(a=>a.rules))
   assert.ok(rulesSeen.has('price'),'rule 1 price')
   assert.ok(rulesSeen.has('allocation_risk'),'rule 2 allocation/risk')
   assert.ok(rulesSeen.has('liquidity_debt'),'rule 3 liquidity/debt')
   assert.ok(rulesSeen.has('goal_slippage'),'rule 4 goal slippage')
   assert.ok(rulesSeen.has('data_backup'),'rule 5 data/backup')
 
+  const btc=smart.active.filter(a=>a.dedupeKey==='asset:BTC')
+  assert.equal(btc.length,1)
+  assert.deepEqual(btc[0].signals.map(s=>s.id).sort(),['drift:BTC','hhi','price:BTC:up','stop:BTC'])
+  assert.equal(smart.alerts.flatMap(a=>a.signals).filter(s=>s.id.includes('BTC')||s.id==='hhi').length,4)
   // No duplicate dedupeKeys
   const keys=smart.alerts.map(a=>a.dedupeKey)
   assert.equal(keys.length,new Set(keys).size)
@@ -443,9 +447,117 @@ test('B1) Old 3.3.0 encrypted backup compatibility and isolated nextgen-ext Inde
   const restored=await decrypt(oldEnvelope,pass)
   check(restored)
   assert.deepEqual(restored,oldProfile)
-  const serialized=serializeWorkspace(ws)
-  assert.equal(parseWorkspace(serialized).scenarios.length,1)
+  const serialized=await serializeWorkspace(ws,pass)
+  assert.equal((await parseWorkspace(serialized,pass)).scenarios.length,1)
   assert.equal(normalizeWorkspace(undefined).version,1)
   assert.equal(WORKSPACE_KEY,'nextgen-ext')
   assert.ok(!WORKSPACE_KEY.startsWith('v3'))
+})
+
+test('G2) Full payment at 31 days, 360 monthly deposits and projections past 600 and 1200 months',()=>{
+  const c={f:fresh(),v:{net:0n},points:['2025-10-01','2025-11-01','2025-12-01','2026-01-01'].map(date=>({date,flow:dec('100')}))}
+  Object.assign(c.f.params,{annual:'0',vol:'0',monthly:'100',inflation:'0'})
+  const short=evaluateGoal(c,{id:'g',date:'2026-02-01',amount:'200'})
+  assert.equal(short.horizonMonths,1)
+  assert.equal(short.requiredMonthlyUsd,dec('200'))
+  assert.equal(short.probability.midPct,0)
+  assert.equal(monthsToDeadline('2024-01-31','2024-03-02'),1)
+  assert.equal(monthsToDeadline('2026-01-01','2026-02-02'),2)
+  assert.equal(monthsToDeadline('2026-01-01','2026-01-01'),0)
+  for(const years of [30,51,101]){
+    const months=12*years,amount=String(100*months)
+    const goal={id:'g',date:(2026+years)+'-01-01',amount}
+    const ev=evaluateGoal(c,goal)
+    assert.equal(ev.horizonMonths,months)
+    assert.equal(ev.requiredMonthlyUsd,dec('100'))
+    assert.equal(ev.projection.rows.length,months+1)
+    assert.equal(ev.projection.mid,dec(amount))
+    assert.equal(ev.projection.capped,false)
+    assert.equal(ev.probability.midPct,100)
+    assert.equal(ev.slippage,'on_track')
+  }
+})
+
+test('R1) Sell tax reduces actual buying power and reconciles all rounded costs, no mutation',async()=>{
+  const {rebalancePlan}=await import('../../js/services/intelligence.js')
+  const items=[{id:'A',usd:dec('900')},{id:'B',usd:dec('100')},{id:'C',usd:0n}]
+  const targets={A:'20',B:'30',C:'50'}
+  const original=structuredClone(items)
+  const without=rebalancePlan(items,targets,'1','0','137.45')
+  const plan=rebalancePlan(items,targets,'1','7.5','137.45')
+  assert.ok(plan.net<without.net&&plan.taxes>0n&&plan.fees>0n)
+  assert.ok(plan.rows.find(r=>r.id==='C').trade<without.rows.find(r=>r.id==='C').trade)
+  let cash=dec('137.45')
+  for(const r of plan.rows){
+    assert.equal(r.after,r.usd+r.trade)
+    assert.equal(r.tax,r.trade<0n?mul(-r.trade,'0.075'):0n)
+    assert.equal(r.charge,mul(r.trade<0n?-r.trade:r.trade,'0.01'))
+    cash-=r.trade+r.charge+r.tax
+    assert.equal(cash,r.free)
+    assert.ok(cash>=0n)
+  }
+  assert.equal(cash,plan.free)
+  assert.equal(sum(plan.rows.map(r=>r.after))+cash+plan.fees+plan.taxes,dec('1137.45'))
+  const freshPlan=rebalancePlan(items,targets,'1','7.5','137.45',true)
+  assert.ok(freshPlan.rows.every(r=>r.trade>=0n))
+  assert.equal(freshPlan.taxes,0n)
+  assert.equal(freshPlan.net+freshPlan.fees,dec('1137.45'))
+  assert.deepEqual(items,original)
+})
+
+test('Q1) Resolve an unpriced Persian gold label to GOLD18 and use its manual quote',()=>{
+  const f=fresh(),date='2026-02-22'
+  f.assets=[{id:'GOLD18',name:'طلای ۱۸',ccy:'IRT',kind:'gold',qty:'2',start:date,avg:'0',fee:'0'}]
+  const p={fx:'100000'},v=value(f,p,date)
+  const issue=dataQualityAudit({f,p,v}).issues.find(i=>i.dimension==='missingRates')
+  assert.equal(issue.fix.type,'manual_quote')
+  assert.equal(issue.fix.target,'GOLD18')
+  f.manual[issue.fix.target]={value:'5000000',ts:date}
+  const fixed=value(f,{...p,GOLD18:f.manual.GOLD18.value},date)
+  assert.equal(fixed.items[0].usd,dec('100'))
+  assert.equal(fixed.missing.length,0)
+  f.assets.push({...f.assets[0],id:'other'})
+  assert.equal(dataQualityAudit({f,p,v}).issues[0].fix.type,'route')
+})
+
+test('B2) Two authenticated exports restore a clean installation and legacy core keeps analytics',async()=>{
+  const pass='Example-Synthetic-859',f=fresh(),ws=freshWorkspace()
+  f.accounts.push({id:'c',kind:'cash',ccy:'USD',name:'Synthetic',initial:'591732.91',start:'2026-01-01'})
+  ws.decisions.push({id:'a',title:'Synthetic choice',createdAt:'2026-01-01T00:00:00Z',snapshot:{netUsd:'591732.91',ts:'2026-01-01T00:00:00Z'}})
+  ws.scenarios.push({id:'b',name:'Synthetic scenario',createdAt:'2026-01-01T00:00:00Z'})
+  ws.goalPlans.g={monthly:'1234.56'}
+  ws.rebalanceAssumptions.taxPct='7.5'
+  const legacy=await encrypt(fresh(),pass)
+  const core=await encrypt(check(f),pass),analytics=await serializeWorkspace(ws,pass)
+  for(const payload of [core,JSON.parse(analytics)]){
+    assert.equal(payload.iter,600000)
+    assert.equal(payload.kdf,'PBKDF2-SHA256')
+    assert.doesNotMatch(JSON.stringify(payload),/591732\.91|Synthetic|1234\.56/)
+    await assert.rejects(decrypt(payload,pass+'x'))
+    await assert.rejects(decrypt({...payload,ct:(payload.ct[0]==='A'?'B':'A')+payload.ct.slice(1)},pass))
+  }
+  await assert.rejects(serializeWorkspace(ws,''))
+  await assert.rejects(parseWorkspace('{"kind":"portfolio-os-nextgen-ext"}',pass))
+  await assert.rejects(parseWorkspace(analytics.slice(1),pass))
+  await assert.rejects(parseWorkspace(analytics,pass+'x'))
+  const db=memoryDB()
+  const loadCore=async box=>writeState(db,await readState(db),{data:check(await decrypt(box,pass)),history:[]})
+  await loadCore(core)
+  await saveWorkspace(db,await parseWorkspace(analytics,pass))
+  assert.deepEqual((await readState(db)).raw.data,f)
+  assert.deepEqual(await loadWorkspace(db),normalizeWorkspace(ws))
+  await loadCore(legacy)
+  assert.deepEqual((await readState(db)).raw.data,fresh())
+  assert.deepEqual(await loadWorkspace(db),normalizeWorkspace(ws))
+})
+
+test('G3) Crossing a Persian month boundary cannot reduce the number of deposits',()=>{
+  const count=end=>monthsToDeadline('2026-04-01',end)
+  assert.deepEqual(['2026-07-01','2026-07-02','2026-07-03','2026-07-04'].map(count),[3,3,3,4])
+  let previous=0
+  for(let day=0;day<=730;day++){
+    const current=count(dateAt('2026-04-01',day))
+    assert.ok(current>=previous&&current<=previous+1)
+    previous=current
+  }
 })

@@ -19,7 +19,7 @@ For GitHub Pages push the contents of the source directory to main, including .g
 
 ## Backup
 
-Use Settings to export JSON. A new password requires 12 characters with at least five distinct characters. It enables PBKDF2-SHA256 with 600,000 iterations and AES-256-GCM. Blank passwords produce readable JSON. Imports replace the current v3 account after validation and explicit confirmation and retain up to eight local restore points. The demo has no access to personal restore actions. CSV is a ledger interchange format with stable IDs, Gregorian ISO dates and decimal strings. Import into the same account and asset structure. Repeated event IDs are skipped. Do not edit identifiers in spreadsheets. Clearing browser data or changing the origin can make local records unavailable. Keep encrypted copies separately.
+Use Settings to export JSON. A new password requires 12 characters with at least five distinct characters. It enables PBKDF2-SHA256 with 600,000 iterations and AES-256-GCM. Both the core and nextgen-ext exports require a password. On a clean installation restore the core first, then restore the separate encrypted analytics file. Restoring the core preserves existing analytics. Imports replace the current v3 account after validation and explicit confirmation and retain up to eight local restore points. The demo has no access to personal restore actions. CSV is a ledger interchange format with stable IDs, Gregorian ISO dates and decimal strings. Import into the same account and asset structure. Repeated event IDs are skipped. Do not edit identifiers in spreadsheets. Clearing browser data or changing the origin can make local records unavailable. Keep encrypted copies separately.
 
 ## Maintenance
 
@@ -41,7 +41,7 @@ This version keeps the v3 IndexedDB database when served from the same origin an
 
 With Node 22+, Playwright available as test tooling and Edge installed, run node tests/ui/browser.cjs . ui-shots. The first argument can instead point to the extracted Pages package. TEST_CHANNEL selects an installed Chromium channel. This is a development check only. No runtime library is loaded by the UI. See README.md for Persian installation steps.
 
-For a local Chromium binary set CHROMIUM to its absolute path. Both browser scripts start an ephemeral loopback server. Install Playwright as development tooling outside the static site. The regression run used Node 24 and Playwright 1.62.1. The legacy compatibility check accepts PORTFOLIO_PREVIOUS pointing to a trusted, extracted 3.2 root. Without it, the test uses the current encryption module for its round trip.
+For a local Chromium binary set CHROMIUM to its absolute path. The browser, maintenance and close scripts each start an ephemeral loopback server. The close script also runs dashboard.cjs. To exercise the historical encryption module set PORTFOLIO_330 to a trusted extracted 3.3.0 root. Install Playwright as development tooling outside the static site. The regression run used Node 24 and Playwright 1.62.1. The legacy compatibility check accepts PORTFOLIO_PREVIOUS pointing to a trusted, extracted 3.2 root. Without it, the test uses the current encryption module for its round trip.
 
 ```sh
 python -m pip install -r requirements.txt
@@ -55,7 +55,7 @@ CHROMIUM=/usr/bin/chromium PORTFOLIO_PREVIOUS=../orig node tests/ui/maintenance.
 
 ## Persistence and compatibility
 
-Database version 1 still contains the private store and key v3 with data and history. The separate v3-revision key defaults to zero. Updates compare the revision and previous value inside a single read-write transaction. Recovery adds the damaged record under a unique v3-corrupt- key in the same transaction. A transaction failure rolls back both operations. Raw JSON download represents ordinary JSON values exactly. The local archive preserves structured-clone values even if a cycle or BigInt needs a readable fallback in JSON. Storage failure or deletion of the database itself cannot be repaired by the recovery screen.
+Database version 1 still contains the private store and key v3 with data and history. The separate v3-revision key defaults to zero. Updates compare the revision and previous value inside a single read-write transaction. Recovery adds the damaged record under a unique v3-corrupt- key in the same transaction. A transaction failure rolls back both operations. The encrypted recovery download preserves ordinary JSON values after decryption. The local archive preserves structured-clone values even if a cycle or BigInt needs a readable fallback in JSON. Storage failure or deletion of the database itself cannot be repaired by the recovery screen.
 
 js/core/user.js remains in use for the demo constructor, news filtering and legacy user-key migration tests. js/services/db.js keeps the older user and preImport helpers separate from the active v3 write path. schemas/user.json documents the legacy user payload. The current input guard lives in js/core/shape.js and js/core/finance.js. The unused watchImport export was removed. sw.js continues to bypass watch.enc so a private file cannot enter the cache. assets/fonts/.gitkeep is a historical directory marker. The font and OFL license are the runtime assets.
 
@@ -66,4 +66,4 @@ js/core/user.js remains in use for the demo constructor, news filtering and lega
 - chains.json is the legacy EVM network catalog. rpc.json, indexer.json and token_overrides.json are intentionally empty compatibility templates for earlier adapters. The v3 client uses js/services/networks.js and local settings. Editing those templates does not configure the active client. All config files are public. Never put a secret or personal address in them.
 - The v3 storage schema and the public schemaVersion 2 for older datasets are independent of the release number.
 
-For a release comparison run `python tests/verify_archive.py ../input.zip`, where the argument is the original 3.2 ZIP. This checks retention of files, selected byte-for-byte invariants, the precache list and a short list of forbidden client API names. It is a targeted regression check.
+For a release comparison run `python tests/verify_archive.py ../input.zip`, with the accepted source ZIP identified in REPORT-FA.md. This checks retention of files, selected byte-for-byte invariants, the precache list and a short list of forbidden client API names. It is a targeted regression check.

@@ -5,6 +5,25 @@ const DAY_MS=86400000
 const STALE_WALLET_MS=36*3600000
 const FLOW_TYPES=new Set(['income','expense','deposit','withdraw','fee','interest','dps'])
 
+// Core valuation reports the label and the missing unit. Resolve the
+// identifier against the same underlying records, never store a display label.
+function missingFix(c,m){
+  const manual=target=>({type:'manual_quote',target,label:'ثبت قیمت دستی'})
+  if(m.cached)return {type:'route',target:'wallet',label:'همگام‌سازی کیف'}
+  if(m.ccy==='IRT'&&!c.p?.fx)return manual('fx')
+  if(m.ccy==='USDT'&&!c.p?.USDT)return manual('USDT')
+  if(m.assetId||m.id)return manual(m.assetId||m.id)
+  const keys=new Set((c.f?.assets??[]).filter(a=>a.name===m.label||a.id===m.label).map(a=>a.id))
+  for(const w of c.f?.wallets??[]){
+    if(!w.enabled||w.role==='watch')continue
+    for(const t of c.latest?.(w)?.tokens??[]){
+      if(t.symbol===m.label&&!t.cached)keys.add(w.chain+':'+w.address+':'+t.id)
+    }
+  }
+  if(keys.size===1)return manual([...keys][0])
+  return {type:'route',target:'accounts',label:'بررسی شناسهٔ دارایی'}
+}
+
 // Audit all 5 data quality dimensions and provide a concrete one-tap fix descriptor for each issue.
 export function dataQualityAudit(c,nowMs=Date.now()){
   const f=c?.f??{accounts:[],assets:[],entries:[],wallets:[],loans:[],manual:{}}
@@ -50,7 +69,7 @@ export function dataQualityAudit(c,nowMs=Date.now()){
     missingRatesCount++
     push('missingRates','high','بدون قیمت یا نرخ: '+m.label,
       m.cached?'موجودی کش‌شده و خارج از جمع است.':'این قلم به‌علت نبود قیمت از جمع ثروت حذف شده است.',
-      {type:'manual_quote',target:m.label,label:'ثبت قیمت دستی'})
+      missingFix(c,m))
   }
 
   // 3) Duplicate records (custody overlap + duplicate non-chainOnly ledger entries)

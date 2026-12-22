@@ -54,7 +54,7 @@ export function chart(series,keys=['value'],mini=false,mode='line'){
  let focus=series.length-1,move=()=>{},pointer=()=>{}
  keys.forEach((key,i)=>{
    const dot=svg('svg',{width:9,height:9,'aria-hidden':true})
-   dot.append(svg('rect',{x:1,y:1,width:7,height:7,rx:2,fill:colors[i]}))
+   dot.append(svg('rect',{x:1,y:1,width:7,height:7,rx:4,fill:colors[i]}))
    const control=button([dot,titles[key]??key],()=>{
      if(visible.has(key)&&visible.size===1)return
      if(visible.has(key))visible.delete(key);else visible.add(key)
@@ -71,7 +71,7 @@ export function chart(series,keys=['value'],mini=false,mode='line'){
   if(bars)values.push(0n)
   let lo=values.reduce((a,b)=>a<b?a:b),hi=values.reduce((a,b)=>a>b?a:b)
   if(lo===hi){const pad=(hi<0n?-hi:hi)/10n||1n;lo-=pad;hi+=pad}
-  const L=66,R=W-12,T=16,B=H-32,step=(R-L)/(series.length-(bars?0:1))
+  const L=54,R=W-12,T=16,B=H-32,step=(R-L)/(series.length-(bars?0:1))
   const x=i=>L+(i+(bars?.5:0))*step,y=v=>B-ratio(dec(v)-lo,hi-lo)*(B-T)
   g.setAttribute('viewBox','0 0 '+W+' '+H);g.replaceChildren()
   const defs=svg('defs');g.append(defs)
@@ -139,6 +139,7 @@ export function chart(series,keys=['value'],mini=false,mode='line'){
   }
   move(focus)
  }
+ g.onpointerdown=e=>pointer(e)
  g.onpointermove=e=>pointer(e)
  g.onpointerleave=()=>{box.classList.remove('tracking');move(focus)}
  g.onkeydown=e=>{
@@ -152,12 +153,12 @@ export function chart(series,keys=['value'],mini=false,mode='line'){
 export function ring(parts,center,caption){
  const shown=isPrivate()?'••••':center
  const g=svg('svg',{viewBox:'0 0 180 180',class:'ring amount',role:'img','aria-label':isPrivate()?caption:caption+' '+center})
- const arc=(r,attrs)=>svg('circle',{cx:90,cy:90,r,fill:'none','stroke-width':13,transform:'rotate(-90 90 90)',...attrs})
- g.append(arc(75,{stroke:'var(--line)'}))
+ const arc=(r,attrs)=>svg('circle',{cx:90,cy:90,r,fill:'none','stroke-width':20,transform:'rotate(-90 90 90)',...attrs})
+ g.append(arc(74,{stroke:'var(--line)'}))
  let offset=0
  for(const [i,p] of parts.entries()){
    const length=Math.max(0,Math.min(100-offset,p.percent))
-   if(length>0)g.append(arc(75,{pathLength:100,stroke:p.color,'stroke-dasharray':Math.max(0,length-(parts.length>1?.75:0))+' 100','stroke-dashoffset':-offset,class:'arc'}))
+   if(length>0)g.append(arc(74,{pathLength:100,stroke:p.color,'stroke-dasharray':Math.max(0,length-(parts.length>1?.75:0))+' 100','stroke-dashoffset':-offset,class:'arc'}))
    offset+=length
  }
  const a=text(90,91,shown);a.setAttribute('class','ringvalue')

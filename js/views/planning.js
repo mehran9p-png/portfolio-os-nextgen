@@ -92,7 +92,7 @@ export function goals(c){
 
      const chartView=res.projection&&res.projection.rows.length>1
        ?stack(
-           h('small','muted','افق نمودار دقیقاً برابر مهلت هدف ('+n(String(res.projection.horizonMonths),0)+' ماه'+(res.projection.capped?' · سقف نمایش ۶۰۰ ماه':'')+') · برآورد احتمالی بدون قطعیت'),
+           h('small','muted','افق نمودار دقیقاً برابر مهلت هدف ('+n(String(res.projection.horizonMonths),0)+' ماه) · ۲۴۰ مسیر تا '+when(res.effectiveDeadline)+' · تا ۳۱ روز یک واریز و پس از آن ماه‌های تقویمی با احتساب ماه ناقص'),
            chart(res.projection.rows,['mid','low','high','idle','real']),
            table(['محافظه‌کار (صدک ۱۰)','میانه (صدک ۵۰)','خوش‌بین (صدک ۹۰)','پول راکد','همگام تورم'],
              [[res.projection.low,res.projection.mid,res.projection.high,res.projection.idle,res.projection.real].map(x=>money(c,x,'USD'))]))
@@ -275,10 +275,12 @@ export function risk(c){
  function draw(){
    try{
      current=readInputs()
+     if(dec(current.cutUsd)<0n||(!current.assetId&&dec(current.cutUsd)>0n))throw Error('cut')
      const res=runScenarioStress(c,{
        shocks:{crypto:current.crypto,stock:current.stock,gold:current.gold,fx:current.fx,loanRate:current.loanRate},
        action:{assetId:current.assetId,cutUsd:current.cutUsd,cashDeltaUsd:current.cashDeltaUsd}
      })
+     saveBtn.disabled=false
      const warns=res.warnings.map(w=>h('div','strip '+(w.severity==='high'?'loss':'warn'),w.message))
      const kpis=h('div','kpiStrip',
        h('div','kpiCard',h('small','','ثروت خالص فوری (قبل ← بعد)'),
@@ -340,6 +342,7 @@ export function risk(c){
        goalRows.length?stack(h('h3','','اثر بر اهداف مالی'),
          table(['هدف','پیشرفت قبل','پیشرفت بعد','پس‌انداز ماهانهٔ لازم جدید','بازهٔ برآوردی در مهلت'],goalRows)):null))
    }catch{
+     saveBtn.disabled=true
      scOut.replaceChildren(h('p','loss','نرخ ارز و ورودی‌ها را بررسی کنید.'))
    }
  }

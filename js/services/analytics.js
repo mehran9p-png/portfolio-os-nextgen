@@ -28,6 +28,8 @@ function buildPricesForDate(f,history,targetDate){
    prices={...raw?.prices,fx:raw?.usdIrt??raw?.prices?.fx}
    walletPrices={...raw?.prices}
    for(const [key,q] of Object.entries(f.manual??{}))if(q.ts?.slice(0,10)===date)walletPrices[key]=q.value
+   // Convert USD quotes with the same dated FX rate used for the portfolio total.
+   if(f.manual?.fx?.ts.slice(0,10)===date)prices.fx=f.manual.fx.value
    for(const a of f.assets??[]){
      if(a.override&&a.priceDate<=date)prices[a.id]=a.price
      else if(a.ccy==='IRT'&&raw?.tehran?.[a.id])prices[a.id]=raw.tehran[a.id]

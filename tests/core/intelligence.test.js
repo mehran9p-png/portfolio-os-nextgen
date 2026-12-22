@@ -71,11 +71,11 @@ test('I2) radarWarnings: severity-ranked warnings covering concentration, liquid
   // BTC is 60% vs 25% stop (+35% > 15%) -> high severity warning
   assert.equal(rad.status,'نیازمند اقدام فوری')
   assert.ok(rad.highCount>=1)
-  assert.ok(rad.warnings.some(w=>w.category==='تمرکز'&&w.severity==='high'))
-  assert.ok(rad.warnings.some(w=>w.category==='نقدینگی'))
-  assert.ok(rad.warnings.some(w=>w.category==='تخصیص'))
-  assert.ok(rad.warnings.some(w=>w.category==='پشتیبان'))
-  assert.ok(rad.warnings.some(w=>w.category==='کیفیت داده'))
+  assert.ok(rad.warnings.flatMap(a=>a.signals).some(w=>w.category==='تمرکز'&&w.severity==='high'))
+  assert.ok(rad.warnings.flatMap(a=>a.signals).some(w=>w.category==='نقدینگی'))
+  assert.ok(rad.warnings.flatMap(a=>a.signals).some(w=>w.category==='تخصیص'))
+  assert.ok(rad.warnings.flatMap(a=>a.signals).some(w=>w.category==='پشتیبان'))
+  assert.ok(rad.warnings.flatMap(a=>a.signals).some(w=>w.category==='کیفیت داده'))
   // Strictly ordered: high before medium before low
   const order={high:0,medium:1,low:2}
   for(let i=1;i<rad.warnings.length;i++){

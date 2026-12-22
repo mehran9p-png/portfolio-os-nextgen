@@ -1,32 +1,76 @@
-# Portfolio OS 3.3.0 — Next-Generation Transformation (NextGen Verification)
+# وضعیت Portfolio OS 3.3.0
 
-Local release checks use synthetic profiles, local fixtures and mocked service responses. The packaged public JSON is separately checked for schema compliance. Reproduction commands and environment variables are in DEVELOPMENT.md.
+## نتیجهٔ ممیزی نسخهٔ منبع
 
-## Step Zero Base Proof
+هر هفت مورد با دادهٔ ساختگی آزموده شد. زیپ شامل ۱۹۰ فایل و ۲۷ پوشهٔ ثبت‌شده است. انتشار، کامیت، تغییر دسترسی مخزن و اتصال به سرویس مالی انجام نشد. نمونه‌های آزمون از داده‌های شخصی استفاده نمی‌کنند. داده‌های عمومی و تصاویر موجود در زیپ مبنا بدون تغییر نگهداری شده‌اند. تصاویر پوشهٔ `screenshots` مستندات تاریخی‌اند.
 
-- **Routes**: 19 routes preserved (`home`, `ledger`, `accounts`, `wallet`, `balance`, `activity`, `stocks`, `loans`, `budget`, `treasury`, `opportunities`, `markets`, `risk`, `goals`, `report`, `news`, `bell`, `sources`, `settings`).
-- **Storage**: IndexedDB `portfolio-os-v3:<pathname>` (`private` object store). Core keys `v3` and `v3-revision` in `js/services/db.js` are byte-for-byte unchanged. All newly persisted next-gen data (`scenarios`, `goalPlans`, `alerts`, `decisions`, `rebalanceAssumptions`) lives under an isolated separate key `nextgen-ext` in `js/services/workspace.js` so `shape.js` and previous 3.3.0 encrypted backups stay 100% compatible and lossless.
-- **Base Tests Proven Before Changes**: 65 / 65 Node tests PASS, 31 / 31 Pytest PASS, `pipeline.validate` PASS, 68 static precache files (`1c8e6f22d18aed07`) with local `./assets/fonts/Vazirmatn.woff2`.
-- **Upgraded PWA Precache & Cache Version**: Expanded from 68 to **72** static precache files in `sw.js` (adding `./js/services/workspace.js`, `./js/services/scenarios.js`, `./js/services/goals.js`, `./js/services/quality.js`), including local `./assets/fonts/Vazirmatn.woff2`. Cache name bumped from `1c8e6f22d18aed07` to **`531e9eb26c4a69ec`**. `screenshots/`, `REPORT-FA.md`, and `STATUS.md` are verified strictly outside the precache.
+| ردیف | درخواست | وضعیت | شاهد و نتیجهٔ آزمون |
+|---|---|---|---|
+| ۱ | مهلت هدف و احتمال تحقق | انجام‌شده | در G2 برای ۳۱ روز و هدف ۲۰۰ از موجودی صفر، واریز لازم ۲۰۰ شد. برای ۳۰ سال با ۳۶۰ واریز ۱۰۰ و بازده و نوسان صفر، میانهٔ پایان ۳۶٬۰۰۰ و احتمال میانه ۱۰۰٪ شد. ۶۱۲ و ۱۲۱۲ ماه هم کامل محاسبه شدند. G3 تغییرات روزانهٔ افق را برای ۷۳۱ تاریخ آزمود. |
+| ۲ | یک لایهٔ توجه در خانه | انجام‌شده | در آزمون مرورگر `close.cjs` یک دفتر خالی سه جای خالی داشت. در دفتر آرام دو نامزد و یک جایگاه «مورد دیگری نیست» بدون دکمه دیده شد. فقط یک فهرست اولویت‌ها وجود داشت و نوار هشدار موازی، کارت شمارش سلامت و چیپ هشدار تفکیک دیده نشدند. |
+| ۳ | پشتیبان تحلیلی و سازگاری | انجام‌شده | B1 جدایی کلیدها را تأیید کرد. B2 و آزمون مرورگر هر دو فایل رمزدار را روی نصب خالی بازیابی کردند. پس از بازیابی فایل هستهٔ ۳٫۳٫۰، تحلیل‌ها برابر نسخهٔ پیشین ماندند. رمز غلط، فایل ناقص و تغییر متن رمز رد شدند. دفتر، گزارش، برنامه و نسخهٔ بازیابی خام نیز به صورت رمزدار دریافت و در آزمون باز شدند. |
+| ۴ | گزارش و راستی‌آزمایی | انجام‌شده | `tests/verify_archive.py` هویت مبنا، فایل‌های قفل‌شده، سه خط تاریخی، نام کش و تطابق تمام مسیرهای پیش‌کش با درخت استخراج‌شده را بررسی کرد. شمارش آزمون‌ها در جدول زیر از اجرای نهایی است. |
+| ۵ | کسر هزینه‌ها از بازتوازن | انجام‌شده | R1 با ۱٪ کارمزد و ۷٫۵٪ مالیات فروش، کاهش قدرت خرید و تطبیق مبلغ تک‌تک ردیف‌ها، هزینه‌ها و نقد را تا ۱۸ رقم اعشار آزمود. حالت فقط واریز فروش و مالیات نداشت. ورودی‌ها ثابت ماندند و هیچ سفارشی ارسال نشد. |
+| ۶ | اتصال قیمت بر اساس شناسه | انجام‌شده | با کلیک روی اصلاح «طلای ۱۸» در فرم واقعی، شناسهٔ `GOLD18` پر شد. در Q1 دو واحد با قیمت ۵٬۰۰۰٬۰۰۰ تومان و نرخ ۱۰۰٬۰۰۰ به ارزش ۱۰۰ دلار رسیدند و از فهرست بی‌قیمت‌ها خارج شدند. در حالت نام تکراری کاربر به بررسی شناسه هدایت شد. |
+| ۷ | تجمیع هشدارها و چاپ محدود | انجام‌شده | در A1 چهار سیگنال stop، drift، hhi و price برای BTC در یک ردیف با کلید یکتا قرار گرفتند. هر پنج دستهٔ قاعده باقی ماندند. با فیلتر بدون نتیجه، پیش‌نمایش چاپ Chromium فقط پنج بخش گزارش را داشت. PDF در حافظه ساخته شد و پس از چاپ فیلتر برگشت. |
 
-## Test Results
+## مشخصات بازتولید
 
-| Check | Scope | Result |
-| --- | --- | --- |
-| Node (`tests/core/*.test.js`) | Audited core financial regression (53), Part 2 + daily/TWR reconciliation (8), Intelligence Layer (4, `I3` updated for exact fresh-deposit math), and new Next-Gen suite in `tests/core/nextgen.test.js` (11 tests covering all 6 mandatory counterexamples, monthly decomposition, goals engine, 5-rule smart alerts, decision journal, data quality center, scenario comparison, and old 3.3.0 encrypted backup compatibility) | **76 / 76 PASS** (0 fail) |
-| Pytest & `pipeline.validate` | Public feeds, failure and timestamp handling, outlier rejection, schema validation, file allowlist, workflow pins and configuration inventory | **31 / 31 PASS** + `pipeline.validate` PASS |
-| Archive Integrity (`tests/verify_archive.py`) | Unchanged `index.html`/CSP, `assets/`, `data/`, `config/`, `demo.json`, `manifest.webmanifest`, selected regression suites, zero `innerHTML` or signing/sending methods in `js/`, complete SW module list | **PASS** |
-| Browser E2E & layout sweep | Local Chromium on loopback (`127.0.0.1`), 19 routes × 4 widths (340, 390, 768, 1366) × 2 themes (dark, light) = **152 viewports**, CSP verification, SW active (`531e9eb26c4a69ec`) + offline reload, Vazirmatn loaded, zero page overflow, zero clipped `bdi.amount`, zero external requests, single search/filter per screen, all feature E2E flows (`#home`, `#risk`, `#goals`, `#bell`, `#balance`, `#report`, `#sources`), multi-tab IndexedDB conflict protection, PBKDF2(600k)+AES-GCM backup export/dry-run/restore | **152 / 152 PASS** |
-| Hidden-Amounts Privacy Audit | Verified across 9 views (`home`, `risk`, `goals`, `balance`, `report`, `bell`, `sources`, `ledger`, `loans`) with `private` mode ON: `bdi.amount`, `data-value`, `title`, SVG chart Y-axis ticks, `output.readout` values, sparkline/ring aria-labels, and closed `<dialog>` DOM all masked/cleared with zero monetary leaks | **PASS** |
+| کنترل | نتیجه |
+|---|---|
+| Node.js 24.22.3 | ۸۳ از ۸۳ موفق، صفر رد یا حذف‌شده |
+| pytest روی Python 3.12.14 | ۳۱ از ۳۱ موفق |
+| Ruff و اعتبارسنجی محلی pipeline | موفق |
+| Chromium و Playwright 1.62.1 | ۱۹ مسیر در ۶ عرض و دو پوسته، ۲۲۸ ترکیب موفق. پنهان‌سازی در ۱۹ مسیر جداگانه بررسی شد. |
+| پیش‌کش ثابت | ۷۲ فایل، شناسهٔ `33d424f98a2922f6` |
+| نام کامل کش | حاصل پیوستن `portfolio-`، محدودهٔ ثبت سرویس‌ورکر، `-` و شناسهٔ بالا |
 
-## Safety & Immutability Locks
+زیپ مبنا با ۱۸۹ فایل و ۲۱۶ ورودی، ۷۸ آزمون Node و ۳۱ آزمون pytest شناسایی شد. نام محلی آن `portfolio-os-source.zip` بود. اثر انگشت آن با مبنای درخواستی `portfolio-os-source_1_sft2.zip` یکسان است.
 
-- All 23 frozen files verified byte-for-byte identical via SHA-256 against the audited 3.3.0 archive: `index.html`, `demo.json`, `manifest.webmanifest`, all 11 files in `js/core/` (including `decimal.js`, `books.js`, `finance.js`, `ledger.js`, `custody.js`, `wallet.js`, `returns.js`, `plan.js`, `user.js`, `legs.js`, `shape.js`), `js/services/crypto.js`, `js/services/db.js`, `js/services/profile.js`, `js/services/notifications.js`, `js/services/rpc.js`, `tests/core/release.test.js`, `tests/core/coverage.test.js`, `tests/core/custody.test.js`, and `tests/core/startup.test.js`.
-- The Content-Security-Policy meta tag in `index.html` is unchanged (`script-src 'self'`, `font-src 'self'`, `object-src 'none'`).
-- PBKDF2 (600,000 iterations) + AES-GCM (256-bit) backup encryption is unchanged; previous 3.3.0 encrypted backups decrypt, pass `check()`, and operate seamlessly alongside the separate `nextgen-ext` IndexedDB key.
-- Zero `innerHTML` usage across `js/`, zero external CDNs, fonts, analytics, or personal-data requests, zero signing/sending methods. Alerts are strictly in-app with zero monetary amounts in notification text.
-- **40 verification screenshots** (10 routes × mobile 340px and desktop 1366px × light and dark, including `risk`, `goals`, `sources`, `ledger`, `home`, `balance`, `bell`, `report`, `settings`, `wallet`) and `REPORT-FA.md` reside inside the zip but strictly outside the `sw.js` PWA precache.
+`a5501775f196383eaa60df5094ae64ba233f2d5993e0593efe05497d02d9bc22`
 
-## Honest Operational Boundaries
+فهرست ثابت از صفحهٔ ورودی، مانیفست، نمونه و همهٔ فایل‌های چهار پوشهٔ assets و config و css و js بازسازی شد. شناسهٔ قبلی `0226a4d0da9b6b00` بود. شناسهٔ جدید ۱۶ رقم اول SHA-256 محتوای متصل به ترتیب فهرست است. درخواست ریشه و داده‌های عمومی جدا از این فهرست‌اند. گزارش‌ها، تصاویر ممیزی و آزمون‌ها در آن نیستند.
 
-No live wallet or provider calls, hosted GitHub Actions workflows, GitHub Pages deployment, or OS push notifications were executed or tested for this release. Browser coverage is limited to local Chromium. Private IndexedDB storage depends on browser retention and free disk space. Rebalancing plans are strictly calculation-only with editable fee/tax assumptions and never execute orders automatically. Scenarios, Monte Carlo percentiles, and empirical goal probability bands are non-deterministic estimates grounded in stated assumptions and available history.
+## قفل‌ها و شش مثال مالی
+
+ده فایل دیگر هسته و همچنین `js/core/finance.js` نسبت به زیپ پذیرفته‌شده بایت‌به‌بایت ثابت مانده‌اند. تفاوت تاریخی finance.js با نسخهٔ قدیمی‌تر دقیقاً سه خط افزوده است. یک توضیح و دو خط اعمال نرخ دستی همان روز و نرخ جاری پیش از تبدیل قیمت دلاری، دنبالهٔ صحیح `[20,20,20]` را به جای `[20,10,20]` حفظ می‌کنند. آزمون `tests/core/dashboard.test.js` رفتار را بررسی می‌کند. ممیز با حذف همان سه خط فقط در حافظه، هش قدیمی را هم کنترل می‌کند.
+
+- هش کنونی finance.js برابر `d1395c9f263f99b0c898d387b6592310b2e16db6f5aad13b220ae4c9dcfe2394` است.
+- هش قبل از اصلاح سه‌خطی برابر `1a74ad4148c189b83dfd111291dd0577c95918eca046b686b7e465739057080e` است.
+- فایل‌های crypto.js، db.js، profile.js، صفحهٔ ورودی و مانیفست با مبنا تطبیق داده شدند. بدنهٔ آزمایشگاه `#risk` و سرویس سناریوها تغییر نکردند. کد قدیمی درخواست مجوز اعلان غیرفعال شد. هشدارها محلی‌اند. اتصال کیف همچنان فقط خواندنی است.
+- C1 تا C6 همگی موفق بودند. واریزهای لازم ۶۰۰ و حدود ۱٬۱۳۳٫۳۳ شدند. بدون نرخ دلار، اقساط ریالی حفظ شدند و مبلغ دلاری همراه هشدار `null` بود. نقد منفی ۳۵۰ با ناخالص ۶۵۰ و خالص ۵۵۰ تطبیق داشت. برای برش ۲٬۶۰۰ از ۲٬۰۰۰ هشدار مازاد ۶۰۰ تولید شد. شوک ترکیبی با مبنا و ترتیب مشخص دارایی دلاری را دوباره نزد. شوک وام فقط اقساط آینده را تغییر داد.
+
+روش محاسبه، محدودیت‌ها و دستورهای اجرا در [گزارش تحویل](REPORT-FA.md) آمده‌اند.
+
+## فایل‌های تغییرکرده نسبت به زیپ مبنا
+
+- `DASHBOARD-FA.md`
+- `DEVELOPMENT.md`
+- `README.md`
+- `REPORT-FA.md`
+- `STATUS.md`
+- `css/wealth.css`
+- `js/app.js`
+- `js/services/goals.js`
+- `js/services/intelligence.js`
+- `js/services/notifications.js`
+- `js/services/quality.js`
+- `js/services/workspace.js`
+- `js/ui/dom.js`
+- `js/ui/financial.js`
+- `js/ui/studio.js`
+- `js/views/books.js`
+- `js/views/control.js`
+- `js/views/planning.js`
+- `js/views/wealth.js`
+- `sw.js`
+- `tests/core/intelligence.test.js`
+- `tests/core/nextgen.test.js`
+- `tests/ui/browser.cjs`
+- `tests/ui/dashboard.cjs`
+- `tests/ui/maintenance.cjs`
+- `tests/verify_archive.py`
+
+## فایل افزوده‌شده
+
+- `tests/ui/close.cjs`

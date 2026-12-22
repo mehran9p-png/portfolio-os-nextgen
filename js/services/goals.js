@@ -1,10 +1,9 @@
 import {dec,fmt,mul,div,sum} from '../core/decimal.js'
-import {month} from '../core/books.js'
+import {month,jalali} from '../core/books.js'
 import {goalsAt,monthlyGrowth,simulation} from '../core/finance.js'
 
 const ONE=dec('1')
 const DAY_MS=86400000
-const MONTH_MS=2629800000
 const MIN_HISTORY_MONTHS=3
 
 const sortBig=(arr)=>[...arr].sort((a,b)=>a>b?1:a<b?-1:0)
@@ -19,7 +18,20 @@ export function monthsToDeadline(todayStr,deadlineStr){
   if(!todayStr||!deadlineStr)return 0
   const a=Date.parse(todayStr),b=Date.parse(deadlineStr)
   if(!Number.isFinite(a)||!Number.isFinite(b)||b<=a)return 0
-  return Math.max(1,Math.ceil((b-a)/MONTH_MS))
+  // A short first period is one deposit. Respect anniversaries in both
+  // the Persian date selector and the ISO calendar used by saved goals.
+  if(b-a<=31*DAY_MS)return 1
+  const [y,m,d]=todayStr.split('-').map(Number)
+  const [yy,mm,dd]=deadlineStr.split('-').map(Number)
+  const iso=(yy-y)*12+mm-m+Number(dd>d)
+  const [jy,jm]=jalali(todayStr).split('/').map(Number)
+  const [jy2,jm2]=jalali(deadlineStr).split('/').map(Number)
+  const periods=(jy2-jy)*12+jm2-jm
+  if(jy2<1200||jy2>=1600)return iso
+  // Use the later of the two calendar boundaries for each deposit.
+  // Special-casing only the anniversary can make a longer term shorter.
+  const persian=periods+Number(deadlineStr>month(todayStr,periods))
+  return Math.min(iso,persian)
 }
 
 // Extract monthly net contribution series from continuous flow observations.
@@ -131,6 +143,11 @@ function attainmentProbabilityPct(startUsd,goalUsd,months,monthlyUsd,annual,vol)
   const m=maxBig(0n,monthlyUsd)
   const growth=monthlyGrowth(annual)
   const sigma=div(String(vol??'0'),'346.41016151377546')
+  if(!sigma){
+    let end=start
+    for(let i=0;i<months;i++)end=mul(end,growth)+m
+    return end>=target?100:0
+  }
   const count=240
   let seed=341
   const rand=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return BigInt(seed)*ONE/4294967296n}
@@ -145,6 +162,21 @@ function attainmentProbabilityPct(startUsd,goalUsd,months,monthlyUsd,annual,vol)
   }
   const hits=paths.filter(v=>v>=target).length
   return Math.round(hits*100/count)
+}
+
+// The frozen solver returns null beyond 100 years. Continue its recurrence
+// over the whole term, including its final rounding correction.
+function paymentAtDeadline(start,target,months,annual){
+  const result=goalsAt(start,target,months,annual)
+  if(result!=null)return result
+  const growth=monthlyGrowth(annual)
+  let capital=start,factor=0n
+  for(let i=0;i<months;i++){capital=mul(capital,growth);factor=mul(factor,growth)+ONE}
+  if(capital>=target)return 0n
+  const payment=div(target-capital,factor)
+  let end=start
+  for(let i=0;i<months;i++)end=mul(end,growth)+payment
+  return payment+maxBig(0n,target-end)
 }
 
 export function evaluateGoal(c,goal,ext=null,whatIf={}){
@@ -164,37 +196,36 @@ export function evaluateGoal(c,goal,ext=null,whatIf={}){
   const targetUsd=dec(goal.amount)
   const startUsd=whatIf.startUsdOverride!==undefined?whatIf.startUsdOverride:(c?.v?.net??null)
   const baseMonths=monthsToDeadline(todayStr,goal.date)
-  const horizonMonths=baseMonths+extraMonths
   const effectiveDeadline=extraMonths>0?month(goal.date,extraMonths):goal.date
+  const horizonMonths=monthsToDeadline(todayStr,effectiveDeadline)
   const plannedMonthlyUsd=maxBig(0n,dec(assumptions.monthly)+extraMonthlyUsd)
   const negativeStart=startUsd!=null&&startUsd<0n
 
   // Required monthly saving strictly using goal deadline horizon (never generic params.duration)
   let requiredMonthlyUsd=null
-  if(startUsd!=null&&horizonMonths>0&&horizonMonths<=1200){
+  if(startUsd!=null&&horizonMonths>0){
     requiredMonthlyUsd=negativeStart
-      ?goalsAt(0n,targetUsd-startUsd,horizonMonths,assumptions.annual)
-      :goalsAt(startUsd,targetUsd,horizonMonths,assumptions.annual)
+      ?paymentAtDeadline(0n,targetUsd-startUsd,horizonMonths,assumptions.annual)
+      :paymentAtDeadline(startUsd,targetUsd,horizonMonths,assumptions.annual)
   }
 
   const progressPct=startUsd!=null&&targetUsd>0n?div(startUsd,targetUsd)*100n:null
   const gapMonthlyUsd=requiredMonthlyUsd!=null?requiredMonthlyUsd-plannedMonthlyUsd:null
 
-  // Fan projection over exact deadline horizon (capped at 600 months for UI responsiveness)
-  const simMonths=Math.min(Math.max(horizonMonths,0),600)
-  const simRows=startUsd!=null&&simMonths>0
+  // Fan projection over exact deadline horizon
+  const simRows=startUsd!=null&&horizonMonths>0
     ?simulation(negativeStart?0n:startUsd,{
         annual:assumptions.annual,
         vol:assumptions.vol,
         inflation:assumptions.inflation,
         monthly:fmt(plannedMonthlyUsd),
-        duration:String(simMonths)
+        duration:String(horizonMonths)
       })
     :[]
   const end=simRows.at(-1)??null
   const projection=end?{
-    horizonMonths:simMonths,
-    capped:horizonMonths>600,
+    horizonMonths,
+    capped:false,
     low:end.low,
     mid:end.mid,
     high:end.high,
@@ -236,10 +267,9 @@ export function evaluateGoal(c,goal,ext=null,whatIf={}){
       basis:hist.reason
     }
   }else{
-    const simH=Math.min(horizonMonths,240)
-    const pLow=attainmentProbabilityPct(startUsd,targetUsd,simH,maxBig(0n,hist.p25Usd+extraMonthlyUsd),assumptions.annual,assumptions.vol)
-    const pMid=attainmentProbabilityPct(startUsd,targetUsd,simH,maxBig(0n,hist.medianUsd+extraMonthlyUsd),assumptions.annual,assumptions.vol)
-    const pHigh=attainmentProbabilityPct(startUsd,targetUsd,simH,maxBig(0n,hist.p75Usd+extraMonthlyUsd),assumptions.annual,assumptions.vol)
+    const pLow=attainmentProbabilityPct(startUsd,targetUsd,horizonMonths,maxBig(0n,hist.p25Usd+extraMonthlyUsd),assumptions.annual,assumptions.vol)
+    const pMid=attainmentProbabilityPct(startUsd,targetUsd,horizonMonths,maxBig(0n,hist.medianUsd+extraMonthlyUsd),assumptions.annual,assumptions.vol)
+    const pHigh=attainmentProbabilityPct(startUsd,targetUsd,horizonMonths,maxBig(0n,hist.p75Usd+extraMonthlyUsd),assumptions.annual,assumptions.vol)
     const ordered=[pLow,pMid,pHigh].sort((a,b)=>a-b)
     probability={
       status:'ok',
@@ -261,7 +291,7 @@ export function evaluateGoal(c,goal,ext=null,whatIf={}){
   let slippage='on_track'
   if(startUsd==null)slippage='unavailable'
   else if(startUsd>=targetUsd)slippage='achieved'
-  else if(baseMonths<=0)slippage='past_due'
+  else if(horizonMonths<=0)slippage='past_due'
   else if(
     (requiredMonthlyUsd!=null&&plannedMonthlyUsd<requiredMonthlyUsd)||
     (end!=null&&end.mid<targetUsd)||

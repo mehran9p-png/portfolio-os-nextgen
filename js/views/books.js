@@ -1,3 +1,4 @@
+import {decrypt} from '../services/crypto.js'
 import {chip} from '../ui/studio.js'
 import {h,button,field,form,row,stack,between,grid,panel,num,pct,table,when,today,n,toast,modal,close,select,tone,bar,pills,empty,confirmAction} from '../ui/dom.js'
 import {classes,units,editor,remove,opts,money,age,dateField,download,names,now} from '../ui/financial.js'
@@ -91,7 +92,8 @@ export function entry(c,e={}){
 }
 function csvImportPanel(c){
  const fieldLabels={id:'شناسه (id)',date:'تاریخ (date)',type:'نوع (type)',account:'حساب (account)',to:'مقصد (to)',asset:'دارایی (asset)',loan:'وام (loan)',qty:'مقدار (qty)',price:'قیمت (price)',fee:'کارمزد (fee)',category:'دسته (category)',note:'توضیح (note)',ref:'مرجع (ref)'}
- const input=h('input');input.type='file';input.accept='.csv,text/csv';input.setAttribute('aria-label','انتخاب فایل CSV')
+ if(c.f.settings.private)return panel(12,'ورود CSV','برای دیدن پیش‌نمایش دفتر، پنهان‌سازی را خاموش کنید.')
+ const input=h('input');input.type='file';input.accept='.csv,text/csv,.json,application/json';input.setAttribute('aria-label','انتخاب فایل CSV')
  const workspace=stack()
  let parsed=null,mapping={}
 
@@ -147,19 +149,29 @@ function csvImportPanel(c){
    const file=input.files?.[0]
    if(!file){parsed=null;workspace.replaceChildren();return}
    try{
-     parsed=parseRawCSV(await file.text())
-     if(!parsed.headers.length){toast('فایل CSV خالی است.');return}
-     mapping=guessCSVMapping(parsed.headers)
-     renderPreview()
+     workspace.replaceChildren()
+     const text=await file.text()
+     const preview=content=>{
+       parsed=parseRawCSV(content)
+       if(!parsed.headers.length){toast('فایل CSV خالی است.');return}
+       mapping=guessCSVMapping(parsed.headers)
+       renderPreview()
+     }
+     if(!text.trimStart().startsWith('{'))return preview(text)
+     modal('باز کردن دفتر رمزدار',form([field('secret','رمز فایل','','password',true)],async(v,el)=>{
+       const data=await decrypt(JSON.parse(text),v.secret)
+       if(data?.name!=='ledger.csv'||typeof data.content!=='string')throw Error('backup')
+       preview(data.content);el.reset();close()
+     },'باز کردن دفتر'))
    }catch{toast('خواندن فایل CSV ممکن نشد.')}
  }
  return panel(12,'ورود CSV با پیش‌نمایش، نگاشت ستون و گزارش خطا',stack(
-   h('label','','انتخاب فایل CSV برای بررسی پیش از ثبت',input),
+   h('label','','انتخاب فایل CSV یا دفتر رمزدار برای بررسی پیش از ثبت',input),
    workspace))
 }
 export function ledger(c){
  return grid(panel(12,null,between(h('h2','','دفتر یکپارچه'),row(button('ثبت رویداد',()=>entry(c),'primary','plus'),
-   button('واگرد',c.undo),button('خروجی CSV',()=>download('ledger.csv','\ufeff'+csv(c.f.entries))))),
+   button('واگرد',c.undo),button('خروجی CSV رمزدار',()=>download('ledger.csv','\ufeff'+csv(c.f.entries))))),
    new Set(c.f.entries.map(e=>e.date)).size<c.f.entries.length?h('p','warn','هشدار ترتیب هم‌روز · محاسبه به ترتیب ثبت است. فهرست زیر ثبت‌های تازه‌تر را ابتدا نشان می‌دهد.'):null,
    h('p','muted','قیمت واحد برای مبلغ نقدی یک است. خرید و فروش باید با ارز حساب یکسان باشد. مبلغ قسط از برنامهٔ وام پر می‌شود.'),
    table(['تاریخ','نوع','حساب','دسته','مقدار','قیمت واحد','کارمزد','توضیح','عملیات'],[...c.f.entries].reverse().sort((a,b)=>b.date.localeCompare(a.date)).map(e=>{
