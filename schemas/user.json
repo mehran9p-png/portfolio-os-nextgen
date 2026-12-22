@@ -1,0 +1,185 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "type": "object",
+ "properties": {
+  "version": {
+   "const": 2
+  },
+  "events": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^[a-fA-F0-9]{8}(-[a-fA-F0-9]{4}){3}-[a-fA-F0-9]{12}$"
+     },
+     "ts": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d\\d-\\d\\dT\\d\\d:\\d\\d:\\d\\d(\\.\\d+)?Z$"
+     },
+     "type": {
+      "enum": [
+       "buy",
+       "sell",
+       "deposit",
+       "withdraw",
+       "transfer",
+       "fee",
+       "adjust"
+      ]
+     },
+     "assetId": {"type":"string"},
+     "qty": {
+      "type": "string",
+      "pattern": "^-?[0-9]+(\\.[0-9]{1,18})?$"
+     },
+     "unitPrice": {
+      "type": "string",
+      "pattern": "^-?[0-9]+(\\.[0-9]{1,18})?$"
+     },
+     "priceCcy": {
+      "enum": [
+       "USD",
+       "IRT"
+      ]
+     },
+     "usdIrt": {
+      "type": "string",
+      "pattern": "^(?=.*[1-9])[0-9]+(\\.[0-9]{1,18})?$"
+     },
+     "note": {"type":"string"},
+     "tags": {
+      "type": "array",
+      "items": {"type":"string"}
+     },
+     "reason": {"type":"string"},
+     "emotion": {"type":"string"},
+     "horizon": {"type":"string"},
+     "confidence": {"type":"string"},
+     "txHash": {"type":"string"},
+     "logIndex": {"type":"string"}
+    },
+    "required": [
+     "id",
+     "ts",
+     "type",
+     "assetId",
+     "qty",
+     "unitPrice",
+     "priceCcy",
+     "usdIrt",
+     "note",
+     "tags"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "wallets": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "id": {"type":"string"},
+     "label": {"type":"string"},
+     "address": {"type":"string"},
+     "role": {
+      "enum": [
+       "mine",
+       "watch"
+      ]
+     },
+     "chains": {
+      "type": "array",
+      "items": {"type":"string"}
+     },
+     "enabled": {
+      "type": "boolean"
+     }
+    },
+    "required": [
+     "id",
+     "label",
+     "address",
+     "role",
+     "chains",
+     "enabled"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "liabilities": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "id": {"type":"string"},
+     "name": {"type":"string"},
+     "balance": {
+      "type": "string",
+      "pattern": "^-?[0-9]+(\\.[0-9]{1,18})?$"
+     },
+     "ccy": {
+      "enum": [
+       "USD",
+       "IRT"
+      ]
+     },
+     "rate": {
+      "type": "string",
+      "pattern": "^-?[0-9]+(\\.[0-9]{1,18})?$"
+     }
+    },
+    "required": [
+     "id",
+     "name",
+     "balance",
+     "ccy"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "settings": {
+   "type": "object"
+  },
+  "snapshots": {
+   "type": "array",
+   "items": {
+    "type": "object"
+   }
+  },
+  "rules": {
+   "type": "array",
+   "items": {
+    "type": "object"
+   }
+  },
+  "goals": {
+   "type": "array",
+   "items": {
+    "type": "object"
+   }
+  },
+  "targets": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": {
+    "type": "string",
+    "pattern": "^-?[0-9]+(\\.[0-9]{1,18})?$"
+   }
+  }
+ },
+ "required": [
+  "version",
+  "events",
+  "wallets",
+  "liabilities",
+  "settings",
+  "snapshots",
+  "rules",
+  "goals",
+  "targets"
+ ],
+ "additionalProperties": false
+}

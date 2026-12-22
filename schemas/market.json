@@ -1,0 +1,201 @@
+{
+  "type": "object",
+  "properties": {
+    "quotes": {
+      "type": "object",
+      "propertyNames": {
+        "enum": [
+          "BTC",
+          "ETH",
+          "SOL",
+          "USDT",
+          "USDC",
+          "TRX",
+          "TON",
+          "BNB",
+          "AVAX",
+          "POL",
+          "fx",
+          "usdtIrt",
+          "GOLD18",
+          "EMAMI"
+        ]
+      },
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "pattern": "^(?=.*[1-9])[0-9]+(\\.[0-9]{1,18})?$"
+          },
+          "source": {
+            "type": "string"
+          },
+          "asOf": {
+            "type": "string",
+            "format": "date-time",
+            "pattern": "^\\d{4}-\\d\\d-\\d\\dT\\d\\d:\\d\\d:\\d\\d(\\.\\d+)?Z$"
+          },
+          "stale": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "value",
+          "source",
+          "asOf",
+          "stale"
+        ]
+      }
+    },
+    "tehran": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^(TEDPIX|[آ-ی۰-۹0-9 ‌]{1,48})$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "pattern": "^(?=.*[1-9])[0-9]+(\\.[0-9]{1,18})?$"
+          },
+          "source": {
+            "type": "string"
+          },
+          "asOf": {
+            "type": "string",
+            "format": "date-time",
+            "pattern": "^\\d{4}-\\d\\d-\\d\\dT\\d\\d:\\d\\d:\\d\\d(\\.\\d+)?Z$"
+          },
+          "stale": {
+            "type": "boolean"
+          },
+          "previous": {
+            "type": "string",
+            "pattern": "^(?=.*[1-9])[0-9]+(\\.[0-9]{1,18})?$"
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "value",
+          "source",
+          "asOf",
+          "stale"
+        ]
+      }
+    },
+    "sources": {
+      "type": "object",
+      "propertyNames": {
+        "enum": [
+          "NerkhAra",
+          "Nobitex",
+          "CoinGecko",
+          "Coinbase BTC",
+          "Coinbase ETH",
+          "Coinbase SOL",
+          "Coinbase USDT",
+          "TSETMC",
+          "TEDPIX"
+        ]
+      },
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "success": {
+            "type": "string",
+            "format": "date-time",
+            "pattern": "^\\d{4}-\\d\\d-\\d\\dT\\d\\d:\\d\\d:\\d\\d(\\.\\d+)?Z$"
+          },
+          "ok": {
+            "type": "boolean"
+          },
+          "keys": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "ok"
+        ]
+      }
+    },
+    "history": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date",
+            "pattern": "^\\d{4}-\\d\\d-\\d\\d$"
+          },
+          "prices": {
+            "type": "object",
+            "propertyNames": {
+              "enum": [
+                "BTC",
+                "ETH",
+                "SOL",
+                "USDT",
+                "USDC",
+                "TRX",
+                "TON",
+                "BNB",
+                "AVAX",
+                "POL",
+                "fx",
+                "usdtIrt",
+                "GOLD18",
+                "EMAMI"
+              ]
+            },
+            "additionalProperties": {
+              "type": "string",
+              "pattern": "^(?=.*[1-9])[0-9]+(\\.[0-9]{1,18})?$"
+            }
+          },
+          "tehran": {
+            "type": "object",
+            "propertyNames": {
+              "pattern": "^(TEDPIX|[آ-ی۰-۹0-9 ‌]{1,48})$"
+            },
+            "additionalProperties": {
+              "type": "string",
+              "pattern": "^(?=.*[1-9])[0-9]+(\\.[0-9]{1,18})?$"
+            }
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "date",
+          "prices"
+        ]
+      }
+    },
+    "updated": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "^\\d{4}-\\d\\d-\\d\\dT\\d\\d:\\d\\d:\\d\\d(\\.\\d+)?Z$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "additionalProperties": false,
+  "required": [
+    "quotes",
+    "sources",
+    "history",
+    "updated"
+  ]
+}

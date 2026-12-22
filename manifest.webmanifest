@@ -1,0 +1,19 @@
+{
+  "name": "پرتفوی شخصی ۳",
+  "short_name": "پرتفوی",
+  "lang": "fa-IR",
+  "dir": "rtl",
+  "scope": "./",
+  "start_url": "./",
+  "display": "standalone",
+  "theme_color": "#080b10",
+  "background_color": "#080b10",
+  "icons": [
+    {
+      "src": "./assets/icons/app.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

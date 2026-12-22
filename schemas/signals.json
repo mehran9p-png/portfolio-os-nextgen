@@ -1,0 +1,58 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "type": "object",
+ "properties": {
+  "pegs": {
+   "type": "object",
+   "propertyNames": {"type": "string", "pattern": "^[A-Z][A-Z0-9_]{0,31}$"},
+   "required": [],
+   "additionalProperties": {
+    "type": "string",
+    "pattern": "^-?[0-9]+(\\.[0-9]{1,18})?$"
+   }
+  },
+  "gasGwei": {
+   "anyOf": [
+    {
+     "type": "string",
+     "pattern": "^-?[0-9]+(\\.[0-9]{1,18})?$"
+    },
+    {
+     "type": "null"
+    }
+   ]
+  },
+  "btcDominance": {
+   "type": "string",
+   "pattern": "^-?[0-9]+(\\.[0-9]{1,18})?$"
+  },
+  "fearGreed": {
+   "type": "string",
+   "pattern": "^-?[0-9]+(\\.[0-9]{1,18})?$"
+  },
+  "moves": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "assetId": {"type":"string"},
+     "pct": {
+      "type": "string",
+      "pattern": "^-?[0-9]+(\\.[0-9]{1,18})?$"
+     }
+    },
+    "required": [
+     "assetId",
+     "pct"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ "required": [
+  "pegs",
+  "gasGwei",
+  "moves"
+ ],
+ "additionalProperties": false
+}

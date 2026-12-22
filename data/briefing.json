@@ -1,0 +1,45 @@
+{
+  "auto": true,
+  "bullets": [
+    {
+      "assets": [
+        "BTC"
+      ],
+      "text": "Here’s what happened in crypto today",
+      "urls": [
+        "https://cointelegraph.com/news/what-happened-in-crypto-today"
+      ]
+    },
+    {
+      "assets": [],
+      "text": "Microsoft accelerates post-quantum encryption development: Reuters",
+      "urls": [
+        "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters"
+      ]
+    },
+    {
+      "assets": [
+        "ETH"
+      ],
+      "text": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+      "urls": [
+        "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027"
+      ]
+    },
+    {
+      "assets": [],
+      "text": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+      "urls": [
+        "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report"
+      ]
+    },
+    {
+      "assets": [],
+      "text": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
+      "urls": [
+        "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch"
+      ]
+    }
+  ],
+  "date": "2026-12-20"
+}

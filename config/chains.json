@@ -1,0 +1,22 @@
+{
+  "1": {
+    "name": "Ethereum",
+    "native": "ETH",
+    "default": true
+  },
+  "10": {
+    "name": "Optimism",
+    "native": "ETH",
+    "default": true
+  },
+  "8453": {
+    "name": "Base",
+    "native": "ETH",
+    "default": true
+  },
+  "42161": {
+    "name": "Arbitrum",
+    "native": "ETH",
+    "default": true
+  }
+}

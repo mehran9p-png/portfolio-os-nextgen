@@ -1,0 +1,35 @@
+{
+  "BTC": [
+    "bitcoin",
+    "btc",
+    "بیت کوین",
+    "بیت‌کوین"
+  ],
+  "ETH": [
+    "ethereum",
+    "eth",
+    "اتریوم"
+  ],
+  "SOL": [
+    "solana",
+    "sol",
+    "سولانا"
+  ],
+  "GOLD18": [
+    "gold",
+    "طلا"
+  ],
+  "USDT": [
+    "usdt",
+    "tether",
+    "تتر"
+  ],
+  "USDC": [
+    "usdc",
+    "usd coin"
+  ],
+  "usdIrt": [
+    "تومان",
+    "ریال"
+  ]
+}

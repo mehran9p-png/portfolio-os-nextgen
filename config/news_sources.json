@@ -1,0 +1,14 @@
+[
+  {
+    "name": "CoinDesk",
+    "url": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+    "lang": "en",
+    "trust": 8
+  },
+  {
+    "name": "Cointelegraph",
+    "url": "https://cointelegraph.com/rss",
+    "lang": "en",
+    "trust": 7
+  }
+]

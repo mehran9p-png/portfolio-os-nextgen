@@ -1,0 +1,42 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "type": "array",
+ "items": {
+  "type": "object",
+  "properties": {
+   "date": {
+    "type": "string",
+    "pattern": "^\\d{4}-\\d\\d-\\d\\d$"
+   },
+   "prices": {
+    "type": "object",
+    "propertyNames": {"type": "string", "pattern": "^[A-Z][A-Z0-9_]{0,31}$"},
+    "required": [],
+    "additionalProperties": {
+     "type": "string",
+     "pattern": "^(?=.*[1-9])[0-9]+(\\.[0-9]{1,18})?$"
+    }
+   },
+   "usdIrt": {
+    "anyOf": [
+     {
+      "type": "string",
+      "pattern": "^(?=.*[1-9])[0-9]+(\\.[0-9]{1,18})?$"
+     },
+     {
+      "type": "null"
+     }
+    ]
+   },
+   "backfilled": {
+    "type": "boolean"
+   }
+  },
+  "required": [
+   "date",
+   "prices",
+   "usdIrt"
+  ],
+  "additionalProperties": false
+ }
+}

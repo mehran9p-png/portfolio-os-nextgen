@@ -1,0 +1,82 @@
+{
+  "BTC": {
+    "class": "crypto",
+    "limitPct": 35,
+    "sources": [
+      {
+        "coin": "bitcoin",
+        "name": "coingecko"
+      },
+      {
+        "name": "coinbase",
+        "pair": "BTC-USD"
+      }
+    ]
+  },
+  "ETH": {
+    "class": "crypto",
+    "limitPct": 35,
+    "sources": [
+      {
+        "coin": "ethereum",
+        "name": "coingecko"
+      },
+      {
+        "name": "coinbase",
+        "pair": "ETH-USD"
+      }
+    ]
+  },
+  "GOLD18": {
+    "class": "gold",
+    "limitPct": 12,
+    "sources": []
+  },
+  "SOL": {
+    "class": "crypto",
+    "limitPct": 35,
+    "sources": [
+      {
+        "coin": "solana",
+        "name": "coingecko"
+      },
+      {
+        "name": "coinbase",
+        "pair": "SOL-USD"
+      }
+    ]
+  },
+  "USDC": {
+    "class": "stable",
+    "limitPct": 4,
+    "sources": [
+      {
+        "coin": "usd-coin",
+        "name": "coingecko"
+      },
+      {
+        "name": "coinbase",
+        "pair": "USDC-USD"
+      }
+    ]
+  },
+  "USDT": {
+    "class": "stable",
+    "limitPct": 4,
+    "sources": [
+      {
+        "coin": "tether",
+        "name": "coingecko"
+      },
+      {
+        "name": "coinbase",
+        "pair": "USDT-USD"
+      }
+    ]
+  },
+  "usdIrt": {
+    "class": "fx",
+    "limitPct": 12,
+    "sources": []
+  }
+}
