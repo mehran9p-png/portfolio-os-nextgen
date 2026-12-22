@@ -2,44 +2,42 @@
   "auto": true,
   "bullets": [
     {
+      "assets": [],
+      "text": "Gemini expands prediction market business as crypto trading slows",
+      "urls": [
+        "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows"
+      ]
+    },
+    {
+      "assets": [],
+      "text": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
+      "urls": [
+        "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover"
+      ]
+    },
+    {
+      "assets": [],
+      "text": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
+      "urls": [
+        "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report"
+      ]
+    },
+    {
       "assets": [
         "BTC"
       ],
-      "text": "Here’s what happened in crypto today",
+      "text": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
       "urls": [
-        "https://cointelegraph.com/news/what-happened-in-crypto-today"
+        "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data"
       ]
     },
     {
       "assets": [],
-      "text": "Microsoft accelerates post-quantum encryption development: Reuters",
+      "text": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
       "urls": [
-        "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters"
-      ]
-    },
-    {
-      "assets": [
-        "ETH"
-      ],
-      "text": "Ethereum wallets should be quantum-safe without moving funds in 2027",
-      "urls": [
-        "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027"
-      ]
-    },
-    {
-      "assets": [],
-      "text": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
-      "urls": [
-        "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report"
-      ]
-    },
-    {
-      "assets": [],
-      "text": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-      "urls": [
-        "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch"
+        "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act"
       ]
     }
   ],
-  "date": "2026-12-20"
+  "date": "2026-12-22"
 }
