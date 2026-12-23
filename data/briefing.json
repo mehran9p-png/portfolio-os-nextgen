@@ -3,41 +3,43 @@
   "bullets": [
     {
       "assets": [],
-      "text": "Gemini expands prediction market business as crypto trading slows",
+      "text": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
       "urls": [
-        "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows"
+        "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission"
       ]
     },
     {
       "assets": [],
-      "text": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
+      "text": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
       "urls": [
-        "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover"
+        "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger"
       ]
     },
     {
       "assets": [],
-      "text": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
+      "text": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
       "urls": [
-        "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report"
+        "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident"
       ]
     },
     {
       "assets": [
         "BTC"
       ],
-      "text": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+      "text": "Here’s what happened in crypto today",
       "urls": [
-        "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data"
+        "https://cointelegraph.com/news/what-happened-in-crypto-today"
       ]
     },
     {
-      "assets": [],
-      "text": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
+      "assets": [
+        "BTC"
+      ],
+      "text": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
       "urls": [
-        "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act"
+        "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades"
       ]
     }
   ],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
 }
