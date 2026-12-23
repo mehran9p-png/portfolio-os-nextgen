@@ -2,42 +2,46 @@
   "auto": true,
   "bullets": [
     {
-      "assets": [],
-      "text": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+      "assets": [
+        "BTC"
+      ],
+      "text": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
       "urls": [
-        "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission"
+        "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review"
+      ]
+    },
+    {
+      "assets": [
+        "BTC"
+      ],
+      "text": "China takes another swing at Bitcoin mining, this time targets rig production",
+      "urls": [
+        "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban"
+      ]
+    },
+    {
+      "assets": [
+        "BTC"
+      ],
+      "text": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
+      "urls": [
+        "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers"
       ]
     },
     {
       "assets": [],
-      "text": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
-      "urls": [
-        "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger"
-      ]
-    },
-    {
-      "assets": [],
-      "text": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+      "text": "Crypto exchange Paribu to cover losses after hot wallet theft",
       "urls": [
         "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident"
       ]
     },
     {
       "assets": [
-        "BTC"
+        "ETH"
       ],
-      "text": "Here’s what happened in crypto today",
+      "text": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
       "urls": [
-        "https://cointelegraph.com/news/what-happened-in-crypto-today"
-      ]
-    },
-    {
-      "assets": [
-        "BTC"
-      ],
-      "text": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
-      "urls": [
-        "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades"
+        "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers"
       ]
     }
   ],
