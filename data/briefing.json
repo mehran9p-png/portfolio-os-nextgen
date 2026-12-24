@@ -2,46 +2,38 @@
   "auto": true,
   "bullets": [
     {
-      "assets": [
-        "BTC"
-      ],
-      "text": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+      "assets": [],
+      "text": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
       "urls": [
-        "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce"
-      ]
-    },
-    {
-      "assets": [
-        "BTC"
-      ],
-      "text": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
-      "urls": [
-        "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next"
+        "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan"
       ]
     },
     {
       "assets": [],
-      "text": "Experimental crypto projects are ditching decimals to let miners train AI",
+      "text": "5 unsettling ways AI could change privacy forever",
       "urls": [
-        "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai"
+        "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same"
       ]
     },
     {
-      "assets": [
-        "BTC"
-      ],
-      "text": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
+      "assets": [],
+      "text": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
       "urls": [
-        "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees"
+        "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout"
       ]
     },
     {
-      "assets": [
-        "SOL"
-      ],
-      "text": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
+      "assets": [],
+      "text": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
       "urls": [
-        "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid"
+        "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals"
+      ]
+    },
+    {
+      "assets": [],
+      "text": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
+      "urls": [
+        "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition"
       ]
     }
   ],

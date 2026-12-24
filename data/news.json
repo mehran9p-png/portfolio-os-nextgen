@@ -1,17 +1,209 @@
 [
   {
+    "assets": [],
+    "id": "ada471516e9ddfb372dfc3fe",
+    "lang": "en",
+    "score": 35,
+    "sentiment": "auto:neutral",
+    "snippet": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan.",
+    "source": "Cointelegraph",
+    "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
+    "ts": "2026-12-24T18:05:59Z",
+    "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan"
+  },
+  {
+    "assets": [],
+    "id": "a6cc791aac5d7cd5563f69b1",
+    "lang": "en",
+    "score": 35,
+    "sentiment": "auto:neutral",
+    "snippet": "Remember when privacy on the internet was using an alias and slapping a sticker on your laptop camera? Those days might be over.",
+    "source": "Cointelegraph",
+    "title": "5 unsettling ways AI could change privacy forever",
+    "ts": "2026-12-24T18:05:50Z",
+    "url": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same"
+  },
+  {
+    "assets": [],
+    "id": "ae789c15889a3ee84cafd42e",
+    "lang": "en",
+    "score": 35,
+    "sentiment": "auto:neutral",
+    "snippet": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementation.",
+    "source": "Cointelegraph",
+    "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
+    "ts": "2026-12-24T18:05:50Z",
+    "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout"
+  },
+  {
+    "assets": [],
+    "id": "17819985e4cc95b4278be23f",
+    "lang": "en",
+    "score": 35,
+    "sentiment": "auto:neutral",
+    "snippet": "A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments in crypto exchanges.",
+    "source": "Cointelegraph",
+    "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+    "ts": "2026-12-24T18:05:47Z",
+    "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals"
+  },
+  {
+    "assets": [],
+    "id": "aef98ae458761e890e8ca65d",
+    "lang": "en",
+    "score": 35,
+    "sentiment": "auto:negative",
+    "snippet": "The platform, which reported more than 750,000 users, gave customers until Jan. 20 to withdraw funds and export their data.",
+    "source": "Cointelegraph",
+    "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
+    "ts": "2026-12-24T18:05:47Z",
+    "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition"
+  },
+  {
+    "assets": [],
+    "id": "e59627a9be1e1a3d9ee240b9",
+    "lang": "en",
+    "score": 35,
+    "sentiment": "auto:neutral",
+    "snippet": "The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors’ profits.",
+    "source": "Cointelegraph",
+    "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
+    "ts": "2026-12-24T18:05:47Z",
+    "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law"
+  },
+  {
+    "assets": [],
+    "id": "66f901a20f267a7698e3f68d",
+    "lang": "en",
+    "score": 35,
+    "sentiment": "auto:positive",
+    "snippet": "Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks.",
+    "source": "Cointelegraph",
+    "title": "US Treasury finalizes rules for state oversight of stablecoins",
+    "ts": "2026-12-24T17:57:58Z",
+    "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight"
+  },
+  {
     "assets": [
       "BTC"
     ],
     "id": "56e6f86b176a5a3db0127bf9",
     "lang": "en",
-    "score": 34,
+    "score": 35,
     "sentiment": "auto:neutral",
     "snippet": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
     "source": "Cointelegraph",
     "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
-    "ts": "2026-12-24T09:20:48Z",
+    "ts": "2026-12-24T17:57:58Z",
     "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce"
+  },
+  {
+    "assets": [],
+    "id": "790d909d3ce70c70b2245e20",
+    "lang": "en",
+    "score": 35,
+    "sentiment": "auto:negative",
+    "snippet": "Evernode said its smart contracts lack an emergency pause function, forcing them to have to shut the network down.",
+    "source": "Cointelegraph",
+    "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+    "ts": "2026-12-24T17:57:58Z",
+    "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "8e8acecb36788c2ff09ff090",
+    "lang": "en",
+    "score": 35,
+    "sentiment": "auto:neutral",
+    "snippet": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
+    "source": "Cointelegraph",
+    "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+    "ts": "2026-12-24T17:57:58Z",
+    "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "80b0c8c3de953916985fa863",
+    "lang": "en",
+    "score": 35,
+    "sentiment": "auto:neutral",
+    "snippet": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
+    "source": "Cointelegraph",
+    "title": "Russia’s largest bank Sberbank rolls out crypto trading",
+    "ts": "2026-12-24T17:57:55Z",
+    "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live"
+  },
+  {
+    "assets": [
+      "USDT"
+    ],
+    "id": "cbfc631d2ad05aad2d73b525",
+    "lang": "en",
+    "score": 35,
+    "sentiment": "auto:neutral",
+    "snippet": "Tether froze more than $3.7 billion in illicit assets this year.",
+    "source": "Cointelegraph",
+    "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+    "ts": "2026-12-24T17:57:55Z",
+    "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours"
+  },
+  {
+    "assets": [],
+    "id": "9e06708624a3a830730ac20b",
+    "lang": "en",
+    "score": 35,
+    "sentiment": "auto:neutral",
+    "snippet": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets.",
+    "source": "Cointelegraph",
+    "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+    "ts": "2026-12-24T17:57:54Z",
+    "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "9fcfd13de0568dc6fbae96e8",
+    "lang": "en",
+    "score": 35,
+    "sentiment": "auto:positive",
+    "snippet": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
+    "source": "Cointelegraph",
+    "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+    "ts": "2026-12-24T17:57:54Z",
+    "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "409ce89a0d13a8639d86e1fa",
+    "lang": "en",
+    "score": 31,
+    "sentiment": "auto:neutral",
+    "snippet": "",
+    "source": "CoinDesk",
+    "title": "Live updates: Bitcoin makes Christmas push for $50,000",
+    "ts": "2026-12-24T13:17:43Z",
+    "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "458fdcffb7b7b6a296418457",
+    "lang": "en",
+    "score": 30,
+    "sentiment": "auto:neutral",
+    "snippet": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "source": "Cointelegraph",
+    "title": "Here’s what happened in crypto today",
+    "ts": "2026-12-24T13:34:26Z",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today"
   },
   {
     "assets": [
@@ -19,7 +211,7 @@
     ],
     "id": "0d7b59e2fd21de2de1ec971a",
     "lang": "en",
-    "score": 34,
+    "score": 25,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -31,7 +223,7 @@
     "assets": [],
     "id": "3b89fe554a9cfe5f36f0b3b8",
     "lang": "en",
-    "score": 32,
+    "score": 24,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -45,7 +237,7 @@
     ],
     "id": "c5d25b3afadc3a342fb1e2c5",
     "lang": "en",
-    "score": 32,
+    "score": 24,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -59,7 +251,7 @@
     ],
     "id": "250580ac04ed202f47d499b2",
     "lang": "en",
-    "score": 31,
+    "score": 23,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -69,61 +261,9 @@
   },
   {
     "assets": [],
-    "id": "17819985e4cc95b4278be23f",
-    "lang": "en",
-    "score": 30,
-    "sentiment": "auto:neutral",
-    "snippet": "A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments in crypto exchanges.",
-    "source": "Cointelegraph",
-    "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
-    "ts": "2026-12-24T05:15:18Z",
-    "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals"
-  },
-  {
-    "assets": [
-      "USDT"
-    ],
-    "id": "cbfc631d2ad05aad2d73b525",
-    "lang": "en",
-    "score": 30,
-    "sentiment": "auto:neutral",
-    "snippet": "Tether froze more than $3.7 billion in illicit assets this year.",
-    "source": "Cointelegraph",
-    "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
-    "ts": "2026-12-24T05:10:15Z",
-    "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours"
-  },
-  {
-    "assets": [
-      "BTC"
-    ],
-    "id": "458fdcffb7b7b6a296418457",
-    "lang": "en",
-    "score": 30,
-    "sentiment": "auto:neutral",
-    "snippet": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-    "source": "Cointelegraph",
-    "title": "Here’s what happened in crypto today",
-    "ts": "2026-12-24T04:44:32Z",
-    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today"
-  },
-  {
-    "assets": [],
-    "id": "a6cc791aac5d7cd5563f69b1",
-    "lang": "en",
-    "score": 29,
-    "sentiment": "auto:neutral",
-    "snippet": "Remember when privacy on the internet was using an alias and slapping a sticker on your laptop camera? Those days might be over.",
-    "source": "Cointelegraph",
-    "title": "5 unsettling ways AI could change privacy forever",
-    "ts": "2026-12-24T04:09:07Z",
-    "url": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same"
-  },
-  {
-    "assets": [],
     "id": "44203d27a271f330166553d4",
     "lang": "en",
-    "score": 28,
+    "score": 20,
     "sentiment": "auto:neutral",
     "snippet": "A UAE royal-backed investor donated its 49% stake in World Liberty Financial to a US charitable trust after agreeing to pay $500 million for it in 2025.",
     "source": "Cointelegraph",
@@ -132,24 +272,12 @@
     "url": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes"
   },
   {
-    "assets": [],
-    "id": "790d909d3ce70c70b2245e20",
-    "lang": "en",
-    "score": 28,
-    "sentiment": "auto:negative",
-    "snippet": "Evernode said its smart contracts lack an emergency pause function, forcing them to have to shut the network down.",
-    "source": "Cointelegraph",
-    "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
-    "ts": "2026-12-24T03:05:29Z",
-    "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr"
-  },
-  {
     "assets": [
       "BTC"
     ],
     "id": "f88d20fcbff0eaaec0fba898",
     "lang": "en",
-    "score": 28,
+    "score": 20,
     "sentiment": "auto:neutral",
     "snippet": "China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations.",
     "source": "Cointelegraph",
@@ -163,7 +291,7 @@
     ],
     "id": "803347d768834633bb0db2b9",
     "lang": "en",
-    "score": 28,
+    "score": 20,
     "sentiment": "auto:negative",
     "snippet": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
     "source": "Cointelegraph",
@@ -175,197 +303,9 @@
     "assets": [
       "BTC"
     ],
-    "id": "8e8acecb36788c2ff09ff090",
-    "lang": "en",
-    "score": 20,
-    "sentiment": "auto:neutral",
-    "snippet": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
-    "source": "Cointelegraph",
-    "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-    "ts": "2026-12-23T19:33:54Z",
-    "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises"
-  },
-  {
-    "assets": [],
-    "id": "ae789c15889a3ee84cafd42e",
-    "lang": "en",
-    "score": 20,
-    "sentiment": "auto:neutral",
-    "snippet": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementation.",
-    "source": "Cointelegraph",
-    "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
-    "ts": "2026-12-23T19:29:17Z",
-    "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout"
-  },
-  {
-    "assets": [],
-    "id": "e59627a9be1e1a3d9ee240b9",
-    "lang": "en",
-    "score": 20,
-    "sentiment": "auto:neutral",
-    "snippet": "The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors’ profits.",
-    "source": "Cointelegraph",
-    "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
-    "ts": "2026-12-23T19:22:43Z",
-    "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law"
-  },
-  {
-    "assets": [],
-    "id": "aef98ae458761e890e8ca65d",
-    "lang": "en",
-    "score": 20,
-    "sentiment": "auto:negative",
-    "snippet": "The platform, which reported more than 750,000 users, gave customers until Jan. 20 to withdraw funds and export their data.",
-    "source": "Cointelegraph",
-    "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
-    "ts": "2026-12-23T19:13:29Z",
-    "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition"
-  },
-  {
-    "assets": [],
-    "id": "09ec6a3a9bc4d6db07395a10",
-    "lang": "en",
-    "score": 16,
-    "sentiment": "auto:neutral",
-    "snippet": "The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in additional debt.",
-    "source": "Cointelegraph",
-    "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
-    "ts": "2026-12-23T15:35:50Z",
-    "url": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover"
-  },
-  {
-    "assets": [
-      "BTC"
-    ],
-    "id": "da2c2ff79181d74feada8623",
-    "lang": "en",
-    "score": 16,
-    "sentiment": "auto:neutral",
-    "snippet": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, Wall Street and gambling.",
-    "source": "Cointelegraph",
-    "title": "How to survive a merry little crypto interrogation this Christmas",
-    "ts": "2026-12-23T15:35:37Z",
-    "url": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas"
-  },
-  {
-    "assets": [],
-    "id": "a32e2f9f9c09bb654e9d1636",
-    "lang": "en",
-    "score": 16,
-    "sentiment": "auto:neutral",
-    "snippet": "The proposal would require EU countries to harmonize the legal recognition of tokenized securities and enable shareholders to exercise their rights onchain.",
-    "source": "Cointelegraph",
-    "title": "French working group wants Paris to become a tokenized stock hub by 2030",
-    "ts": "2026-12-23T15:35:36Z",
-    "url": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group"
-  },
-  {
-    "assets": [],
-    "id": "c5c62d602babca493c6e351d",
-    "lang": "en",
-    "score": 16,
-    "sentiment": "auto:neutral",
-    "snippet": "Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider.",
-    "source": "Cointelegraph",
-    "title": "Gemini expands prediction market business as crypto trading slows",
-    "ts": "2026-12-23T15:35:36Z",
-    "url": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows"
-  },
-  {
-    "assets": [],
-    "id": "6fd6f6538e209b12a49783e5",
-    "lang": "en",
-    "score": 16,
-    "sentiment": "auto:neutral",
-    "snippet": "The money market fund targets stablecoin issuers and limits its holdings to assets eligible under new US reserve requirements.",
-    "source": "Cointelegraph",
-    "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
-    "ts": "2026-12-23T15:35:36Z",
-    "url": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act"
-  },
-  {
-    "assets": [
-      "ETH"
-    ],
-    "id": "ae42edea6f01cf123ce519d1",
-    "lang": "en",
-    "score": 16,
-    "sentiment": "auto:neutral",
-    "snippet": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.",
-    "source": "Cointelegraph",
-    "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
-    "ts": "2026-12-23T15:35:23Z",
-    "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade"
-  },
-  {
-    "assets": [],
-    "id": "a0e540aed271ce1cb3683e0a",
-    "lang": "en",
-    "score": 16,
-    "sentiment": "auto:neutral",
-    "snippet": "Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holidays.",
-    "source": "Cointelegraph",
-    "title": "Governments take services offline as AI hackers threaten Christmas",
-    "ts": "2026-12-23T15:35:23Z",
-    "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas"
-  },
-  {
-    "assets": [],
-    "id": "421295d8badd9951f2e93e51",
-    "lang": "en",
-    "score": 16,
-    "sentiment": "auto:neutral",
-    "snippet": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis.",
-    "source": "Cointelegraph",
-    "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
-    "ts": "2026-12-23T15:35:23Z",
-    "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission"
-  },
-  {
-    "assets": [],
-    "id": "67a2c16f7940f6b2d4c2cd6b",
-    "lang": "en",
-    "score": 16,
-    "sentiment": "auto:neutral",
-    "snippet": "Paribu CEO Yasin Oral said hackers stole $13.6 million from the exchange’s hot wallets in 12 minutes before its security system blocked further unauthorized requests.",
-    "source": "Cointelegraph",
-    "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
-    "ts": "2026-12-23T15:34:37Z",
-    "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals"
-  },
-  {
-    "assets": [
-      "BTC"
-    ],
-    "id": "b78084b4bd062b555449c1ee",
-    "lang": "en",
-    "score": 16,
-    "sentiment": "auto:positive",
-    "snippet": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.",
-    "source": "Cointelegraph",
-    "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
-    "ts": "2026-12-23T15:34:37Z",
-    "url": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review"
-  },
-  {
-    "assets": [],
-    "id": "9b385a52ac90b26e65907169",
-    "lang": "en",
-    "score": 16,
-    "sentiment": "auto:neutral",
-    "snippet": "Nomura has scaled back crypto trading at Laser Digital following multimillion-dollar losses in late 2025 and is reportedly weighing a sale of the unit.",
-    "source": "Cointelegraph",
-    "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
-    "ts": "2026-12-23T15:34:37Z",
-    "url": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report"
-  },
-  {
-    "assets": [
-      "BTC"
-    ],
     "id": "d83eb72d546283361ceea188",
     "lang": "en",
-    "score": 15,
+    "score": 12,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -377,7 +317,7 @@
     "assets": [],
     "id": "b8cf19615ad9f1d1907e8665",
     "lang": "en",
-    "score": 14,
+    "score": 12,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -391,7 +331,7 @@
     ],
     "id": "f224fd79861919761a7ae266",
     "lang": "en",
-    "score": 13,
+    "score": 12,
     "sentiment": "auto:negative",
     "snippet": "",
     "source": "CoinDesk",
@@ -492,18 +432,142 @@
     "url": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform"
   },
   {
+    "assets": [],
+    "id": "09ec6a3a9bc4d6db07395a10",
+    "lang": "en",
+    "score": 11,
+    "sentiment": "auto:neutral",
+    "snippet": "The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in additional debt.",
+    "source": "Cointelegraph",
+    "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
+    "ts": "2026-12-23T15:35:50Z",
+    "url": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover"
+  },
+  {
     "assets": [
       "BTC"
     ],
-    "id": "75eb7f25e9c04be29ec46a6a",
+    "id": "da2c2ff79181d74feada8623",
     "lang": "en",
-    "score": 12,
+    "score": 11,
     "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "Live updates: Bitcoin jolted higher after Anthropic research note on cryptography",
-    "ts": "2026-12-22T12:58:36Z",
-    "url": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles"
+    "snippet": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, Wall Street and gambling.",
+    "source": "Cointelegraph",
+    "title": "How to survive a merry little crypto interrogation this Christmas",
+    "ts": "2026-12-23T15:35:37Z",
+    "url": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas"
+  },
+  {
+    "assets": [],
+    "id": "a32e2f9f9c09bb654e9d1636",
+    "lang": "en",
+    "score": 11,
+    "sentiment": "auto:neutral",
+    "snippet": "The proposal would require EU countries to harmonize the legal recognition of tokenized securities and enable shareholders to exercise their rights onchain.",
+    "source": "Cointelegraph",
+    "title": "French working group wants Paris to become a tokenized stock hub by 2030",
+    "ts": "2026-12-23T15:35:36Z",
+    "url": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group"
+  },
+  {
+    "assets": [],
+    "id": "c5c62d602babca493c6e351d",
+    "lang": "en",
+    "score": 11,
+    "sentiment": "auto:neutral",
+    "snippet": "Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider.",
+    "source": "Cointelegraph",
+    "title": "Gemini expands prediction market business as crypto trading slows",
+    "ts": "2026-12-23T15:35:36Z",
+    "url": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows"
+  },
+  {
+    "assets": [],
+    "id": "6fd6f6538e209b12a49783e5",
+    "lang": "en",
+    "score": 11,
+    "sentiment": "auto:neutral",
+    "snippet": "The money market fund targets stablecoin issuers and limits its holdings to assets eligible under new US reserve requirements.",
+    "source": "Cointelegraph",
+    "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
+    "ts": "2026-12-23T15:35:36Z",
+    "url": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act"
+  },
+  {
+    "assets": [
+      "ETH"
+    ],
+    "id": "ae42edea6f01cf123ce519d1",
+    "lang": "en",
+    "score": 11,
+    "sentiment": "auto:neutral",
+    "snippet": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.",
+    "source": "Cointelegraph",
+    "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+    "ts": "2026-12-23T15:35:23Z",
+    "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade"
+  },
+  {
+    "assets": [],
+    "id": "a0e540aed271ce1cb3683e0a",
+    "lang": "en",
+    "score": 11,
+    "sentiment": "auto:neutral",
+    "snippet": "Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holidays.",
+    "source": "Cointelegraph",
+    "title": "Governments take services offline as AI hackers threaten Christmas",
+    "ts": "2026-12-23T15:35:23Z",
+    "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas"
+  },
+  {
+    "assets": [],
+    "id": "421295d8badd9951f2e93e51",
+    "lang": "en",
+    "score": 11,
+    "sentiment": "auto:neutral",
+    "snippet": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis.",
+    "source": "Cointelegraph",
+    "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+    "ts": "2026-12-23T15:35:23Z",
+    "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission"
+  },
+  {
+    "assets": [],
+    "id": "67a2c16f7940f6b2d4c2cd6b",
+    "lang": "en",
+    "score": 11,
+    "sentiment": "auto:neutral",
+    "snippet": "Paribu CEO Yasin Oral said hackers stole $13.6 million from the exchange’s hot wallets in 12 minutes before its security system blocked further unauthorized requests.",
+    "source": "Cointelegraph",
+    "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
+    "ts": "2026-12-23T15:34:37Z",
+    "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "b78084b4bd062b555449c1ee",
+    "lang": "en",
+    "score": 11,
+    "sentiment": "auto:positive",
+    "snippet": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.",
+    "source": "Cointelegraph",
+    "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
+    "ts": "2026-12-23T15:34:37Z",
+    "url": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review"
+  },
+  {
+    "assets": [],
+    "id": "9b385a52ac90b26e65907169",
+    "lang": "en",
+    "score": 11,
+    "sentiment": "auto:neutral",
+    "snippet": "Nomura has scaled back crypto trading at Laser Digital following multimillion-dollar losses in late 2025 and is reportedly weighing a sale of the unit.",
+    "source": "Cointelegraph",
+    "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
+    "ts": "2026-12-23T15:34:37Z",
+    "url": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report"
   },
   {
     "assets": [],
@@ -516,69 +580,5 @@
     "title": "Crypto exchange Paribu to cover losses after hot wallet theft",
     "ts": "2026-12-23T07:02:33Z",
     "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident"
-  },
-  {
-    "assets": [],
-    "id": "b13238b2463100762e13e8c5",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:positive",
-    "snippet": "Stacks Labs is targeting a February mainnet launch for a vault that requires a second, quantum-resistant signature for withdrawals.",
-    "source": "Cointelegraph",
-    "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
-    "ts": "2026-12-22T16:46:11Z",
-    "url": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027"
-  },
-  {
-    "assets": [],
-    "id": "a02035cb405ed6a6222b2e90",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:positive",
-    "snippet": "Russian lawmakers have approved criminal penalties for illegal crypto mining, including fines of up to $18,000 for unregistered operators under the basic offense.",
-    "source": "Cointelegraph",
-    "title": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
-    "ts": "2026-12-22T16:46:10Z",
-    "url": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining"
-  },
-  {
-    "assets": [
-      "USDC"
-    ],
-    "id": "ba421af362ea56cf5f993f94",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:neutral",
-    "snippet": "Circle’s derivatives partnership with Variational includes a $100 million Series B investment and plans to develop an institutional trading platform.",
-    "source": "Cointelegraph",
-    "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
-    "ts": "2026-12-22T16:45:42Z",
-    "url": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal"
-  },
-  {
-    "assets": [
-      "BTC"
-    ],
-    "id": "6aca7160dff1cff5533df012",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:neutral",
-    "snippet": "Fireblocks CEO Michael Shaulov says Bitcoin investors have a financial incentive to support a chain that opts to freeze vulnerable coins.",
-    "source": "Cointelegraph",
-    "title": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
-    "ts": "2026-12-22T16:10:36Z",
-    "url": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov"
-  },
-  {
-    "assets": [],
-    "id": "19e0e5b3647f95d49ed21132",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:neutral",
-    "snippet": "Banks can restore account access and potentially reimburse losses, while self-custody offers fewer recovery options after a cryptographic attack.",
-    "source": "Cointelegraph",
-    "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
-    "ts": "2026-12-22T16:09:13Z",
-    "url": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats"
   }
 ]
