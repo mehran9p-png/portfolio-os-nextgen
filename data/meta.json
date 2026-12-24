@@ -1,8 +1,12 @@
 {
   "feeds": {
     "CoinDesk": {
-      "etag": "W/\"T_895zD7yDyYMY0XPYzVdMmtpDx\"",
+      "etag": "W/\"AfwgUSncvvkKRUfSqNg9W1_hOqN\"",
       "ids": [
+        "0d7b59e2fd21de2de1ec971a",
+        "3b89fe554a9cfe5f36f0b3b8",
+        "c5d25b3afadc3a342fb1e2c5",
+        "250580ac04ed202f47d499b2",
         "d83eb72d546283361ceea188",
         "b8cf19615ad9f1d1907e8665",
         "f224fd79861919761a7ae266",
@@ -13,18 +17,18 @@
         "a3108c2186fb8bbc9077a67d",
         "2e82860622263787659c5c18",
         "4cb3f7c66a87055469ebc855",
-        "75eb7f25e9c04be29ec46a6a",
-        "e688861b158e53fa3676834b",
-        "335fb7cc6affdf809e0f59d7",
-        "1e2a81a80bc3e21b77d72a76",
-        "b55fd3939fb357f52e93fbbc"
+        "75eb7f25e9c04be29ec46a6a"
       ]
     },
     "Cointelegraph": {
       "etag": "",
       "ids": [
-        "a6cc791aac5d7cd5563f69b1",
+        "56e6f86b176a5a3db0127bf9",
         "458fdcffb7b7b6a296418457",
+        "17819985e4cc95b4278be23f",
+        "cbfc631d2ad05aad2d73b525",
+        "790d909d3ce70c70b2245e20",
+        "a6cc791aac5d7cd5563f69b1",
         "aef98ae458761e890e8ca65d",
         "e59627a9be1e1a3d9ee240b9",
         "8e8acecb36788c2ff09ff090",
@@ -48,13 +52,9 @@
         "b13238b2463100762e13e8c5",
         "6aca7160dff1cff5533df012",
         "a02035cb405ed6a6222b2e90",
-        "19e0e5b3647f95d49ed21132",
-        "4dcf2673c22741cf90c08410",
-        "e73d029418fb767d6509e06f",
-        "944d5cf608d4bce10c949c90",
-        "45c53114f1cfc27ec5ab2928"
+        "19e0e5b3647f95d49ed21132"
       ]
     }
   },
-  "updatedAt": "2026-12-24T01:32:31Z"
+  "updatedAt": "2026-12-24T10:36:09Z"
 }

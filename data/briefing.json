@@ -2,42 +2,46 @@
   "auto": true,
   "bullets": [
     {
-      "assets": [],
-      "text": "5 unsettling ways AI could change privacy forever",
+      "assets": [
+        "BTC"
+      ],
+      "text": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
       "urls": [
-        "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same"
+        "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce"
       ]
     },
     {
       "assets": [
         "BTC"
       ],
-      "text": "Here’s what happened in crypto today",
+      "text": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
       "urls": [
-        "https://cointelegraph.com/news/what-happened-in-crypto-today"
+        "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next"
+      ]
+    },
+    {
+      "assets": [],
+      "text": "Experimental crypto projects are ditching decimals to let miners train AI",
+      "urls": [
+        "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai"
       ]
     },
     {
       "assets": [
         "BTC"
       ],
-      "text": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+      "text": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
       "urls": [
-        "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises"
+        "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees"
       ]
     },
     {
-      "assets": [],
-      "text": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
+      "assets": [
+        "SOL"
+      ],
+      "text": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
       "urls": [
-        "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout"
-      ]
-    },
-    {
-      "assets": [],
-      "text": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
-      "urls": [
-        "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law"
+        "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid"
       ]
     }
   ],
