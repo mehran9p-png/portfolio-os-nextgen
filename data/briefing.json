@@ -3,9 +3,18 @@
   "bullets": [
     {
       "assets": [],
-      "text": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
+      "text": "5 unsettling ways AI could change privacy forever",
       "urls": [
-        "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition"
+        "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same"
+      ]
+    },
+    {
+      "assets": [
+        "BTC"
+      ],
+      "text": "Here’s what happened in crypto today",
+      "urls": [
+        "https://cointelegraph.com/news/what-happened-in-crypto-today"
       ]
     },
     {
@@ -19,13 +28,6 @@
     },
     {
       "assets": [],
-      "text": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
-      "urls": [
-        "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law"
-      ]
-    },
-    {
-      "assets": [],
       "text": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
       "urls": [
         "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout"
@@ -33,11 +35,11 @@
     },
     {
       "assets": [],
-      "text": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
+      "text": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
       "urls": [
-        "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover"
+        "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law"
       ]
     }
   ],
-  "date": "2026-12-23"
+  "date": "2026-12-24"
 }
