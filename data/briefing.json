@@ -3,39 +3,45 @@
   "bullets": [
     {
       "assets": [],
-      "text": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
+      "text": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
       "urls": [
-        "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan"
+        "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes"
+      ]
+    },
+    {
+      "assets": [
+        "BTC"
+      ],
+      "text": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+      "urls": [
+        "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds"
       ]
     },
     {
       "assets": [],
-      "text": "5 unsettling ways AI could change privacy forever",
+      "text": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
       "urls": [
-        "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same"
+        "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade"
       ]
     },
     {
-      "assets": [],
-      "text": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
+      "assets": [
+        "BTC"
+      ],
+      "text": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
       "urls": [
-        "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout"
+        "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses"
       ]
     },
     {
-      "assets": [],
-      "text": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+      "assets": [
+        "BTC"
+      ],
+      "text": "China moves to ban building, selling and even storing bitcoin mining machines",
       "urls": [
-        "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals"
-      ]
-    },
-    {
-      "assets": [],
-      "text": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
-      "urls": [
-        "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition"
+        "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines"
       ]
     }
   ],
-  "date": "2026-12-24"
+  "date": "2026-12-25"
 }
