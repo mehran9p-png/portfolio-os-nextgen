@@ -1,11 +1,105 @@
 [
   {
     "assets": [
+      "ETH"
+    ],
+    "id": "210b6cd965e0b1f4ccd92170",
+    "lang": "en",
+    "score": 32,
+    "sentiment": "auto:neutral",
+    "snippet": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
+    "source": "Cointelegraph",
+    "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+    "ts": "2026-12-25T21:59:55Z",
+    "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "59536ba130ce9cb161bd635d",
+    "lang": "en",
+    "score": 31,
+    "sentiment": "auto:neutral",
+    "snippet": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
+    "source": "Cointelegraph",
+    "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+    "ts": "2026-12-25T20:56:49Z",
+    "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary"
+  },
+  {
+    "assets": [],
+    "id": "4076d8b67443a25af6e6cd8b",
+    "lang": "en",
+    "score": 31,
+    "sentiment": "auto:neutral",
+    "snippet": "With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders’ minds heading into 2027.",
+    "source": "Cointelegraph",
+    "title": "6 of the biggest crypto security questions this year",
+    "ts": "2026-12-25T20:56:48Z",
+    "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "daa021ec5cb9d9af4c330d58",
+    "lang": "en",
+    "score": 31,
+    "sentiment": "auto:positive",
+    "snippet": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
+    "source": "Cointelegraph",
+    "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+    "ts": "2026-12-25T20:56:47Z",
+    "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "fdd84489f322fff1e4c86594",
+    "lang": "en",
+    "score": 31,
+    "sentiment": "auto:neutral",
+    "snippet": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
+    "source": "Cointelegraph",
+    "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+    "ts": "2026-12-25T20:56:47Z",
+    "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses"
+  },
+  {
+    "assets": [],
+    "id": "dfafcfd0cac81745b3f72cef",
+    "lang": "en",
+    "score": 31,
+    "sentiment": "auto:neutral",
+    "snippet": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.",
+    "source": "Cointelegraph",
+    "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+    "ts": "2026-12-25T20:56:46Z",
+    "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "808a5ae5af01c4979c3d6cdd",
+    "lang": "en",
+    "score": 31,
+    "sentiment": "auto:neutral",
+    "snippet": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
+    "source": "Cointelegraph",
+    "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+    "ts": "2026-12-25T20:56:45Z",
+    "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in"
+  },
+  {
+    "assets": [
       "BTC"
     ],
     "id": "33db26e2fa97dc313e06a7d2",
     "lang": "en",
-    "score": 35,
+    "score": 28,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -14,38 +108,10 @@
     "url": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company"
   },
   {
-    "assets": [
-      "BTC"
-    ],
-    "id": "59536ba130ce9cb161bd635d",
-    "lang": "en",
-    "score": 33,
-    "sentiment": "auto:neutral",
-    "snippet": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
-    "source": "Cointelegraph",
-    "title": "Bitcoin went mainstream, but can it stay revolutionary?",
-    "ts": "2026-12-25T16:23:32Z",
-    "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary"
-  },
-  {
-    "assets": [
-      "BTC"
-    ],
-    "id": "808a5ae5af01c4979c3d6cdd",
-    "lang": "en",
-    "score": 33,
-    "sentiment": "auto:neutral",
-    "snippet": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
-    "source": "Cointelegraph",
-    "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-    "ts": "2026-12-25T16:18:45Z",
-    "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in"
-  },
-  {
     "assets": [],
     "id": "dd265b9549c60e3686bfea37",
     "lang": "en",
-    "score": 33,
+    "score": 26,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -57,7 +123,7 @@
     "assets": [],
     "id": "ed1b2807dea14921235ac2a2",
     "lang": "en",
-    "score": 32,
+    "score": 26,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -66,22 +132,24 @@
     "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million"
   },
   {
-    "assets": [],
-    "id": "dfafcfd0cac81745b3f72cef",
+    "assets": [
+      "BTC"
+    ],
+    "id": "458fdcffb7b7b6a296418457",
     "lang": "en",
-    "score": 31,
+    "score": 24,
     "sentiment": "auto:neutral",
-    "snippet": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.",
+    "snippet": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
     "source": "Cointelegraph",
-    "title": "Coinbase confirms exploit on Christmas, says user funds safe",
-    "ts": "2026-12-25T14:26:00Z",
-    "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+    "title": "Here’s what happened in crypto today",
+    "ts": "2026-12-25T13:47:10Z",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today"
   },
   {
     "assets": [],
     "id": "e1da5b242f1700ac3a1cce30",
     "lang": "en",
-    "score": 31,
+    "score": 24,
     "sentiment": "auto:negative",
     "snippet": "",
     "source": "CoinDesk",
@@ -93,23 +161,9 @@
     "assets": [
       "BTC"
     ],
-    "id": "458fdcffb7b7b6a296418457",
-    "lang": "en",
-    "score": 30,
-    "sentiment": "auto:neutral",
-    "snippet": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-    "source": "Cointelegraph",
-    "title": "Here’s what happened in crypto today",
-    "ts": "2026-12-25T13:47:10Z",
-    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today"
-  },
-  {
-    "assets": [
-      "BTC"
-    ],
     "id": "681ae567f699e6195f69cb6b",
     "lang": "en",
-    "score": 30,
+    "score": 24,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -121,7 +175,7 @@
     "assets": [],
     "id": "4b31de7b4559def41e942eb6",
     "lang": "en",
-    "score": 29,
+    "score": 23,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -130,24 +184,10 @@
     "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target"
   },
   {
-    "assets": [
-      "BTC"
-    ],
-    "id": "daa021ec5cb9d9af4c330d58",
-    "lang": "en",
-    "score": 28,
-    "sentiment": "auto:positive",
-    "snippet": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
-    "source": "Cointelegraph",
-    "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-    "ts": "2026-12-25T11:06:06Z",
-    "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds"
-  },
-  {
     "assets": [],
     "id": "44203d27a271f330166553d4",
     "lang": "en",
-    "score": 28,
+    "score": 21,
     "sentiment": "auto:neutral",
     "snippet": "A UAE royal-backed investor donated its 49% stake in World Liberty Financial to a US charitable trust after agreeing to pay $500 million for it in 2025.",
     "source": "Cointelegraph",
@@ -159,7 +199,7 @@
     "assets": [],
     "id": "d85d303dff2bf0689b4f33a8",
     "lang": "en",
-    "score": 27,
+    "score": 21,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -171,35 +211,9 @@
     "assets": [
       "BTC"
     ],
-    "id": "fdd84489f322fff1e4c86594",
-    "lang": "en",
-    "score": 26,
-    "sentiment": "auto:neutral",
-    "snippet": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
-    "source": "Cointelegraph",
-    "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-    "ts": "2026-12-25T08:53:49Z",
-    "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses"
-  },
-  {
-    "assets": [],
-    "id": "4076d8b67443a25af6e6cd8b",
-    "lang": "en",
-    "score": 24,
-    "sentiment": "auto:neutral",
-    "snippet": "With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders’ minds heading into 2027.",
-    "source": "Cointelegraph",
-    "title": "6 of the biggest crypto security questions this year",
-    "ts": "2026-12-25T06:47:52Z",
-    "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year"
-  },
-  {
-    "assets": [
-      "BTC"
-    ],
     "id": "38ed12f7d189e1e1d42d3f03",
     "lang": "en",
-    "score": 24,
+    "score": 18,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -213,7 +227,7 @@
     ],
     "id": "a056ab97d7438dfbfc61a745",
     "lang": "en",
-    "score": 24,
+    "score": 17,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -225,7 +239,7 @@
     "assets": [],
     "id": "ada471516e9ddfb372dfc3fe",
     "lang": "en",
-    "score": 20,
+    "score": 13,
     "sentiment": "auto:neutral",
     "snippet": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan.",
     "source": "Cointelegraph",
@@ -237,7 +251,7 @@
     "assets": [],
     "id": "9e06708624a3a830730ac20b",
     "lang": "en",
-    "score": 20,
+    "score": 13,
     "sentiment": "auto:neutral",
     "snippet": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets.",
     "source": "Cointelegraph",
@@ -249,7 +263,7 @@
     "assets": [],
     "id": "66f901a20f267a7698e3f68d",
     "lang": "en",
-    "score": 20,
+    "score": 13,
     "sentiment": "auto:positive",
     "snippet": "Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks.",
     "source": "Cointelegraph",
@@ -263,7 +277,7 @@
     ],
     "id": "80b0c8c3de953916985fa863",
     "lang": "en",
-    "score": 20,
+    "score": 13,
     "sentiment": "auto:neutral",
     "snippet": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
     "source": "Cointelegraph",
@@ -277,7 +291,7 @@
     ],
     "id": "cbfc631d2ad05aad2d73b525",
     "lang": "en",
-    "score": 20,
+    "score": 13,
     "sentiment": "auto:neutral",
     "snippet": "Tether froze more than $3.7 billion in illicit assets this year.",
     "source": "Cointelegraph",
@@ -291,7 +305,7 @@
     ],
     "id": "9fcfd13de0568dc6fbae96e8",
     "lang": "en",
-    "score": 19,
+    "score": 13,
     "sentiment": "auto:positive",
     "snippet": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
     "source": "Cointelegraph",
@@ -546,18 +560,6 @@
     "title": "Governments take services offline as AI hackers threaten Christmas",
     "ts": "2026-12-23T15:35:23Z",
     "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas"
-  },
-  {
-    "assets": [],
-    "id": "421295d8badd9951f2e93e51",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:neutral",
-    "snippet": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis.",
-    "source": "Cointelegraph",
-    "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
-    "ts": "2026-12-23T15:35:23Z",
-    "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission"
   },
   {
     "assets": [],
