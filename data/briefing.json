@@ -3,6 +3,15 @@
   "bullets": [
     {
       "assets": [
+        "BTC"
+      ],
+      "text": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+      "urls": [
+        "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life"
+      ]
+    },
+    {
+      "assets": [
         "ETH"
       ],
       "text": "Lido operator Launchnodes to exit Ethereum validators following security breach",
@@ -34,16 +43,7 @@
       "urls": [
         "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds"
       ]
-    },
-    {
-      "assets": [
-        "BTC"
-      ],
-      "text": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-      "urls": [
-        "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses"
-      ]
     }
   ],
-  "date": "2026-12-25"
+  "date": "2026-12-26"
 }
