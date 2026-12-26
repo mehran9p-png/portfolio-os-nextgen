@@ -3,9 +3,63 @@
     "assets": [
       "BTC"
     ],
+    "id": "3fabaaaac2a45a5557e31f1d",
+    "lang": "en",
+    "score": 36,
+    "sentiment": "auto:positive",
+    "snippet": "",
+    "source": "CoinDesk",
+    "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+    "ts": "2026-12-26T17:30:00Z",
+    "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds"
+  },
+  {
+    "assets": [],
+    "id": "d8b62516345806da432cf185",
+    "lang": "en",
+    "score": 33,
+    "sentiment": "auto:neutral",
+    "snippet": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.",
+    "source": "Cointelegraph",
+    "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+    "ts": "2026-12-26T15:31:02Z",
+    "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout"
+  },
+  {
+    "assets": [
+      "ETH"
+    ],
+    "id": "210b6cd965e0b1f4ccd92170",
+    "lang": "en",
+    "score": 33,
+    "sentiment": "auto:neutral",
+    "snippet": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
+    "source": "Cointelegraph",
+    "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+    "ts": "2026-12-26T15:31:00Z",
+    "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "9359f8c7195d96206b81fa05",
+    "lang": "en",
+    "score": 31,
+    "sentiment": "auto:neutral",
+    "snippet": "",
+    "source": "CoinDesk",
+    "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+    "ts": "2026-12-26T12:30:00Z",
+    "url": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
     "id": "2edbf53892fff3b2d45678ab",
     "lang": "en",
-    "score": 28,
+    "score": 21,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -15,25 +69,11 @@
   },
   {
     "assets": [
-      "ETH"
-    ],
-    "id": "210b6cd965e0b1f4ccd92170",
-    "lang": "en",
-    "score": 23,
-    "sentiment": "auto:neutral",
-    "snippet": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
-    "source": "Cointelegraph",
-    "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-    "ts": "2026-12-25T21:59:55Z",
-    "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach"
-  },
-  {
-    "assets": [
       "BTC"
     ],
     "id": "59536ba130ce9cb161bd635d",
     "lang": "en",
-    "score": 22,
+    "score": 15,
     "sentiment": "auto:neutral",
     "snippet": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
     "source": "Cointelegraph",
@@ -45,7 +85,7 @@
     "assets": [],
     "id": "4076d8b67443a25af6e6cd8b",
     "lang": "en",
-    "score": 22,
+    "score": 15,
     "sentiment": "auto:neutral",
     "snippet": "With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders’ minds heading into 2027.",
     "source": "Cointelegraph",
@@ -59,7 +99,7 @@
     ],
     "id": "daa021ec5cb9d9af4c330d58",
     "lang": "en",
-    "score": 22,
+    "score": 15,
     "sentiment": "auto:positive",
     "snippet": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
     "source": "Cointelegraph",
@@ -73,7 +113,7 @@
     ],
     "id": "fdd84489f322fff1e4c86594",
     "lang": "en",
-    "score": 22,
+    "score": 15,
     "sentiment": "auto:neutral",
     "snippet": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
     "source": "Cointelegraph",
@@ -85,7 +125,7 @@
     "assets": [],
     "id": "dfafcfd0cac81745b3f72cef",
     "lang": "en",
-    "score": 22,
+    "score": 15,
     "sentiment": "auto:neutral",
     "snippet": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.",
     "source": "Cointelegraph",
@@ -99,7 +139,7 @@
     ],
     "id": "808a5ae5af01c4979c3d6cdd",
     "lang": "en",
-    "score": 22,
+    "score": 15,
     "sentiment": "auto:neutral",
     "snippet": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
     "source": "Cointelegraph",
@@ -113,7 +153,7 @@
     ],
     "id": "33db26e2fa97dc313e06a7d2",
     "lang": "en",
-    "score": 19,
+    "score": 12,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -125,7 +165,7 @@
     "assets": [],
     "id": "dd265b9549c60e3686bfea37",
     "lang": "en",
-    "score": 17,
+    "score": 12,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -137,7 +177,7 @@
     "assets": [],
     "id": "ed1b2807dea14921235ac2a2",
     "lang": "en",
-    "score": 17,
+    "score": 12,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -146,24 +186,10 @@
     "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million"
   },
   {
-    "assets": [
-      "BTC"
-    ],
-    "id": "458fdcffb7b7b6a296418457",
-    "lang": "en",
-    "score": 15,
-    "sentiment": "auto:neutral",
-    "snippet": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-    "source": "Cointelegraph",
-    "title": "Here’s what happened in crypto today",
-    "ts": "2026-12-25T13:47:10Z",
-    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today"
-  },
-  {
     "assets": [],
     "id": "e1da5b242f1700ac3a1cce30",
     "lang": "en",
-    "score": 15,
+    "score": 12,
     "sentiment": "auto:negative",
     "snippet": "",
     "source": "CoinDesk",
@@ -177,7 +203,7 @@
     ],
     "id": "681ae567f699e6195f69cb6b",
     "lang": "en",
-    "score": 15,
+    "score": 12,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -189,25 +215,13 @@
     "assets": [],
     "id": "4b31de7b4559def41e942eb6",
     "lang": "en",
-    "score": 14,
+    "score": 12,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
     "title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
     "ts": "2026-12-25T11:30:00Z",
     "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target"
-  },
-  {
-    "assets": [],
-    "id": "44203d27a271f330166553d4",
-    "lang": "en",
-    "score": 12,
-    "sentiment": "auto:neutral",
-    "snippet": "A UAE royal-backed investor donated its 49% stake in World Liberty Financial to a US charitable trust after agreeing to pay $500 million for it in 2025.",
-    "source": "Cointelegraph",
-    "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
-    "ts": "2026-12-25T10:48:22Z",
-    "url": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes"
   },
   {
     "assets": [],
@@ -293,29 +307,27 @@
     "assets": [
       "BTC"
     ],
-    "id": "c5d25b3afadc3a342fb1e2c5",
+    "id": "458fdcffb7b7b6a296418457",
     "lang": "en",
-    "score": 12,
+    "score": 11,
     "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
-    "ts": "2026-12-24T05:59:43Z",
-    "url": "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees"
+    "snippet": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "source": "Cointelegraph",
+    "title": "Here’s what happened in crypto today",
+    "ts": "2026-12-25T13:47:10Z",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today"
   },
   {
-    "assets": [
-      "SOL"
-    ],
-    "id": "250580ac04ed202f47d499b2",
+    "assets": [],
+    "id": "44203d27a271f330166553d4",
     "lang": "en",
-    "score": 12,
+    "score": 11,
     "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
-    "ts": "2026-12-24T05:28:15Z",
-    "url": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid"
+    "snippet": "A UAE royal-backed investor donated its 49% stake in World Liberty Financial to a US charitable trust after agreeing to pay $500 million for it in 2025.",
+    "source": "Cointelegraph",
+    "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
+    "ts": "2026-12-25T10:48:22Z",
+    "url": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes"
   },
   {
     "assets": [],
@@ -508,83 +520,5 @@
     "title": "China takes another swing at Bitcoin mining, this time targets rig production",
     "ts": "2026-12-24T03:04:16Z",
     "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban"
-  },
-  {
-    "assets": [
-      "BTC"
-    ],
-    "id": "da2c2ff79181d74feada8623",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:neutral",
-    "snippet": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, Wall Street and gambling.",
-    "source": "Cointelegraph",
-    "title": "How to survive a merry little crypto interrogation this Christmas",
-    "ts": "2026-12-23T15:35:37Z",
-    "url": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas"
-  },
-  {
-    "assets": [],
-    "id": "a32e2f9f9c09bb654e9d1636",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:neutral",
-    "snippet": "The proposal would require EU countries to harmonize the legal recognition of tokenized securities and enable shareholders to exercise their rights onchain.",
-    "source": "Cointelegraph",
-    "title": "French working group wants Paris to become a tokenized stock hub by 2030",
-    "ts": "2026-12-23T15:35:36Z",
-    "url": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group"
-  },
-  {
-    "assets": [
-      "ETH"
-    ],
-    "id": "ae42edea6f01cf123ce519d1",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:neutral",
-    "snippet": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.",
-    "source": "Cointelegraph",
-    "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
-    "ts": "2026-12-23T15:35:23Z",
-    "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade"
-  },
-  {
-    "assets": [],
-    "id": "a0e540aed271ce1cb3683e0a",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:neutral",
-    "snippet": "Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holidays.",
-    "source": "Cointelegraph",
-    "title": "Governments take services offline as AI hackers threaten Christmas",
-    "ts": "2026-12-23T15:35:23Z",
-    "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas"
-  },
-  {
-    "assets": [],
-    "id": "67a2c16f7940f6b2d4c2cd6b",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:neutral",
-    "snippet": "Paribu CEO Yasin Oral said hackers stole $13.6 million from the exchange’s hot wallets in 12 minutes before its security system blocked further unauthorized requests.",
-    "source": "Cointelegraph",
-    "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
-    "ts": "2026-12-23T15:34:37Z",
-    "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals"
-  },
-  {
-    "assets": [
-      "BTC"
-    ],
-    "id": "b78084b4bd062b555449c1ee",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:positive",
-    "snippet": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.",
-    "source": "Cointelegraph",
-    "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
-    "ts": "2026-12-23T15:34:37Z",
-    "url": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review"
   }
 ]

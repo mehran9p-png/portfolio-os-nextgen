@@ -5,9 +5,16 @@
       "assets": [
         "BTC"
       ],
-      "text": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+      "text": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
       "urls": [
-        "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life"
+        "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds"
+      ]
+    },
+    {
+      "assets": [],
+      "text": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+      "urls": [
+        "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout"
       ]
     },
     {
@@ -23,25 +30,18 @@
       "assets": [
         "BTC"
       ],
-      "text": "Bitcoin went mainstream, but can it stay revolutionary?",
+      "text": "AI models built to catch bitcoin criminals look far better on paper than they are",
       "urls": [
-        "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary"
-      ]
-    },
-    {
-      "assets": [],
-      "text": "6 of the biggest crypto security questions this year",
-      "urls": [
-        "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year"
+        "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are"
       ]
     },
     {
       "assets": [
         "BTC"
       ],
-      "text": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+      "text": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
       "urls": [
-        "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds"
+        "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life"
       ]
     }
   ],
