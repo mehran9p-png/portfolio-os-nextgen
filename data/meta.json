@@ -23,6 +23,7 @@
     "Cointelegraph": {
       "etag": "",
       "ids": [
+        "5cbc9bda3e08d72787edd6bb",
         "d8b62516345806da432cf185",
         "210b6cd965e0b1f4ccd92170",
         "59536ba130ce9cb161bd635d",
@@ -51,10 +52,9 @@
         "67a2c16f7940f6b2d4c2cd6b",
         "da2c2ff79181d74feada8623",
         "a32e2f9f9c09bb654e9d1636",
-        "b78084b4bd062b555449c1ee",
-        "f88d20fcbff0eaaec0fba898"
+        "b78084b4bd062b555449c1ee"
       ]
     }
   },
-  "updatedAt": "2026-12-26T17:43:32Z"
+  "updatedAt": "2026-12-26T21:59:09Z"
 }
