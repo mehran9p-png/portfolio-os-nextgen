@@ -5,7 +5,7 @@
     ],
     "id": "3fabaaaac2a45a5557e31f1d",
     "lang": "en",
-    "score": 24,
+    "score": 16,
     "sentiment": "auto:positive",
     "snippet": "",
     "source": "CoinDesk",
@@ -17,7 +17,7 @@
     "assets": [],
     "id": "d8b62516345806da432cf185",
     "lang": "en",
-    "score": 21,
+    "score": 13,
     "sentiment": "auto:neutral",
     "snippet": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.",
     "source": "Cointelegraph",
@@ -31,7 +31,7 @@
     ],
     "id": "210b6cd965e0b1f4ccd92170",
     "lang": "en",
-    "score": 21,
+    "score": 13,
     "sentiment": "auto:neutral",
     "snippet": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
     "source": "Cointelegraph",
@@ -45,7 +45,7 @@
     ],
     "id": "9359f8c7195d96206b81fa05",
     "lang": "en",
-    "score": 19,
+    "score": 12,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -182,46 +182,6 @@
     "title": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases",
     "ts": "2026-12-25T06:12:21Z",
     "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce"
-  },
-  {
-    "assets": [
-      "BTC"
-    ],
-    "id": "409ce89a0d13a8639d86e1fa",
-    "lang": "en",
-    "score": 12,
-    "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
-    "ts": "2026-12-24T13:17:43Z",
-    "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000"
-  },
-  {
-    "assets": [
-      "BTC"
-    ],
-    "id": "0d7b59e2fd21de2de1ec971a",
-    "lang": "en",
-    "score": 12,
-    "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
-    "ts": "2026-12-24T07:41:12Z",
-    "url": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next"
-  },
-  {
-    "assets": [],
-    "id": "3b89fe554a9cfe5f36f0b3b8",
-    "lang": "en",
-    "score": 12,
-    "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "Experimental crypto projects are ditching decimals to let miners train AI",
-    "ts": "2026-12-24T06:12:18Z",
-    "url": "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai"
   },
   {
     "assets": [
