@@ -2,6 +2,38 @@
   "auto": true,
   "bullets": [
     {
+      "assets": [],
+      "text": "How to talk to journalists: State of Crypto",
+      "urls": [
+        "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto"
+      ]
+    },
+    {
+      "assets": [
+        "BTC"
+      ],
+      "text": "The West is building walls. Build your plan B first",
+      "urls": [
+        "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first"
+      ]
+    },
+    {
+      "assets": [
+        "BTC"
+      ],
+      "text": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+      "urls": [
+        "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026"
+      ]
+    },
+    {
+      "assets": [],
+      "text": "US crypto regulation: The year in review and what’s at stake in 2027",
+      "urls": [
+        "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027"
+      ]
+    },
+    {
       "assets": [
         "BTC"
       ],
@@ -9,41 +41,7 @@
       "urls": [
         "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds"
       ]
-    },
-    {
-      "assets": [],
-      "text": "EU’s MiCA crypto register shows cracks 2 years after rollout",
-      "urls": [
-        "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout"
-      ]
-    },
-    {
-      "assets": [
-        "ETH"
-      ],
-      "text": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-      "urls": [
-        "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach"
-      ]
-    },
-    {
-      "assets": [
-        "BTC"
-      ],
-      "text": "AI models built to catch bitcoin criminals look far better on paper than they are",
-      "urls": [
-        "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are"
-      ]
-    },
-    {
-      "assets": [
-        "BTC"
-      ],
-      "text": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
-      "urls": [
-        "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life"
-      ]
     }
   ],
-  "date": "2026-12-26"
+  "date": "2026-12-27"
 }

@@ -1,43 +1,69 @@
 [
   {
+    "assets": [],
+    "id": "a240c953bd6916d63573a2bc",
+    "lang": "en",
+    "score": 36,
+    "sentiment": "auto:neutral",
+    "snippet": "",
+    "source": "CoinDesk",
+    "title": "How to talk to journalists: State of Crypto",
+    "ts": "2026-12-27T19:30:00Z",
+    "url": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "a22fa8b51db513e7779c159d",
+    "lang": "en",
+    "score": 31,
+    "sentiment": "auto:neutral",
+    "snippet": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home.",
+    "source": "Cointelegraph",
+    "title": "The West is building walls. Build your plan B first",
+    "ts": "2026-12-27T15:38:17Z",
+    "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "b9a2fd677c5635acad593f34",
+    "lang": "en",
+    "score": 31,
+    "sentiment": "auto:neutral",
+    "snippet": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
+    "source": "Cointelegraph",
+    "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+    "ts": "2026-12-27T15:38:17Z",
+    "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026"
+  },
+  {
+    "assets": [],
+    "id": "5cbc9bda3e08d72787edd6bb",
+    "lang": "en",
+    "score": 31,
+    "sentiment": "auto:neutral",
+    "snippet": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
+    "source": "Cointelegraph",
+    "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+    "ts": "2026-12-27T15:38:17Z",
+    "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027"
+  },
+  {
     "assets": [
       "BTC"
     ],
     "id": "3fabaaaac2a45a5557e31f1d",
     "lang": "en",
-    "score": 16,
+    "score": 12,
     "sentiment": "auto:positive",
     "snippet": "",
     "source": "CoinDesk",
     "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
     "ts": "2026-12-26T17:30:00Z",
     "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds"
-  },
-  {
-    "assets": [],
-    "id": "d8b62516345806da432cf185",
-    "lang": "en",
-    "score": 13,
-    "sentiment": "auto:neutral",
-    "snippet": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.",
-    "source": "Cointelegraph",
-    "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
-    "ts": "2026-12-26T15:31:02Z",
-    "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout"
-  },
-  {
-    "assets": [
-      "ETH"
-    ],
-    "id": "210b6cd965e0b1f4ccd92170",
-    "lang": "en",
-    "score": 13,
-    "sentiment": "auto:neutral",
-    "snippet": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
-    "source": "Cointelegraph",
-    "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-    "ts": "2026-12-26T15:31:00Z",
-    "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach"
   },
   {
     "assets": [
@@ -182,6 +208,32 @@
     "title": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases",
     "ts": "2026-12-25T06:12:21Z",
     "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce"
+  },
+  {
+    "assets": [],
+    "id": "d8b62516345806da432cf185",
+    "lang": "en",
+    "score": 11,
+    "sentiment": "auto:neutral",
+    "snippet": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.",
+    "source": "Cointelegraph",
+    "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+    "ts": "2026-12-26T15:31:02Z",
+    "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout"
+  },
+  {
+    "assets": [
+      "ETH"
+    ],
+    "id": "210b6cd965e0b1f4ccd92170",
+    "lang": "en",
+    "score": 11,
+    "sentiment": "auto:neutral",
+    "snippet": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
+    "source": "Cointelegraph",
+    "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+    "ts": "2026-12-26T15:31:00Z",
+    "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach"
   },
   {
     "assets": [
@@ -366,105 +418,5 @@
     "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
     "ts": "2026-12-25T02:46:17Z",
     "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks"
-  },
-  {
-    "assets": [],
-    "id": "a6cc791aac5d7cd5563f69b1",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:neutral",
-    "snippet": "Remember when privacy on the internet was using an alias and slapping a sticker on your laptop camera? Those days might be over.",
-    "source": "Cointelegraph",
-    "title": "5 unsettling ways AI could change privacy forever",
-    "ts": "2026-12-24T18:05:50Z",
-    "url": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same"
-  },
-  {
-    "assets": [],
-    "id": "ae789c15889a3ee84cafd42e",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:neutral",
-    "snippet": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementation.",
-    "source": "Cointelegraph",
-    "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
-    "ts": "2026-12-24T18:05:50Z",
-    "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout"
-  },
-  {
-    "assets": [],
-    "id": "17819985e4cc95b4278be23f",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:neutral",
-    "snippet": "A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments in crypto exchanges.",
-    "source": "Cointelegraph",
-    "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
-    "ts": "2026-12-24T18:05:47Z",
-    "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals"
-  },
-  {
-    "assets": [],
-    "id": "aef98ae458761e890e8ca65d",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:negative",
-    "snippet": "The platform, which reported more than 750,000 users, gave customers until Jan. 20 to withdraw funds and export their data.",
-    "source": "Cointelegraph",
-    "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
-    "ts": "2026-12-24T18:05:47Z",
-    "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition"
-  },
-  {
-    "assets": [],
-    "id": "e59627a9be1e1a3d9ee240b9",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:neutral",
-    "snippet": "The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors’ profits.",
-    "source": "Cointelegraph",
-    "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
-    "ts": "2026-12-24T18:05:47Z",
-    "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law"
-  },
-  {
-    "assets": [
-      "BTC"
-    ],
-    "id": "56e6f86b176a5a3db0127bf9",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:neutral",
-    "snippet": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
-    "source": "Cointelegraph",
-    "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
-    "ts": "2026-12-24T17:57:58Z",
-    "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce"
-  },
-  {
-    "assets": [],
-    "id": "790d909d3ce70c70b2245e20",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:negative",
-    "snippet": "Evernode said its smart contracts lack an emergency pause function, forcing them to have to shut the network down.",
-    "source": "Cointelegraph",
-    "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
-    "ts": "2026-12-24T17:57:58Z",
-    "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr"
-  },
-  {
-    "assets": [
-      "BTC"
-    ],
-    "id": "8e8acecb36788c2ff09ff090",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:neutral",
-    "snippet": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
-    "source": "Cointelegraph",
-    "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-    "ts": "2026-12-24T17:57:58Z",
-    "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises"
   }
 ]
