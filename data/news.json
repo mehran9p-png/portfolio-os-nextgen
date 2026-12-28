@@ -1,9 +1,233 @@
 [
   {
+    "assets": [
+      "BTC"
+    ],
+    "id": "25a0948eacd037df17752d6b",
+    "lang": "en",
+    "score": 35,
+    "sentiment": "auto:neutral",
+    "snippet": "Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets.",
+    "source": "Cointelegraph",
+    "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
+    "ts": "2026-12-28T11:31:07Z",
+    "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week"
+  },
+  {
+    "assets": [],
+    "id": "77ffdf86bfe00b19feaab805",
+    "lang": "en",
+    "score": 35,
+    "sentiment": "auto:neutral",
+    "snippet": "",
+    "source": "CoinDesk",
+    "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
+    "ts": "2026-12-28T10:20:49Z",
+    "url": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns"
+  },
+  {
+    "assets": [],
+    "id": "64e0f0dad358c57639ba28b6",
+    "lang": "en",
+    "score": 34,
+    "sentiment": "auto:neutral",
+    "snippet": "The Binance-controlled South Korean exchange also resumed accepting sell orders and plans to restore buy orders in stages following a hacking threat.",
+    "source": "Cointelegraph",
+    "title": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
+    "ts": "2026-12-28T10:29:50Z",
+    "url": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day"
+  },
+  {
+    "assets": [],
+    "id": "1626e6b2893af739dfe1b042",
+    "lang": "en",
+    "score": 33,
+    "sentiment": "auto:neutral",
+    "snippet": "The malware can mine more than 30 cryptocurrencies and steal login credentials from AI coding tools including Claude Code and Cursor.",
+    "source": "Cointelegraph",
+    "title": "China warns of crypto mining malware targeting AI developers",
+    "ts": "2026-12-28T09:00:35Z",
+    "url": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "2bb23fc0b6349d6bfd82608a",
+    "lang": "en",
+    "score": 33,
+    "sentiment": "auto:neutral",
+    "snippet": "",
+    "source": "CoinDesk",
+    "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
+    "ts": "2026-12-28T08:35:30Z",
+    "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity"
+  },
+  {
+    "assets": [
+      "BTC",
+      "GOLD18"
+    ],
+    "id": "7fc5f565544efc5859552c8d",
+    "lang": "en",
+    "score": 33,
+    "sentiment": "auto:neutral",
+    "snippet": "",
+    "source": "CoinDesk",
+    "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
+    "ts": "2026-12-28T07:54:30Z",
+    "url": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop"
+  },
+  {
+    "assets": [],
+    "id": "9180f81948b99d8ad82cf02b",
+    "lang": "en",
+    "score": 32,
+    "sentiment": "auto:neutral",
+    "snippet": "",
+    "source": "CoinDesk",
+    "title": "Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought",
+    "ts": "2026-12-28T07:07:51Z",
+    "url": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought"
+  },
+  {
+    "assets": [],
+    "id": "3bd398c762d2bbc26d52e5bc",
+    "lang": "en",
+    "score": 30,
+    "sentiment": "auto:neutral",
+    "snippet": "At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted digital banking services.",
+    "source": "Cointelegraph",
+    "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
+    "ts": "2026-12-28T06:33:01Z",
+    "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high"
+  },
+  {
+    "assets": [],
+    "id": "751e13feadab13bb75682181",
+    "lang": "en",
+    "score": 30,
+    "sentiment": "auto:neutral",
+    "snippet": "",
+    "source": "CoinDesk",
+    "title": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
+    "ts": "2026-12-28T05:31:28Z",
+    "url": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "84a6696dfb14c4bbf538cd84",
+    "lang": "en",
+    "score": 30,
+    "sentiment": "auto:neutral",
+    "snippet": "",
+    "source": "CoinDesk",
+    "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
+    "ts": "2026-12-28T05:08:50Z",
+    "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "6cb8514023495b91f05684f3",
+    "lang": "en",
+    "score": 29,
+    "sentiment": "auto:positive",
+    "snippet": "Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.",
+    "source": "Cointelegraph",
+    "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+    "ts": "2026-12-28T05:10:44Z",
+    "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "458fdcffb7b7b6a296418457",
+    "lang": "en",
+    "score": 29,
+    "sentiment": "auto:neutral",
+    "snippet": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "source": "Cointelegraph",
+    "title": "Here’s what happened in crypto today",
+    "ts": "2026-12-28T05:04:58Z",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "053272d475e202bead26fce4",
+    "lang": "en",
+    "score": 29,
+    "sentiment": "auto:neutral",
+    "snippet": "",
+    "source": "CoinDesk",
+    "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
+    "ts": "2026-12-28T04:04:25Z",
+    "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs"
+  },
+  {
+    "assets": [
+      "ETH"
+    ],
+    "id": "210b6cd965e0b1f4ccd92170",
+    "lang": "en",
+    "score": 27,
+    "sentiment": "auto:neutral",
+    "snippet": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
+    "source": "Cointelegraph",
+    "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+    "ts": "2026-12-28T03:07:48Z",
+    "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach"
+  },
+  {
+    "assets": [],
+    "id": "d8b62516345806da432cf185",
+    "lang": "en",
+    "score": 27,
+    "sentiment": "auto:neutral",
+    "snippet": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.",
+    "source": "Cointelegraph",
+    "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+    "ts": "2026-12-28T03:05:13Z",
+    "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout"
+  },
+  {
+    "assets": [],
+    "id": "96a8830d93016553b2288be2",
+    "lang": "en",
+    "score": 26,
+    "sentiment": "auto:neutral",
+    "snippet": "A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses.",
+    "source": "Cointelegraph",
+    "title": "The $10B question: Where is crypto safe after 2026?",
+    "ts": "2026-12-28T02:44:35Z",
+    "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026"
+  },
+  {
+    "assets": [
+      "BTC",
+      "ETH"
+    ],
+    "id": "df9d83a9af644255b7c1eccf",
+    "lang": "en",
+    "score": 26,
+    "sentiment": "auto:positive",
+    "snippet": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum thre",
+    "source": "Cointelegraph",
+    "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+    "ts": "2026-12-28T02:41:34Z",
+    "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest"
+  },
+  {
     "assets": [],
     "id": "a240c953bd6916d63573a2bc",
     "lang": "en",
-    "score": 31,
+    "score": 20,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -17,7 +241,7 @@
     ],
     "id": "a22fa8b51db513e7779c159d",
     "lang": "en",
-    "score": 26,
+    "score": 15,
     "sentiment": "auto:neutral",
     "snippet": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home.",
     "source": "Cointelegraph",
@@ -31,7 +255,7 @@
     ],
     "id": "b9a2fd677c5635acad593f34",
     "lang": "en",
-    "score": 26,
+    "score": 15,
     "sentiment": "auto:neutral",
     "snippet": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
     "source": "Cointelegraph",
@@ -43,7 +267,7 @@
     "assets": [],
     "id": "5cbc9bda3e08d72787edd6bb",
     "lang": "en",
-    "score": 26,
+    "score": 15,
     "sentiment": "auto:neutral",
     "snippet": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
     "source": "Cointelegraph",
@@ -147,98 +371,6 @@
     "assets": [
       "BTC"
     ],
-    "id": "681ae567f699e6195f69cb6b",
-    "lang": "en",
-    "score": 12,
-    "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
-    "ts": "2026-12-25T12:30:00Z",
-    "url": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients"
-  },
-  {
-    "assets": [],
-    "id": "4b31de7b4559def41e942eb6",
-    "lang": "en",
-    "score": 12,
-    "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
-    "ts": "2026-12-25T11:30:00Z",
-    "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target"
-  },
-  {
-    "assets": [],
-    "id": "d85d303dff2bf0689b4f33a8",
-    "lang": "en",
-    "score": 12,
-    "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
-    "ts": "2026-12-25T09:37:58Z",
-    "url": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade"
-  },
-  {
-    "assets": [
-      "BTC"
-    ],
-    "id": "38ed12f7d189e1e1d42d3f03",
-    "lang": "en",
-    "score": 12,
-    "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "China moves to ban building, selling and even storing bitcoin mining machines",
-    "ts": "2026-12-25T06:45:19Z",
-    "url": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines"
-  },
-  {
-    "assets": [
-      "BTC"
-    ],
-    "id": "a056ab97d7438dfbfc61a745",
-    "lang": "en",
-    "score": 12,
-    "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases",
-    "ts": "2026-12-25T06:12:21Z",
-    "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce"
-  },
-  {
-    "assets": [],
-    "id": "d8b62516345806da432cf185",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:neutral",
-    "snippet": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.",
-    "source": "Cointelegraph",
-    "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
-    "ts": "2026-12-26T15:31:02Z",
-    "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout"
-  },
-  {
-    "assets": [
-      "ETH"
-    ],
-    "id": "210b6cd965e0b1f4ccd92170",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:neutral",
-    "snippet": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
-    "source": "Cointelegraph",
-    "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-    "ts": "2026-12-26T15:31:00Z",
-    "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach"
-  },
-  {
-    "assets": [
-      "BTC"
-    ],
     "id": "59536ba130ce9cb161bd635d",
     "lang": "en",
     "score": 11,
@@ -314,109 +446,5 @@
     "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
     "ts": "2026-12-25T20:56:45Z",
     "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in"
-  },
-  {
-    "assets": [
-      "BTC"
-    ],
-    "id": "458fdcffb7b7b6a296418457",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:neutral",
-    "snippet": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-    "source": "Cointelegraph",
-    "title": "Here’s what happened in crypto today",
-    "ts": "2026-12-25T13:47:10Z",
-    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today"
-  },
-  {
-    "assets": [],
-    "id": "44203d27a271f330166553d4",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:neutral",
-    "snippet": "A UAE royal-backed investor donated its 49% stake in World Liberty Financial to a US charitable trust after agreeing to pay $500 million for it in 2025.",
-    "source": "Cointelegraph",
-    "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
-    "ts": "2026-12-25T10:48:22Z",
-    "url": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes"
-  },
-  {
-    "assets": [],
-    "id": "ada471516e9ddfb372dfc3fe",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:neutral",
-    "snippet": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan.",
-    "source": "Cointelegraph",
-    "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
-    "ts": "2026-12-25T03:06:36Z",
-    "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan"
-  },
-  {
-    "assets": [],
-    "id": "9e06708624a3a830730ac20b",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:neutral",
-    "snippet": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets.",
-    "source": "Cointelegraph",
-    "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-    "ts": "2026-12-25T03:04:51Z",
-    "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million"
-  },
-  {
-    "assets": [],
-    "id": "66f901a20f267a7698e3f68d",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:positive",
-    "snippet": "Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks.",
-    "source": "Cointelegraph",
-    "title": "US Treasury finalizes rules for state oversight of stablecoins",
-    "ts": "2026-12-25T03:03:13Z",
-    "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight"
-  },
-  {
-    "assets": [
-      "BTC"
-    ],
-    "id": "80b0c8c3de953916985fa863",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:neutral",
-    "snippet": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
-    "source": "Cointelegraph",
-    "title": "Russia’s largest bank Sberbank rolls out crypto trading",
-    "ts": "2026-12-25T03:00:21Z",
-    "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live"
-  },
-  {
-    "assets": [
-      "USDT"
-    ],
-    "id": "cbfc631d2ad05aad2d73b525",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:neutral",
-    "snippet": "Tether froze more than $3.7 billion in illicit assets this year.",
-    "source": "Cointelegraph",
-    "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
-    "ts": "2026-12-25T02:51:07Z",
-    "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours"
-  },
-  {
-    "assets": [
-      "BTC"
-    ],
-    "id": "9fcfd13de0568dc6fbae96e8",
-    "lang": "en",
-    "score": 11,
-    "sentiment": "auto:positive",
-    "snippet": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
-    "source": "Cointelegraph",
-    "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-    "ts": "2026-12-25T02:46:17Z",
-    "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks"
   }
 ]

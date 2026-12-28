@@ -2,46 +2,44 @@
   "auto": true,
   "bullets": [
     {
-      "assets": [],
-      "text": "How to talk to journalists: State of Crypto",
-      "urls": [
-        "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto"
-      ]
-    },
-    {
       "assets": [
         "BTC"
       ],
-      "text": "The West is building walls. Build your plan B first",
+      "text": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
       "urls": [
-        "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first"
-      ]
-    },
-    {
-      "assets": [
-        "BTC"
-      ],
-      "text": "Bitcoin’s government adoption came with a hefty price tag in 2026",
-      "urls": [
-        "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026"
+        "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week"
       ]
     },
     {
       "assets": [],
-      "text": "US crypto regulation: The year in review and what’s at stake in 2027",
+      "text": "Lido moves $400 million in ether after contractor breach cuts staking returns",
       "urls": [
-        "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027"
+        "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns"
+      ]
+    },
+    {
+      "assets": [],
+      "text": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
+      "urls": [
+        "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day"
+      ]
+    },
+    {
+      "assets": [],
+      "text": "China warns of crypto mining malware targeting AI developers",
+      "urls": [
+        "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies"
       ]
     },
     {
       "assets": [
         "BTC"
       ],
-      "text": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+      "text": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
       "urls": [
-        "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds"
+        "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity"
       ]
     }
   ],
-  "date": "2026-12-27"
+  "date": "2026-12-28"
 }
