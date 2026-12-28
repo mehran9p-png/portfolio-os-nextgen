@@ -2,42 +2,41 @@
   "auto": true,
   "bullets": [
     {
-      "assets": [
-        "BTC"
-      ],
-      "text": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
+      "assets": [],
+      "text": "Can crypto self-custody survive the next decade?",
       "urls": [
-        "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week"
+        "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade"
       ]
     },
     {
       "assets": [],
-      "text": "Lido moves $400 million in ether after contractor breach cuts staking returns",
+      "text": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
       "urls": [
-        "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns"
+        "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high"
       ]
     },
     {
       "assets": [],
-      "text": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
+      "text": "Bitget Wallet denies breach after discovery of fake AI agent tools",
       "urls": [
-        "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day"
-      ]
-    },
-    {
-      "assets": [],
-      "text": "China warns of crypto mining malware targeting AI developers",
-      "urls": [
-        "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies"
+        "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools"
       ]
     },
     {
       "assets": [
-        "BTC"
+        "BTC",
+        "ETH"
       ],
-      "text": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
+      "text": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
       "urls": [
-        "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity"
+        "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest"
+      ]
+    },
+    {
+      "assets": [],
+      "text": "The $10B question: Where is crypto safe after 2026?",
+      "urls": [
+        "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026"
       ]
     }
   ],

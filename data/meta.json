@@ -1,8 +1,9 @@
 {
   "feeds": {
     "CoinDesk": {
-      "etag": "W/\"t8AJSB6yyRRfc_tW0JOavAfgqhN\"",
+      "etag": "W/\"q1Lo2jjNoLdVt3jwjRBYWrIeggu\"",
       "ids": [
+        "62286eba10f2d6677ebc1af4",
         "77ffdf86bfe00b19feaab805",
         "2bb23fc0b6349d6bfd82608a",
         "7fc5f565544efc5859552c8d",
@@ -16,17 +17,28 @@
         "2edbf53892fff3b2d45678ab",
         "33db26e2fa97dc313e06a7d2",
         "dd265b9549c60e3686bfea37",
-        "ed1b2807dea14921235ac2a2",
-        "e1da5b242f1700ac3a1cce30"
+        "ed1b2807dea14921235ac2a2"
       ]
     },
     "Cointelegraph": {
       "etag": "",
       "ids": [
+        "458fdcffb7b7b6a296418457",
+        "0ee201088d46f7c27d4b3a70",
+        "4510810bc35c9a30d1013113",
+        "aec1d633a83cf6a1f34b6742",
+        "7549d0038d3b90c67e9d0024",
+        "ba631c409bf6e3aa99c9242f",
+        "60ac8869314da94c306ce610",
+        "bf501e98664209445c3432f6",
+        "b5e6b89b3b6a17552534fb90",
+        "7c5148bf9d03ec04d2d9c31e",
+        "ef6329ab78dc625e341dcbde",
+        "c23f46ddbb73d53864ecdb02",
+        "cf9b702c11405366cc7d6853",
         "25a0948eacd037df17752d6b",
         "64e0f0dad358c57639ba28b6",
         "1626e6b2893af739dfe1b042",
-        "458fdcffb7b7b6a296418457",
         "3bd398c762d2bbc26d52e5bc",
         "6cb8514023495b91f05684f3",
         "df9d83a9af644255b7c1eccf",
@@ -40,21 +52,9 @@
         "808a5ae5af01c4979c3d6cdd",
         "dfafcfd0cac81745b3f72cef",
         "daa021ec5cb9d9af4c330d58",
-        "fdd84489f322fff1e4c86594",
-        "4076d8b67443a25af6e6cd8b",
-        "ada471516e9ddfb372dfc3fe",
-        "9e06708624a3a830730ac20b",
-        "9fcfd13de0568dc6fbae96e8",
-        "80b0c8c3de953916985fa863",
-        "66f901a20f267a7698e3f68d",
-        "56e6f86b176a5a3db0127bf9",
-        "17819985e4cc95b4278be23f",
-        "cbfc631d2ad05aad2d73b525",
-        "790d909d3ce70c70b2245e20",
-        "a6cc791aac5d7cd5563f69b1",
-        "aef98ae458761e890e8ca65d"
+        "fdd84489f322fff1e4c86594"
       ]
     }
   },
-  "updatedAt": "2026-12-28T11:47:06Z"
+  "updatedAt": "2026-12-28T22:37:57Z"
 }
