@@ -3,41 +3,46 @@
   "bullets": [
     {
       "assets": [
-        "BTC"
+        "ETH",
+        "SOL"
       ],
-      "text": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+      "text": "21Shares to shutter 9 US crypto ETFs in January",
       "urls": [
-        "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb"
-      ]
-    },
-    {
-      "assets": [],
-      "text": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
-      "urls": [
-        "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers"
-      ]
-    },
-    {
-      "assets": [],
-      "text": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
-      "urls": [
-        "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo"
+        "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january"
       ]
     },
     {
       "assets": [
         "BTC"
       ],
-      "text": "Crypto’s biggest market winners and losers of 2026",
+      "text": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
       "urls": [
-        "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026"
+        "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5"
+      ]
+    },
+    {
+      "assets": [
+        "BTC"
+      ],
+      "text": "Here’s what happened in crypto today",
+      "urls": [
+        "https://cointelegraph.com/news/what-happened-in-crypto-today"
       ]
     },
     {
       "assets": [],
-      "text": "Putin signs law requiring crypto exchanges to withhold investor taxes",
+      "text": "Polygon’s $1T stablecoin year follows shift toward payments",
       "urls": [
-        "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes"
+        "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments"
+      ]
+    },
+    {
+      "assets": [
+        "SOL"
+      ],
+      "text": "Solana lender Save to shut down after exploit, citing AI security risks",
+      "urls": [
+        "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks"
       ]
     }
   ],

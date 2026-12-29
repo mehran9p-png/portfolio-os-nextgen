@@ -1,23 +1,158 @@
 [
   {
     "assets": [
+      "ETH",
+      "SOL"
+    ],
+    "id": "1182f020b778caf1003173ee",
+    "lang": "en",
+    "score": 35,
+    "sentiment": "auto:neutral",
+    "snippet": "The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a “routine review” of the asset manager’s US product lineup.",
+    "source": "Cointelegraph",
+    "title": "21Shares to shutter 9 US crypto ETFs in January",
+    "ts": "2026-12-29T23:37:44Z",
+    "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "34aea613241dac4145a1ad32",
+    "lang": "en",
+    "score": 35,
+    "sentiment": "auto:negative",
+    "snippet": "Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin.",
+    "source": "Cointelegraph",
+    "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+    "ts": "2026-12-29T23:13:36Z",
+    "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "458fdcffb7b7b6a296418457",
+    "lang": "en",
+    "score": 35,
+    "sentiment": "auto:neutral",
+    "snippet": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "source": "Cointelegraph",
+    "title": "Here’s what happened in crypto today",
+    "ts": "2026-12-29T22:57:35Z",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today"
+  },
+  {
+    "assets": [],
+    "id": "95aa1bc45c75c495c5f8afb7",
+    "lang": "en",
+    "score": 34,
+    "sentiment": "auto:neutral",
+    "snippet": "Polygon processed a record 2.4 billion transactions in 2026 as it expanded its payments business in emerging markets and sought new sources of revenue.",
+    "source": "Cointelegraph",
+    "title": "Polygon’s $1T stablecoin year follows shift toward payments",
+    "ts": "2026-12-29T22:37:31Z",
+    "url": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments"
+  },
+  {
+    "assets": [
+      "SOL"
+    ],
+    "id": "8583d2f03f2c865bdd2ce488",
+    "lang": "en",
+    "score": 34,
+    "sentiment": "auto:negative",
+    "snippet": "Save is winding down after more than five years of operations, following a $10,000 exploit affecting three of its lending pools.",
+    "source": "Cointelegraph",
+    "title": "Solana lender Save to shut down after exploit, citing AI security risks",
+    "ts": "2026-12-29T22:18:24Z",
+    "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks"
+  },
+  {
+    "assets": [],
+    "id": "bdc610407fb8dd46a273b72f",
+    "lang": "en",
+    "score": 34,
+    "sentiment": "auto:neutral",
+    "snippet": "With customer withdrawals suspended since August, uncertainty over BitMart’s remaining assets is growing ahead of a January court hearing.",
+    "source": "Cointelegraph",
+    "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
+    "ts": "2026-12-29T21:47:51Z",
+    "url": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers"
+  },
+  {
+    "assets": [
+      "ETH"
+    ],
+    "id": "5b6832d763b72fc25fcfc4d0",
+    "lang": "en",
+    "score": 33,
+    "sentiment": "auto:neutral",
+    "snippet": "The Jan. 7 upgrade aims to protect validators from mass financial penalties while Ethereum transitions to quantum-resistant signatures.",
+    "source": "Cointelegraph",
+    "title": "Ethereum to pause attester slashing amid AI security concerns",
+    "ts": "2026-12-29T20:57:50Z",
+    "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns"
+  },
+  {
+    "assets": [],
+    "id": "3cdbe458e2bdbb741141247e",
+    "lang": "en",
+    "score": 32,
+    "sentiment": "auto:neutral",
+    "snippet": "",
+    "source": "CoinDesk",
+    "title": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
+    "ts": "2026-12-29T19:11:41Z",
+    "url": "https://www.coindesk.com/policy/2026/12/29/judge-blocks-u-s-approval-of-single-stock-bets-on-kalshi-coinbase-and-bitnomial"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "595e12cc9a2f4efe77dc2114",
+    "lang": "en",
+    "score": 31,
+    "sentiment": "auto:negative",
+    "snippet": "The decision comes as Bitcoin heads for a second consecutive annual loss and Argentina seeks foreign capital to meet its debt obligations.",
+    "source": "Cointelegraph",
+    "title": "Argentina rules out crypto payments for citizenship amid economic recession",
+    "ts": "2026-12-29T19:28:17Z",
+    "url": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "5f41ef39873c4364fcea501b",
+    "lang": "en",
+    "score": 30,
+    "sentiment": "auto:neutral",
+    "snippet": "The incident comes less than three weeks after the Brazilian exchange published its first proof-of-reserves report following a court order.",
+    "source": "Cointelegraph",
+    "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+    "ts": "2026-12-29T18:06:54Z",
+    "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack"
+  },
+  {
+    "assets": [
       "BTC"
     ],
     "id": "c03216d1147fe824e377cedb",
     "lang": "en",
-    "score": 35,
+    "score": 30,
     "sentiment": "auto:negative",
     "snippet": "Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary policy concerns drive long-term government bond yields higher.",
     "source": "Cointelegraph",
     "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
-    "ts": "2026-12-29T17:16:29Z",
+    "ts": "2026-12-29T17:47:50Z",
     "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb"
   },
   {
     "assets": [],
     "id": "6e947fa7ba03cb100a07febd",
     "lang": "en",
-    "score": 35,
+    "score": 28,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -29,7 +164,7 @@
     "assets": [],
     "id": "1bc6f2b746e4edc82bd3f0e7",
     "lang": "en",
-    "score": 34,
+    "score": 27,
     "sentiment": "auto:neutral",
     "snippet": "A decade ago, Wall Street banks sought to replicate blockchain technology on private networks while stripping away one of its defining features.",
     "source": "Cointelegraph",
@@ -43,7 +178,7 @@
     ],
     "id": "84020e12795392506a2b69f9",
     "lang": "en",
-    "score": 34,
+    "score": 27,
     "sentiment": "auto:neutral",
     "snippet": "Buybacks and privacy propelled projects like Hyperliquid, Pump.fun, Zcash and Monero, while Bitcoin, XRP and the Trump-linked WLFI struggled throughout 2026.",
     "source": "Cointelegraph",
@@ -55,7 +190,7 @@
     "assets": [],
     "id": "226c1afee7f4095cd4c14799",
     "lang": "en",
-    "score": 34,
+    "score": 27,
     "sentiment": "auto:neutral",
     "snippet": "Russia’s new crypto tax law requires intermediaries to withhold taxes from 2028, following legislation introducing progressive rates of 13% to 22%.",
     "source": "Cointelegraph",
@@ -67,7 +202,7 @@
     "assets": [],
     "id": "9acf177814824e577c9ebb96",
     "lang": "en",
-    "score": 34,
+    "score": 27,
     "sentiment": "auto:neutral",
     "snippet": "Lido’s proposed migration would require node operators to register quantum-resistant keys or risk losing about 73 days of staking rewards.",
     "source": "Cointelegraph",
@@ -81,7 +216,7 @@
     ],
     "id": "1ae6cfb54f4fb74f2001bfee",
     "lang": "en",
-    "score": 34,
+    "score": 27,
     "sentiment": "auto:neutral",
     "snippet": "Nearly two-thirds of the loans are backed by Kelp DAO’s rsETH, the token at the center of April’s $292 million exploit.",
     "source": "Cointelegraph",
@@ -93,7 +228,7 @@
     "assets": [],
     "id": "42181ec31142a0355bbba83b",
     "lang": "en",
-    "score": 34,
+    "score": 27,
     "sentiment": "auto:neutral",
     "snippet": "The FTC said the plan could narrow the liquidity gap between small and large crypto exchanges and curb price swings when tokens begin trading.",
     "source": "Cointelegraph",
@@ -107,7 +242,7 @@
     ],
     "id": "45671cee98eb78cfe64f829e",
     "lang": "en",
-    "score": 34,
+    "score": 27,
     "sentiment": "auto:neutral",
     "snippet": "Kazakhstan is adding Bitcoin from its first strategic mining project to its national crypto reserve, whose current size remains unclear.",
     "source": "Cointelegraph",
@@ -119,7 +254,7 @@
     "assets": [],
     "id": "4709e60385275c7f655b3b54",
     "lang": "en",
-    "score": 34,
+    "score": 27,
     "sentiment": "auto:neutral",
     "snippet": "Blockchain analytics firm BitOK estimates the attacker stole $87.6 million from Coinbase using just $409,000 in stablecoins.",
     "source": "Cointelegraph",
@@ -133,7 +268,7 @@
     ],
     "id": "ed28f4a7594bb85c04287e82",
     "lang": "en",
-    "score": 34,
+    "score": 27,
     "sentiment": "auto:neutral",
     "snippet": "Bitcoin rebounded 25% from its December low of $40,800, but investors continued to realize losses as previously purchased coins changed hands at lower prices.",
     "source": "Cointelegraph",
@@ -147,7 +282,7 @@
     ],
     "id": "3d27b93ca3228c55abb9481c",
     "lang": "en",
-    "score": 34,
+    "score": 27,
     "sentiment": "auto:neutral",
     "snippet": "CoinShares’ James Butterfill said the year’s withdrawals amount to just 13% of the net inflows US spot Bitcoin ETFs attracted in their first two years.",
     "source": "Cointelegraph",
@@ -161,7 +296,7 @@
     ],
     "id": "7d9aae4bd3821dffd1f54f8d",
     "lang": "en",
-    "score": 34,
+    "score": 27,
     "sentiment": "auto:neutral",
     "snippet": "The planned credit card will reward everyday spending with Bitcoin and allow customers to repay their balances using the yen-pegged JPYC stablecoin.",
     "source": "Cointelegraph",
@@ -173,23 +308,9 @@
     "assets": [
       "BTC"
     ],
-    "id": "458fdcffb7b7b6a296418457",
-    "lang": "en",
-    "score": 32,
-    "sentiment": "auto:neutral",
-    "snippet": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-    "source": "Cointelegraph",
-    "title": "Here’s what happened in crypto today",
-    "ts": "2026-12-29T13:47:09Z",
-    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today"
-  },
-  {
-    "assets": [
-      "BTC"
-    ],
     "id": "a71f66c2dcfeebe19d51f74f",
     "lang": "en",
-    "score": 32,
+    "score": 26,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -204,7 +325,7 @@
     ],
     "id": "57e738c74c05aa539fd7cc59",
     "lang": "en",
-    "score": 30,
+    "score": 24,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -216,7 +337,7 @@
     "assets": [],
     "id": "3350994548ea81b9971a0c12",
     "lang": "en",
-    "score": 26,
+    "score": 20,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -228,7 +349,7 @@
     "assets": [],
     "id": "8bc4f97d7e0f926f8f6c34fc",
     "lang": "en",
-    "score": 26,
+    "score": 20,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -243,7 +364,7 @@
     ],
     "id": "83c40ffd025ded3ba6f0a148",
     "lang": "en",
-    "score": 24,
+    "score": 18,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -257,7 +378,7 @@
     ],
     "id": "8ddb91c9151364a0d5b19a44",
     "lang": "en",
-    "score": 24,
+    "score": 18,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -266,24 +387,12 @@
     "url": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft"
   },
   {
-    "assets": [],
-    "id": "cf9b702c11405366cc7d6853",
-    "lang": "en",
-    "score": 21,
-    "sentiment": "auto:neutral",
-    "snippet": "Nomura plans to continue expanding its digital asset business despite selling Laser Digital, which incurred trading losses in late 2025.",
-    "source": "Cointelegraph",
-    "title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
-    "ts": "2026-12-29T03:06:13Z",
-    "url": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027"
-  },
-  {
     "assets": [
       "BTC"
     ],
     "id": "ba631c409bf6e3aa99c9242f",
     "lang": "en",
-    "score": 21,
+    "score": 15,
     "sentiment": "auto:neutral",
     "snippet": "The US dollar held near a 21-month high, while Bitcoin traders faced potential short liquidations around $49,000 as geopolitical uncertainty weighed on markets.",
     "source": "Cointelegraph",
@@ -297,7 +406,7 @@
     ],
     "id": "60ac8869314da94c306ce610",
     "lang": "en",
-    "score": 21,
+    "score": 15,
     "sentiment": "auto:neutral",
     "snippet": "Strategy raised $300 million through common stock sales, using the proceeds to repurchase preferred shares and add $57.4 million to its cash balance.",
     "source": "Cointelegraph",
@@ -309,7 +418,7 @@
     "assets": [],
     "id": "7c5148bf9d03ec04d2d9c31e",
     "lang": "en",
-    "score": 21,
+    "score": 15,
     "sentiment": "auto:neutral",
     "snippet": "eCash urged users who accessed its Cashtab web wallet during a nearly five-hour window on Sunday to move their funds to newly created wallets.",
     "source": "Cointelegraph",
@@ -318,177 +427,10 @@
     "url": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases"
   },
   {
-    "assets": [
-      "BTC"
-    ],
-    "id": "6cb8514023495b91f05684f3",
-    "lang": "en",
-    "score": 21,
-    "sentiment": "auto:positive",
-    "snippet": "Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.",
-    "source": "Cointelegraph",
-    "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
-    "ts": "2026-12-29T02:57:32Z",
-    "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam"
-  },
-  {
-    "assets": [
-      "BTC"
-    ],
-    "id": "25a0948eacd037df17752d6b",
-    "lang": "en",
-    "score": 21,
-    "sentiment": "auto:neutral",
-    "snippet": "Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets.",
-    "source": "Cointelegraph",
-    "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
-    "ts": "2026-12-29T02:53:59Z",
-    "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week"
-  },
-  {
-    "assets": [],
-    "id": "ef6329ab78dc625e341dcbde",
-    "lang": "en",
-    "score": 16,
-    "sentiment": "auto:neutral",
-    "snippet": "After a turbulent year for crypto self-custody, experts see a need for stronger hardware wallet security and less reliance on traditional recovery phrases.",
-    "source": "Cointelegraph",
-    "title": "Can crypto self-custody survive the next decade?",
-    "ts": "2026-12-28T22:01:15Z",
-    "url": "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade"
-  },
-  {
-    "assets": [],
-    "id": "3bd398c762d2bbc26d52e5bc",
-    "lang": "en",
-    "score": 16,
-    "sentiment": "auto:neutral",
-    "snippet": "At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted digital banking services.",
-    "source": "Cointelegraph",
-    "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
-    "ts": "2026-12-28T22:01:15Z",
-    "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high"
-  },
-  {
-    "assets": [],
-    "id": "0ee201088d46f7c27d4b3a70",
-    "lang": "en",
-    "score": 16,
-    "sentiment": "auto:neutral",
-    "snippet": "Malicious clones of Bitget Wallet’s AI agent tools were uploaded on Christmas Day, targeting users’ private keys and attempting to redirect crypto transfers.",
-    "source": "Cointelegraph",
-    "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
-    "ts": "2026-12-28T22:00:46Z",
-    "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools"
-  },
-  {
-    "assets": [
-      "ETH"
-    ],
-    "id": "aec1d633a83cf6a1f34b6742",
-    "lang": "en",
-    "score": 16,
-    "sentiment": "auto:negative",
-    "snippet": "The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development.",
-    "source": "Cointelegraph",
-    "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
-    "ts": "2026-12-28T21:52:31Z",
-    "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base"
-  },
-  {
-    "assets": [],
-    "id": "bf501e98664209445c3432f6",
-    "lang": "en",
-    "score": 16,
-    "sentiment": "auto:neutral",
-    "snippet": "Domestic investors could face penalties for trading through unlicensed platforms six months after Vietnam issued its first crypto exchange license.",
-    "source": "Cointelegraph",
-    "title": "Vietnam grants first crypto exchange license to SCEX",
-    "ts": "2026-12-28T21:52:31Z",
-    "url": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex"
-  },
-  {
-    "assets": [],
-    "id": "c23f46ddbb73d53864ecdb02",
-    "lang": "en",
-    "score": 16,
-    "sentiment": "auto:neutral",
-    "snippet": "HMRC expects standard tokenized fund transfers to qualify for existing tax relief, provided ownership changes are reflected in official registers.",
-    "source": "Cointelegraph",
-    "title": "UK clarifies when 0.5% transfer tax applies to tokenized funds",
-    "ts": "2026-12-28T21:52:31Z",
-    "url": "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax"
-  },
-  {
-    "assets": [],
-    "id": "b5e6b89b3b6a17552534fb90",
-    "lang": "en",
-    "score": 16,
-    "sentiment": "auto:neutral",
-    "snippet": "Crypto exchanges could assess how projects protect private keys and whether they are implementing plans to adopt post-quantum cryptography.",
-    "source": "Cointelegraph",
-    "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
-    "ts": "2026-12-28T21:52:28Z",
-    "url": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027"
-  },
-  {
-    "assets": [],
-    "id": "64e0f0dad358c57639ba28b6",
-    "lang": "en",
-    "score": 16,
-    "sentiment": "auto:neutral",
-    "snippet": "The Binance-controlled South Korean exchange also resumed accepting sell orders and plans to restore buy orders in stages following a hacking threat.",
-    "source": "Cointelegraph",
-    "title": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
-    "ts": "2026-12-28T21:52:27Z",
-    "url": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day"
-  },
-  {
-    "assets": [
-      "BTC",
-      "GOLD18"
-    ],
-    "id": "7549d0038d3b90c67e9d0024",
-    "lang": "en",
-    "score": 16,
-    "sentiment": "auto:neutral",
-    "snippet": "Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows.",
-    "source": "Cointelegraph",
-    "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
-    "ts": "2026-12-28T21:51:22Z",
-    "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses"
-  },
-  {
-    "assets": [],
-    "id": "1626e6b2893af739dfe1b042",
-    "lang": "en",
-    "score": 16,
-    "sentiment": "auto:neutral",
-    "snippet": "The malware can mine more than 30 cryptocurrencies and steal login credentials from AI coding tools including Claude Code and Cursor.",
-    "source": "Cointelegraph",
-    "title": "China warns of crypto mining malware targeting AI developers",
-    "ts": "2026-12-28T21:51:22Z",
-    "url": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies"
-  },
-  {
-    "assets": [
-      "ETH"
-    ],
-    "id": "4510810bc35c9a30d1013113",
-    "lang": "en",
-    "score": 16,
-    "sentiment": "auto:positive",
-    "snippet": "The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks.",
-    "source": "Cointelegraph",
-    "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-    "ts": "2026-12-28T21:51:15Z",
-    "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum"
-  },
-  {
     "assets": [],
     "id": "62286eba10f2d6677ebc1af4",
     "lang": "en",
-    "score": 16,
+    "score": 12,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -576,17 +518,82 @@
     "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch"
   },
   {
-    "assets": [
-      "BTC"
-    ],
-    "id": "053272d475e202bead26fce4",
+    "assets": [],
+    "id": "0ee201088d46f7c27d4b3a70",
     "lang": "en",
-    "score": 12,
+    "score": 11,
     "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
-    "ts": "2026-12-28T04:04:25Z",
-    "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs"
+    "snippet": "Malicious clones of Bitget Wallet’s AI agent tools were uploaded on Christmas Day, targeting users’ private keys and attempting to redirect crypto transfers.",
+    "source": "Cointelegraph",
+    "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
+    "ts": "2026-12-28T22:00:46Z",
+    "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools"
+  },
+  {
+    "assets": [
+      "ETH"
+    ],
+    "id": "aec1d633a83cf6a1f34b6742",
+    "lang": "en",
+    "score": 11,
+    "sentiment": "auto:negative",
+    "snippet": "The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development.",
+    "source": "Cointelegraph",
+    "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
+    "ts": "2026-12-28T21:52:31Z",
+    "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base"
+  },
+  {
+    "assets": [],
+    "id": "bf501e98664209445c3432f6",
+    "lang": "en",
+    "score": 11,
+    "sentiment": "auto:neutral",
+    "snippet": "Domestic investors could face penalties for trading through unlicensed platforms six months after Vietnam issued its first crypto exchange license.",
+    "source": "Cointelegraph",
+    "title": "Vietnam grants first crypto exchange license to SCEX",
+    "ts": "2026-12-28T21:52:31Z",
+    "url": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex"
+  },
+  {
+    "assets": [],
+    "id": "b5e6b89b3b6a17552534fb90",
+    "lang": "en",
+    "score": 11,
+    "sentiment": "auto:neutral",
+    "snippet": "Crypto exchanges could assess how projects protect private keys and whether they are implementing plans to adopt post-quantum cryptography.",
+    "source": "Cointelegraph",
+    "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
+    "ts": "2026-12-28T21:52:28Z",
+    "url": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027"
+  },
+  {
+    "assets": [
+      "BTC",
+      "GOLD18"
+    ],
+    "id": "7549d0038d3b90c67e9d0024",
+    "lang": "en",
+    "score": 11,
+    "sentiment": "auto:neutral",
+    "snippet": "Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows.",
+    "source": "Cointelegraph",
+    "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+    "ts": "2026-12-28T21:51:22Z",
+    "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses"
+  },
+  {
+    "assets": [
+      "ETH"
+    ],
+    "id": "4510810bc35c9a30d1013113",
+    "lang": "en",
+    "score": 11,
+    "sentiment": "auto:positive",
+    "snippet": "The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks.",
+    "source": "Cointelegraph",
+    "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+    "ts": "2026-12-28T21:51:15Z",
+    "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum"
   }
 ]
