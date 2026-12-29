@@ -2,43 +2,42 @@
   "auto": true,
   "bullets": [
     {
-      "assets": [],
-      "text": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins",
-      "urls": [
-        "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins"
-      ]
-    },
-    {
-      "assets": [],
-      "text": "U.S. 10-year yield could log its first year-end above 5% since 2001",
-      "urls": [
-        "https://www.coindesk.com/markets/2026/12/29/u-s-10-year-yield-is-on-track-to-end-the-year-above-5-for-the-first-time-since-2001"
-      ]
-    },
-    {
-      "assets": [],
-      "text": "Coinbase hacker began prepping 19 months before attack: BitOK",
-      "urls": [
-        "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack"
-      ]
-    },
-    {
       "assets": [
-        "BTC",
-        "SOL"
+        "BTC"
       ],
-      "text": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
+      "text": "Bitcoin faces $45K downside risk as US Treasury yields climb",
       "urls": [
-        "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks"
+        "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb"
+      ]
+    },
+    {
+      "assets": [],
+      "text": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
+      "urls": [
+        "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers"
+      ]
+    },
+    {
+      "assets": [],
+      "text": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
+      "urls": [
+        "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo"
       ]
     },
     {
       "assets": [
         "BTC"
       ],
-      "text": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
+      "text": "Crypto’s biggest market winners and losers of 2026",
       "urls": [
-        "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft"
+        "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026"
+      ]
+    },
+    {
+      "assets": [],
+      "text": "Putin signs law requiring crypto exchanges to withhold investor taxes",
+      "urls": [
+        "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes"
       ]
     }
   ],

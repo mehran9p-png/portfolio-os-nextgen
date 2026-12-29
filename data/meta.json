@@ -1,8 +1,11 @@
 {
   "feeds": {
     "CoinDesk": {
-      "etag": "W/\"Ptdr2P9j8nNcSf41oSMGdg_Y5xw\"",
+      "etag": "W/\"nFPDEPv3-0bWkPo8jyO2HGGCLd5\"",
       "ids": [
+        "6e947fa7ba03cb100a07febd",
+        "a71f66c2dcfeebe19d51f74f",
+        "57e738c74c05aa539fd7cc59",
         "3350994548ea81b9971a0c12",
         "8bc4f97d7e0f926f8f6c34fc",
         "83c40ffd025ded3ba6f0a148",
@@ -14,18 +17,25 @@
         "9180f81948b99d8ad82cf02b",
         "751e13feadab13bb75682181",
         "84a6696dfb14c4bbf538cd84",
-        "053272d475e202bead26fce4",
-        "a240c953bd6916d63573a2bc",
-        "3fabaaaac2a45a5557e31f1d",
-        "9359f8c7195d96206b81fa05"
+        "053272d475e202bead26fce4"
       ]
     },
     "Cointelegraph": {
       "etag": "",
       "ids": [
+        "c03216d1147fe824e377cedb",
+        "1bc6f2b746e4edc82bd3f0e7",
+        "7d9aae4bd3821dffd1f54f8d",
+        "458fdcffb7b7b6a296418457",
+        "42181ec31142a0355bbba83b",
+        "45671cee98eb78cfe64f829e",
+        "ed28f4a7594bb85c04287e82",
+        "84020e12795392506a2b69f9",
+        "226c1afee7f4095cd4c14799",
+        "9acf177814824e577c9ebb96",
+        "3d27b93ca3228c55abb9481c",
         "4709e60385275c7f655b3b54",
         "1ae6cfb54f4fb74f2001bfee",
-        "458fdcffb7b7b6a296418457",
         "0ee201088d46f7c27d4b3a70",
         "4510810bc35c9a30d1013113",
         "aec1d633a83cf6a1f34b6742",
@@ -42,19 +52,9 @@
         "64e0f0dad358c57639ba28b6",
         "1626e6b2893af739dfe1b042",
         "3bd398c762d2bbc26d52e5bc",
-        "6cb8514023495b91f05684f3",
-        "df9d83a9af644255b7c1eccf",
-        "96a8830d93016553b2288be2",
-        "a22fa8b51db513e7779c159d",
-        "b9a2fd677c5635acad593f34",
-        "5cbc9bda3e08d72787edd6bb",
-        "d8b62516345806da432cf185",
-        "210b6cd965e0b1f4ccd92170",
-        "59536ba130ce9cb161bd635d",
-        "808a5ae5af01c4979c3d6cdd",
-        "dfafcfd0cac81745b3f72cef"
+        "6cb8514023495b91f05684f3"
       ]
     }
   },
-  "updatedAt": "2026-12-29T07:20:16Z"
+  "updatedAt": "2026-12-29T17:22:47Z"
 }
