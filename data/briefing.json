@@ -3,42 +3,44 @@
   "bullets": [
     {
       "assets": [],
-      "text": "Can crypto self-custody survive the next decade?",
+      "text": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins",
       "urls": [
-        "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade"
+        "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins"
       ]
     },
     {
       "assets": [],
-      "text": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
+      "text": "U.S. 10-year yield could log its first year-end above 5% since 2001",
       "urls": [
-        "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high"
+        "https://www.coindesk.com/markets/2026/12/29/u-s-10-year-yield-is-on-track-to-end-the-year-above-5-for-the-first-time-since-2001"
       ]
     },
     {
       "assets": [],
-      "text": "Bitget Wallet denies breach after discovery of fake AI agent tools",
+      "text": "Coinbase hacker began prepping 19 months before attack: BitOK",
       "urls": [
-        "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools"
+        "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack"
       ]
     },
     {
       "assets": [
         "BTC",
-        "ETH"
+        "SOL"
       ],
-      "text": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+      "text": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
       "urls": [
-        "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest"
+        "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks"
       ]
     },
     {
-      "assets": [],
-      "text": "The $10B question: Where is crypto safe after 2026?",
+      "assets": [
+        "BTC"
+      ],
+      "text": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
       "urls": [
-        "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026"
+        "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft"
       ]
     }
   ],
-  "date": "2026-12-28"
+  "date": "2026-12-29"
 }

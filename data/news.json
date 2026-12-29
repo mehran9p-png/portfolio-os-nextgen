@@ -1,9 +1,168 @@
 [
   {
     "assets": [],
-    "id": "ef6329ab78dc625e341dcbde",
+    "id": "3350994548ea81b9971a0c12",
+    "lang": "en",
+    "score": 36,
+    "sentiment": "auto:neutral",
+    "snippet": "",
+    "source": "CoinDesk",
+    "title": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins",
+    "ts": "2026-12-29T07:05:23Z",
+    "url": "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins"
+  },
+  {
+    "assets": [],
+    "id": "8bc4f97d7e0f926f8f6c34fc",
+    "lang": "en",
+    "score": 36,
+    "sentiment": "auto:neutral",
+    "snippet": "",
+    "source": "CoinDesk",
+    "title": "U.S. 10-year yield could log its first year-end above 5% since 2001",
+    "ts": "2026-12-29T06:55:28Z",
+    "url": "https://www.coindesk.com/markets/2026/12/29/u-s-10-year-yield-is-on-track-to-end-the-year-above-5-for-the-first-time-since-2001"
+  },
+  {
+    "assets": [],
+    "id": "4709e60385275c7f655b3b54",
     "lang": "en",
     "score": 35,
+    "sentiment": "auto:neutral",
+    "snippet": "Blockchain analytics firm BitOK estimates the attacker stole $87.6 million from Coinbase using just $409,000 in stablecoins.",
+    "source": "Cointelegraph",
+    "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
+    "ts": "2026-12-29T06:55:13Z",
+    "url": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack"
+  },
+  {
+    "assets": [
+      "BTC",
+      "SOL"
+    ],
+    "id": "83c40ffd025ded3ba6f0a148",
+    "lang": "en",
+    "score": 34,
+    "sentiment": "auto:neutral",
+    "snippet": "",
+    "source": "CoinDesk",
+    "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
+    "ts": "2026-12-29T05:10:02Z",
+    "url": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "8ddb91c9151364a0d5b19a44",
+    "lang": "en",
+    "score": 34,
+    "sentiment": "auto:neutral",
+    "snippet": "",
+    "source": "CoinDesk",
+    "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
+    "ts": "2026-12-29T04:52:00Z",
+    "url": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft"
+  },
+  {
+    "assets": [],
+    "id": "cf9b702c11405366cc7d6853",
+    "lang": "en",
+    "score": 31,
+    "sentiment": "auto:neutral",
+    "snippet": "Nomura plans to continue expanding its digital asset business despite selling Laser Digital, which incurred trading losses in late 2025.",
+    "source": "Cointelegraph",
+    "title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
+    "ts": "2026-12-29T03:06:13Z",
+    "url": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "ba631c409bf6e3aa99c9242f",
+    "lang": "en",
+    "score": 31,
+    "sentiment": "auto:neutral",
+    "snippet": "The US dollar held near a 21-month high, while Bitcoin traders faced potential short liquidations around $49,000 as geopolitical uncertainty weighed on markets.",
+    "source": "Cointelegraph",
+    "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
+    "ts": "2026-12-29T03:04:07Z",
+    "url": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "60ac8869314da94c306ce610",
+    "lang": "en",
+    "score": 31,
+    "sentiment": "auto:neutral",
+    "snippet": "Strategy raised $300 million through common stock sales, using the proceeds to repurchase preferred shares and add $57.4 million to its cash balance.",
+    "source": "Cointelegraph",
+    "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
+    "ts": "2026-12-29T03:02:02Z",
+    "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase"
+  },
+  {
+    "assets": [],
+    "id": "7c5148bf9d03ec04d2d9c31e",
+    "lang": "en",
+    "score": 31,
+    "sentiment": "auto:neutral",
+    "snippet": "eCash urged users who accessed its Cashtab web wallet during a nearly five-hour window on Sunday to move their funds to newly created wallets.",
+    "source": "Cointelegraph",
+    "title": "eCash warns Cashtab breach may have exposed users’ seed phrases",
+    "ts": "2026-12-29T03:00:21Z",
+    "url": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "6cb8514023495b91f05684f3",
+    "lang": "en",
+    "score": 31,
+    "sentiment": "auto:positive",
+    "snippet": "Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.",
+    "source": "Cointelegraph",
+    "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+    "ts": "2026-12-29T02:57:32Z",
+    "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam"
+  },
+  {
+    "assets": [
+      "BTC"
+    ],
+    "id": "25a0948eacd037df17752d6b",
+    "lang": "en",
+    "score": 31,
+    "sentiment": "auto:neutral",
+    "snippet": "Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets.",
+    "source": "Cointelegraph",
+    "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
+    "ts": "2026-12-29T02:53:59Z",
+    "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week"
+  },
+  {
+    "assets": [
+      "ETH"
+    ],
+    "id": "1ae6cfb54f4fb74f2001bfee",
+    "lang": "en",
+    "score": 29,
+    "sentiment": "auto:neutral",
+    "snippet": "Nearly two-thirds of the loans are backed by Kelp DAO’s rsETH, the token at the center of April’s $292 million exploit.",
+    "source": "Cointelegraph",
+    "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+    "ts": "2026-12-29T00:40:58Z",
+    "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind"
+  },
+  {
+    "assets": [],
+    "id": "ef6329ab78dc625e341dcbde",
+    "lang": "en",
+    "score": 26,
     "sentiment": "auto:neutral",
     "snippet": "After a turbulent year for crypto self-custody, experts see a need for stronger hardware wallet security and less reliance on traditional recovery phrases.",
     "source": "Cointelegraph",
@@ -15,7 +174,7 @@
     "assets": [],
     "id": "3bd398c762d2bbc26d52e5bc",
     "lang": "en",
-    "score": 35,
+    "score": 26,
     "sentiment": "auto:neutral",
     "snippet": "At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted digital banking services.",
     "source": "Cointelegraph",
@@ -27,7 +186,7 @@
     "assets": [],
     "id": "0ee201088d46f7c27d4b3a70",
     "lang": "en",
-    "score": 35,
+    "score": 26,
     "sentiment": "auto:neutral",
     "snippet": "Malicious clones of Bitget Wallet’s AI agent tools were uploaded on Christmas Day, targeting users’ private keys and attempting to redirect crypto transfers.",
     "source": "Cointelegraph",
@@ -42,7 +201,7 @@
     ],
     "id": "df9d83a9af644255b7c1eccf",
     "lang": "en",
-    "score": 35,
+    "score": 26,
     "sentiment": "auto:positive",
     "snippet": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum thre",
     "source": "Cointelegraph",
@@ -54,7 +213,7 @@
     "assets": [],
     "id": "96a8830d93016553b2288be2",
     "lang": "en",
-    "score": 35,
+    "score": 26,
     "sentiment": "auto:neutral",
     "snippet": "A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses.",
     "source": "Cointelegraph",
@@ -68,7 +227,7 @@
     ],
     "id": "458fdcffb7b7b6a296418457",
     "lang": "en",
-    "score": 35,
+    "score": 26,
     "sentiment": "auto:neutral",
     "snippet": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
     "source": "Cointelegraph",
@@ -82,7 +241,7 @@
     ],
     "id": "aec1d633a83cf6a1f34b6742",
     "lang": "en",
-    "score": 35,
+    "score": 26,
     "sentiment": "auto:negative",
     "snippet": "The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development.",
     "source": "Cointelegraph",
@@ -94,7 +253,7 @@
     "assets": [],
     "id": "bf501e98664209445c3432f6",
     "lang": "en",
-    "score": 35,
+    "score": 26,
     "sentiment": "auto:neutral",
     "snippet": "Domestic investors could face penalties for trading through unlicensed platforms six months after Vietnam issued its first crypto exchange license.",
     "source": "Cointelegraph",
@@ -106,7 +265,7 @@
     "assets": [],
     "id": "c23f46ddbb73d53864ecdb02",
     "lang": "en",
-    "score": 35,
+    "score": 26,
     "sentiment": "auto:neutral",
     "snippet": "HMRC expects standard tokenized fund transfers to qualify for existing tax relief, provided ownership changes are reflected in official registers.",
     "source": "Cointelegraph",
@@ -115,24 +274,10 @@
     "url": "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax"
   },
   {
-    "assets": [
-      "BTC"
-    ],
-    "id": "6cb8514023495b91f05684f3",
-    "lang": "en",
-    "score": 35,
-    "sentiment": "auto:positive",
-    "snippet": "Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.",
-    "source": "Cointelegraph",
-    "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
-    "ts": "2026-12-28T21:52:29Z",
-    "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam"
-  },
-  {
     "assets": [],
     "id": "b5e6b89b3b6a17552534fb90",
     "lang": "en",
-    "score": 35,
+    "score": 26,
     "sentiment": "auto:neutral",
     "snippet": "Crypto exchanges could assess how projects protect private keys and whether they are implementing plans to adopt post-quantum cryptography.",
     "source": "Cointelegraph",
@@ -144,7 +289,7 @@
     "assets": [],
     "id": "64e0f0dad358c57639ba28b6",
     "lang": "en",
-    "score": 35,
+    "score": 26,
     "sentiment": "auto:neutral",
     "snippet": "The Binance-controlled South Korean exchange also resumed accepting sell orders and plans to restore buy orders in stages following a hacking threat.",
     "source": "Cointelegraph",
@@ -159,7 +304,7 @@
     ],
     "id": "7549d0038d3b90c67e9d0024",
     "lang": "en",
-    "score": 35,
+    "score": 26,
     "sentiment": "auto:neutral",
     "snippet": "Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows.",
     "source": "Cointelegraph",
@@ -171,7 +316,7 @@
     "assets": [],
     "id": "1626e6b2893af739dfe1b042",
     "lang": "en",
-    "score": 35,
+    "score": 26,
     "sentiment": "auto:neutral",
     "snippet": "The malware can mine more than 30 cryptocurrencies and steal login credentials from AI coding tools including Claude Code and Cursor.",
     "source": "Cointelegraph",
@@ -185,7 +330,7 @@
     ],
     "id": "4510810bc35c9a30d1013113",
     "lang": "en",
-    "score": 35,
+    "score": 26,
     "sentiment": "auto:positive",
     "snippet": "The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks.",
     "source": "Cointelegraph",
@@ -195,75 +340,9 @@
   },
   {
     "assets": [],
-    "id": "7c5148bf9d03ec04d2d9c31e",
-    "lang": "en",
-    "score": 35,
-    "sentiment": "auto:neutral",
-    "snippet": "eCash urged users who accessed its Cashtab web wallet during a nearly five-hour window on Sunday to move their funds to newly created wallets.",
-    "source": "Cointelegraph",
-    "title": "eCash warns Cashtab breach may have exposed users’ seed phrases",
-    "ts": "2026-12-28T21:51:15Z",
-    "url": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases"
-  },
-  {
-    "assets": [
-      "BTC"
-    ],
-    "id": "25a0948eacd037df17752d6b",
-    "lang": "en",
-    "score": 35,
-    "sentiment": "auto:neutral",
-    "snippet": "Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets.",
-    "source": "Cointelegraph",
-    "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
-    "ts": "2026-12-28T21:51:15Z",
-    "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week"
-  },
-  {
-    "assets": [
-      "BTC"
-    ],
-    "id": "ba631c409bf6e3aa99c9242f",
-    "lang": "en",
-    "score": 35,
-    "sentiment": "auto:neutral",
-    "snippet": "The US dollar held near a 21-month high, while Bitcoin traders faced potential short liquidations around $49,000 as geopolitical uncertainty weighed on markets.",
-    "source": "Cointelegraph",
-    "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
-    "ts": "2026-12-28T21:43:32Z",
-    "url": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks"
-  },
-  {
-    "assets": [
-      "BTC"
-    ],
-    "id": "60ac8869314da94c306ce610",
-    "lang": "en",
-    "score": 35,
-    "sentiment": "auto:neutral",
-    "snippet": "Strategy raised $300 million through common stock sales, using the proceeds to repurchase preferred shares and add $57.4 million to its cash balance.",
-    "source": "Cointelegraph",
-    "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
-    "ts": "2026-12-28T21:43:32Z",
-    "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase"
-  },
-  {
-    "assets": [],
-    "id": "cf9b702c11405366cc7d6853",
-    "lang": "en",
-    "score": 35,
-    "sentiment": "auto:neutral",
-    "snippet": "Nomura plans to continue expanding its digital asset business despite selling Laser Digital, which incurred trading losses in late 2025.",
-    "source": "Cointelegraph",
-    "title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
-    "ts": "2026-12-28T21:43:32Z",
-    "url": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027"
-  },
-  {
-    "assets": [],
     "id": "62286eba10f2d6677ebc1af4",
     "lang": "en",
-    "score": 34,
+    "score": 26,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -275,7 +354,7 @@
     "assets": [],
     "id": "5cbc9bda3e08d72787edd6bb",
     "lang": "en",
-    "score": 30,
+    "score": 21,
     "sentiment": "auto:neutral",
     "snippet": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
     "source": "Cointelegraph",
@@ -287,7 +366,7 @@
     "assets": [],
     "id": "77ffdf86bfe00b19feaab805",
     "lang": "en",
-    "score": 24,
+    "score": 16,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -301,7 +380,7 @@
     ],
     "id": "2bb23fc0b6349d6bfd82608a",
     "lang": "en",
-    "score": 22,
+    "score": 14,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -316,7 +395,7 @@
     ],
     "id": "7fc5f565544efc5859552c8d",
     "lang": "en",
-    "score": 22,
+    "score": 13,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -328,7 +407,7 @@
     "assets": [],
     "id": "9180f81948b99d8ad82cf02b",
     "lang": "en",
-    "score": 21,
+    "score": 12,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -340,7 +419,7 @@
     "assets": [],
     "id": "751e13feadab13bb75682181",
     "lang": "en",
-    "score": 19,
+    "score": 12,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -354,7 +433,7 @@
     ],
     "id": "84a6696dfb14c4bbf538cd84",
     "lang": "en",
-    "score": 19,
+    "score": 12,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -368,39 +447,13 @@
     ],
     "id": "053272d475e202bead26fce4",
     "lang": "en",
-    "score": 18,
+    "score": 12,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
     "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
     "ts": "2026-12-28T04:04:25Z",
     "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs"
-  },
-  {
-    "assets": [
-      "ETH"
-    ],
-    "id": "210b6cd965e0b1f4ccd92170",
-    "lang": "en",
-    "score": 16,
-    "sentiment": "auto:neutral",
-    "snippet": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
-    "source": "Cointelegraph",
-    "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-    "ts": "2026-12-28T03:07:48Z",
-    "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach"
-  },
-  {
-    "assets": [],
-    "id": "d8b62516345806da432cf185",
-    "lang": "en",
-    "score": 16,
-    "sentiment": "auto:neutral",
-    "snippet": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.",
-    "source": "Cointelegraph",
-    "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
-    "ts": "2026-12-28T03:05:13Z",
-    "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout"
   },
   {
     "assets": [],
@@ -444,17 +497,29 @@
   },
   {
     "assets": [
-      "BTC"
+      "ETH"
     ],
-    "id": "2edbf53892fff3b2d45678ab",
+    "id": "210b6cd965e0b1f4ccd92170",
     "lang": "en",
-    "score": 12,
+    "score": 11,
     "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
-    "ts": "2026-12-26T02:00:00Z",
-    "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life"
+    "snippet": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
+    "source": "Cointelegraph",
+    "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+    "ts": "2026-12-28T03:07:48Z",
+    "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach"
+  },
+  {
+    "assets": [],
+    "id": "d8b62516345806da432cf185",
+    "lang": "en",
+    "score": 11,
+    "sentiment": "auto:neutral",
+    "snippet": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.",
+    "source": "Cointelegraph",
+    "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+    "ts": "2026-12-28T03:05:13Z",
+    "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout"
   },
   {
     "assets": [
