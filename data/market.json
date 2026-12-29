@@ -5842,92 +5842,111 @@
         "fx": "290035.0",
         "usdtIrt": "293371"
       }
+    },
+    {
+      "date": "2026-12-29",
+      "prices": {
+        "AVAX": "5.62",
+        "BNB": "461.62",
+        "BTC": "48990",
+        "EMAMI": "249525000.0",
+        "ETH": "1573.83",
+        "GOLD18": "24933724.5",
+        "POL": "0.055657",
+        "SOL": "59.93",
+        "TON": "0.705805",
+        "TRX": "0.284284",
+        "USDC": "0.999712",
+        "USDT": "0.999198",
+        "fx": "290750.0",
+        "usdtIrt": "295071"
+      }
     }
   ],
   "quotes": {
     "AVAX": {
-      "asOf": "2026-12-28T16:17:31Z",
+      "asOf": "2026-12-29T01:45:00Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "5.55"
+      "value": "5.62"
     },
     "BNB": {
-      "asOf": "2026-12-28T16:17:54Z",
+      "asOf": "2026-12-29T01:44:52Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "458.11"
+      "value": "461.62"
     },
     "BTC": {
-      "asOf": "2026-12-28T16:17:48Z",
+      "asOf": "2026-12-29T01:44:52Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "48433"
+      "value": "48990"
     },
     "EMAMI": {
-      "asOf": "2026-12-28T16:11:48Z",
+      "asOf": "2026-12-29T01:41:48Z",
       "source": "NerkhAra",
       "stale": false,
-      "value": "249590000.0"
+      "value": "249525000.0"
     },
     "ETH": {
-      "asOf": "2026-12-28T16:17:48Z",
+      "asOf": "2026-12-29T01:45:00Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "1538.15"
+      "value": "1573.83"
     },
     "GOLD18": {
-      "asOf": "2026-12-28T16:11:48Z",
+      "asOf": "2026-12-29T01:41:48Z",
       "source": "NerkhAra",
       "stale": false,
-      "value": "24695752.5"
+      "value": "24933724.5"
     },
     "POL": {
-      "asOf": "2026-12-28T16:17:31Z",
+      "asOf": "2026-12-29T01:45:00Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "0.055233"
+      "value": "0.055657"
     },
     "SOL": {
-      "asOf": "2026-12-28T16:17:31Z",
+      "asOf": "2026-12-29T01:45:00Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "58.83"
+      "value": "59.93"
     },
     "TON": {
-      "asOf": "2026-12-28T16:17:48Z",
+      "asOf": "2026-12-29T01:45:00Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "0.695652"
+      "value": "0.705805"
     },
     "TRX": {
-      "asOf": "2026-12-28T16:17:31Z",
+      "asOf": "2026-12-29T01:45:00Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "0.283273"
+      "value": "0.284284"
     },
     "USDC": {
-      "asOf": "2026-12-28T16:17:31Z",
+      "asOf": "2026-12-29T01:44:52Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "0.999671"
+      "value": "0.999712"
     },
     "USDT": {
-      "asOf": "2026-12-28T16:17:48Z",
+      "asOf": "2026-12-29T01:45:00Z",
       "source": "CoinGecko",
       "stale": false,
-      "value": "0.999199"
+      "value": "0.999198"
     },
     "fx": {
-      "asOf": "2026-12-28T16:11:48Z",
+      "asOf": "2026-12-29T01:41:48Z",
       "source": "NerkhAra",
       "stale": false,
-      "value": "290035.0"
+      "value": "290750.0"
     },
     "usdtIrt": {
-      "asOf": "2026-12-28T16:11:48Z",
+      "asOf": "2026-12-29T01:41:48Z",
       "source": "NerkhAra",
       "stale": false,
-      "value": "293371"
+      "value": "295071"
     }
   },
   "sources": {
@@ -5945,7 +5964,7 @@
         "POL"
       ],
       "ok": true,
-      "success": "2026-12-28T16:17:59Z"
+      "success": "2026-12-29T01:45:12Z"
     },
     "NerkhAra": {
       "keys": [
@@ -5955,14 +5974,14 @@
         "EMAMI"
       ],
       "ok": true,
-      "success": "2026-12-28T16:17:59Z"
+      "success": "2026-12-29T01:45:12Z"
     },
     "Nobitex": {
       "keys": [
         "usdtIrt"
       ],
       "ok": true,
-      "success": "2026-12-28T16:17:59Z"
+      "success": "2026-12-29T01:45:12Z"
     },
     "TEDPIX": {
       "keys": [
@@ -8829,5 +8848,5 @@
       "value": "2921.00"
     }
   },
-  "updated": "2026-12-28T16:17:59Z"
+  "updated": "2026-12-29T01:45:12Z"
 }
