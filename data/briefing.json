@@ -3,46 +3,43 @@
   "bullets": [
     {
       "assets": [],
-      "text": "India names CoinSwitch in $5 billion crypto foreign exchange investigation",
+      "text": "New York says new stablecoin regime meets GENIUS Act standards",
       "urls": [
-        "https://www.coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation"
+        "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards"
       ]
     },
     {
       "assets": [
         "BTC"
       ],
-      "text": "Here's how bitcoin and XRP bear markets keep getting deeper",
+      "text": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
       "urls": [
-        "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse"
+        "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals"
+      ]
+    },
+    {
+      "assets": [
+        "BTC"
+      ],
+      "text": "Bitcoin price tests $49K as markets brace for Fed minutes",
+      "urls": [
+        "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes"
       ]
     },
     {
       "assets": [
         "SOL"
       ],
-      "text": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
+      "text": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
       "urls": [
-        "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup"
+        "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds"
       ]
     },
     {
-      "assets": [
-        "BTC",
-        "GOLD18"
-      ],
-      "text": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
+      "assets": [],
+      "text": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
       "urls": [
-        "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7"
-      ]
-    },
-    {
-      "assets": [
-        "BTC"
-      ],
-      "text": "Here’s what happened in crypto today",
-      "urls": [
-        "https://cointelegraph.com/news/what-happened-in-crypto-today"
+        "https://www.coindesk.com/coindesk-indices/2026/12/30/crypto-long-and-short-10-crypto-predictions-for-2027-and-a-report-card-for-2026"
       ]
     }
   ],
