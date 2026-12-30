@@ -2,22 +2,38 @@
   "auto": true,
   "bullets": [
     {
-      "assets": [
-        "ETH",
-        "SOL"
-      ],
-      "text": "21Shares to shutter 9 US crypto ETFs in January",
+      "assets": [],
+      "text": "India names CoinSwitch in $5 billion crypto foreign exchange investigation",
       "urls": [
-        "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january"
+        "https://www.coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation"
       ]
     },
     {
       "assets": [
         "BTC"
       ],
-      "text": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+      "text": "Here's how bitcoin and XRP bear markets keep getting deeper",
       "urls": [
-        "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5"
+        "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse"
+      ]
+    },
+    {
+      "assets": [
+        "SOL"
+      ],
+      "text": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
+      "urls": [
+        "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup"
+      ]
+    },
+    {
+      "assets": [
+        "BTC",
+        "GOLD18"
+      ],
+      "text": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
+      "urls": [
+        "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7"
       ]
     },
     {
@@ -28,23 +44,7 @@
       "urls": [
         "https://cointelegraph.com/news/what-happened-in-crypto-today"
       ]
-    },
-    {
-      "assets": [],
-      "text": "Polygon’s $1T stablecoin year follows shift toward payments",
-      "urls": [
-        "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments"
-      ]
-    },
-    {
-      "assets": [
-        "SOL"
-      ],
-      "text": "Solana lender Save to shut down after exploit, citing AI security risks",
-      "urls": [
-        "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks"
-      ]
     }
   ],
-  "date": "2026-12-29"
+  "date": "2026-12-30"
 }
