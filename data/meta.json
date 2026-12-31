@@ -1,7 +1,7 @@
 {
   "feeds": {
     "CoinDesk": {
-      "etag": "W/\"9icsrSgRuOE4VfAEfEHq-FMUr2u\"",
+      "etag": "W/\"79pCXFakeVMbkMnFc7k4OeZVqVA\"",
       "ids": [
         "16ea6d26c29bb34b43002171",
         "8638064559b6cf88e636d96a",
@@ -23,6 +23,8 @@
     "Cointelegraph": {
       "etag": "",
       "ids": [
+        "5c7bd264bf77851751ffe1f1",
+        "7528be3c4ff0a70776223288",
         "9c1198d3ad9190fe4d834830",
         "458fdcffb7b7b6a296418457",
         "858532d1d74452ab5db527b3",
@@ -50,11 +52,9 @@
         "ef0d8e409455aae4acc3ee12",
         "352c9a5c82c8f6b2f20a45aa",
         "fadefa8b0cdcd71f9fe0feca",
-        "d6ff7e64291750cc9d62308c",
-        "1182f020b778caf1003173ee",
-        "34aea613241dac4145a1ad32"
+        "d6ff7e64291750cc9d62308c"
       ]
     }
   },
-  "updatedAt": "2026-12-31T17:18:53Z"
+  "updatedAt": "2026-12-31T23:42:22Z"
 }

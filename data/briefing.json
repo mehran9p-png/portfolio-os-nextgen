@@ -14,6 +14,24 @@
       "assets": [
         "BTC"
       ],
+      "text": "Here’s what happened in crypto today",
+      "urls": [
+        "https://cointelegraph.com/news/what-happened-in-crypto-today"
+      ]
+    },
+    {
+      "assets": [
+        "BTC"
+      ],
+      "text": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+      "urls": [
+        "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session"
+      ]
+    },
+    {
+      "assets": [
+        "BTC"
+      ],
       "text": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
       "urls": [
         "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes"
@@ -24,22 +42,6 @@
       "text": "Crypto for Advisors: Crypto is about to get boring, and that's a good thing",
       "urls": [
         "https://www.coindesk.com/coindesk-indices/2026/12/31/crypto-for-advisors-crypto-is-about-to-get-boring-and-that-s-a-good-thing"
-      ]
-    },
-    {
-      "assets": [],
-      "text": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
-      "urls": [
-        "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock"
-      ]
-    },
-    {
-      "assets": [
-        "BTC"
-      ],
-      "text": "Bitcoin dev stands by Waystone compromise despite NSA warning",
-      "urls": [
-        "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning"
       ]
     }
   ],
