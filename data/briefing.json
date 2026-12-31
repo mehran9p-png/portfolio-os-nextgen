@@ -2,8 +2,10 @@
   "auto": true,
   "bullets": [
     {
-      "assets": [],
-      "text": "US agencies name cryptographic algorithms at risk from AI advances",
+      "assets": [
+        "ETH"
+      ],
+      "text": "NSA names cryptographic algorithms at risk from AI advances",
       "urls": [
         "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances"
       ]
@@ -18,30 +20,32 @@
       ]
     },
     {
-      "assets": [],
-      "text": "Trump signs law banning war, death bets on US prediction markets: Report",
+      "assets": [
+        "BTC"
+      ],
+      "text": "Bitcoin dev stands by Waystone compromise despite NSA warning",
       "urls": [
-        "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report"
+        "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning"
       ]
     },
     {
       "assets": [
         "BTC"
       ],
-      "text": "Fed officials float larger rate hikes as inflation progress stalls",
+      "text": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
       "urls": [
-        "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls"
+        "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated"
       ]
     },
     {
       "assets": [
         "BTC"
       ],
-      "text": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
+      "text": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
       "urls": [
-        "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal"
+        "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"
       ]
     }
   ],
-  "date": "2026-12-30"
+  "date": "2026-12-31"
 }
