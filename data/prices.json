@@ -1,47 +1,47 @@
 {
   "assets": {
     "BTC": {
-      "asOf": "2027-01-01T06:34:26Z",
-      "priceIrt": "14651721980.000000",
-      "priceUsd": "49354",
+      "asOf": "2027-01-01T19:45:40Z",
+      "priceIrt": "14508758880.000000",
+      "priceUsd": "49104",
       "source": "coingecko",
       "stale": false
     },
     "ETH": {
-      "asOf": "2027-01-01T06:34:26Z",
-      "priceIrt": "475508553.800000",
-      "priceUsd": "1601.74",
+      "asOf": "2027-01-01T19:45:40Z",
+      "priceIrt": "476814712.500000",
+      "priceUsd": "1613.75",
       "source": "coingecko",
       "stale": false
     },
     "SOL": {
-      "asOf": "2027-01-01T06:34:26Z",
-      "priceIrt": "17830012.200000",
-      "priceUsd": "60.06",
+      "asOf": "2027-01-01T19:45:40Z",
+      "priceIrt": "17985258.900000",
+      "priceUsd": "60.87",
       "source": "coingecko",
       "stale": false
     },
     "USDC": {
-      "asOf": "2027-01-01T06:34:26Z",
-      "priceIrt": "296788.657620",
-      "priceUsd": "0.999726",
+      "asOf": "2027-01-01T19:45:40Z",
+      "priceIrt": "295406.769420",
+      "priceUsd": "0.999786",
       "source": "coingecko",
       "stale": false
     },
     "USDT": {
-      "asOf": "2027-01-01T06:34:26Z",
-      "priceIrt": "296585.004800",
-      "priceUsd": "0.99904",
+      "asOf": "2027-01-01T19:45:40Z",
+      "priceIrt": "295242.488100",
+      "priceUsd": "0.99923",
       "source": "coingecko",
       "stale": false
     }
   },
-  "generatedAt": "2027-01-01T06:34:26Z",
+  "generatedAt": "2027-01-01T19:45:40Z",
   "schemaVersion": 2,
   "usdIrt": {
-    "asOf": "2027-01-01T06:31:07Z",
+    "asOf": "2027-01-01T19:31:07Z",
     "source": "NerkhAra",
     "stale": false,
-    "value": "296870.0"
+    "value": "295470.0"
   }
 }
