@@ -1,7 +1,7 @@
 {
   "feeds": {
     "CoinDesk": {
-      "etag": "W/\"79pCXFakeVMbkMnFc7k4OeZVqVA\"",
+      "etag": "W/\"TDxXSXkyuwGHoK101og03_Ikg9I\"",
       "ids": [
         "16ea6d26c29bb34b43002171",
         "8638064559b6cf88e636d96a",
@@ -56,5 +56,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-31T23:42:22Z"
+  "updatedAt": "2027-01-01T07:09:04Z"
 }

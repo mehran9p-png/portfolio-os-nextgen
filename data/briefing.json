@@ -2,6 +2,22 @@
   "auto": true,
   "bullets": [
     {
+      "assets": [],
+      "text": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+      "urls": [
+        "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027"
+      ]
+    },
+    {
+      "assets": [
+        "BTC"
+      ],
+      "text": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+      "urls": [
+        "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session"
+      ]
+    },
+    {
       "assets": [
         "ETH"
       ],
@@ -23,27 +39,11 @@
       "assets": [
         "BTC"
       ],
-      "text": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
-      "urls": [
-        "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session"
-      ]
-    },
-    {
-      "assets": [
-        "BTC"
-      ],
       "text": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
       "urls": [
         "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes"
       ]
-    },
-    {
-      "assets": [],
-      "text": "Crypto for Advisors: Crypto is about to get boring, and that's a good thing",
-      "urls": [
-        "https://www.coindesk.com/coindesk-indices/2026/12/31/crypto-for-advisors-crypto-is-about-to-get-boring-and-that-s-a-good-thing"
-      ]
     }
   ],
-  "date": "2026-12-31"
+  "date": "2027-01-01"
 }
