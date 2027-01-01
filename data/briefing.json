@@ -9,6 +9,13 @@
       ]
     },
     {
+      "assets": [],
+      "text": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
+      "urls": [
+        "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces"
+      ]
+    },
+    {
       "assets": [
         "BTC"
       ],
@@ -18,26 +25,21 @@
       ]
     },
     {
-      "assets": [],
-      "text": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
-      "urls": [
-        "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces"
-      ]
-    },
-    {
-      "assets": [],
-      "text": "10 outrageous forecasts for 2027",
-      "urls": [
-        "https://www.coindesk.com/opinion/2027/01/01/10-outrageous-forecasts-for-2027"
-      ]
-    },
-    {
       "assets": [
         "BTC"
       ],
       "text": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
       "urls": [
         "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales"
+      ]
+    },
+    {
+      "assets": [
+        "BTC"
+      ],
+      "text": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+      "urls": [
+        "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks"
       ]
     }
   ],

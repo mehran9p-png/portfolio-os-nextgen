@@ -3,33 +3,19 @@
     "assets": [],
     "id": "9fbcf22c3a0e7dbf7110239b",
     "lang": "en",
-    "score": 35,
+    "score": 30,
     "sentiment": "auto:neutral",
     "snippet": "Rising interest rates, political setbacks and emerging security threats upended some of the industry’s most optimistic forecasts.",
     "source": "Cointelegraph",
     "title": "Where crypto’s biggest predictions went wrong in 2026",
-    "ts": "2027-01-01T17:29:14Z",
+    "ts": "2027-01-01T17:53:39Z",
     "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026"
-  },
-  {
-    "assets": [
-      "BTC"
-    ],
-    "id": "04d627d6d6939b1287858120",
-    "lang": "en",
-    "score": 35,
-    "sentiment": "auto:neutral",
-    "snippet": "Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging.",
-    "source": "Cointelegraph",
-    "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
-    "ts": "2027-01-01T16:42:30Z",
-    "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry"
   },
   {
     "assets": [],
     "id": "15104979b6f5b3c067ff322e",
     "lang": "en",
-    "score": 35,
+    "score": 29,
     "sentiment": "auto:neutral",
     "snippet": "",
     "source": "CoinDesk",
@@ -38,16 +24,18 @@
     "url": "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces"
   },
   {
-    "assets": [],
-    "id": "4d552e94e4eab547daf09a6d",
+    "assets": [
+      "BTC"
+    ],
+    "id": "04d627d6d6939b1287858120",
     "lang": "en",
-    "score": 35,
+    "score": 28,
     "sentiment": "auto:neutral",
-    "snippet": "",
-    "source": "CoinDesk",
-    "title": "10 outrageous forecasts for 2027",
-    "ts": "2027-01-01T15:46:53Z",
-    "url": "https://www.coindesk.com/opinion/2027/01/01/10-outrageous-forecasts-for-2027"
+    "snippet": "Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging.",
+    "source": "Cointelegraph",
+    "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+    "ts": "2027-01-01T16:42:30Z",
+    "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry"
   },
   {
     "assets": [
@@ -55,7 +43,7 @@
     ],
     "id": "64d45a696bcb5c11262e1f6e",
     "lang": "en",
-    "score": 34,
+    "score": 28,
     "sentiment": "auto:neutral",
     "snippet": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.",
     "source": "Cointelegraph",
@@ -69,7 +57,7 @@
     ],
     "id": "1416bde65a39556b67248c8b",
     "lang": "en",
-    "score": 34,
+    "score": 28,
     "sentiment": "auto:negative",
     "snippet": "Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone.",
     "source": "Cointelegraph",
@@ -81,7 +69,7 @@
     "assets": [],
     "id": "a7bb583fd743a51986277ef2",
     "lang": "en",
-    "score": 34,
+    "score": 28,
     "sentiment": "auto:neutral",
     "snippet": "Relay said no user funds were at risk and that it was working on a fix after identifying the source of the incident.",
     "source": "Cointelegraph",
@@ -90,12 +78,24 @@
     "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit"
   },
   {
+    "assets": [],
+    "id": "4d552e94e4eab547daf09a6d",
+    "lang": "en",
+    "score": 28,
+    "sentiment": "auto:neutral",
+    "snippet": "",
+    "source": "CoinDesk",
+    "title": "10 outrageous forecasts for 2027",
+    "ts": "2027-01-01T15:46:53Z",
+    "url": "https://www.coindesk.com/opinion/2027/01/01/10-outrageous-forecasts-for-2027"
+  },
+  {
     "assets": [
       "BTC"
     ],
     "id": "458fdcffb7b7b6a296418457",
     "lang": "en",
-    "score": 32,
+    "score": 26,
     "sentiment": "auto:neutral",
     "snippet": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
     "source": "Cointelegraph",
@@ -107,7 +107,7 @@
     "assets": [],
     "id": "5c7bd264bf77851751ffe1f1",
     "lang": "en",
-    "score": 19,
+    "score": 13,
     "sentiment": "auto:neutral",
     "snippet": "From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share their priorities for the year ahead.",
     "source": "Cointelegraph",
@@ -121,7 +121,7 @@
     ],
     "id": "7528be3c4ff0a70776223288",
     "lang": "en",
-    "score": 19,
+    "score": 13,
     "sentiment": "auto:negative",
     "snippet": "Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session.",
     "source": "Cointelegraph",
@@ -135,7 +135,7 @@
     ],
     "id": "9c1198d3ad9190fe4d834830",
     "lang": "en",
-    "score": 19,
+    "score": 13,
     "sentiment": "auto:neutral",
     "snippet": "Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof.",
     "source": "Cointelegraph",
