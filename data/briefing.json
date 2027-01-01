@@ -3,45 +3,41 @@
   "bullets": [
     {
       "assets": [],
-      "text": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+      "text": "Where crypto’s biggest predictions went wrong in 2026",
       "urls": [
-        "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027"
+        "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026"
       ]
     },
     {
       "assets": [
         "BTC"
       ],
-      "text": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+      "text": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
       "urls": [
-        "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session"
+        "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry"
       ]
     },
     {
-      "assets": [
-        "ETH"
-      ],
-      "text": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+      "assets": [],
+      "text": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
       "urls": [
-        "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk"
+        "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces"
+      ]
+    },
+    {
+      "assets": [],
+      "text": "10 outrageous forecasts for 2027",
+      "urls": [
+        "https://www.coindesk.com/opinion/2027/01/01/10-outrageous-forecasts-for-2027"
       ]
     },
     {
       "assets": [
         "BTC"
       ],
-      "text": "Here’s what happened in crypto today",
+      "text": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
       "urls": [
-        "https://cointelegraph.com/news/what-happened-in-crypto-today"
-      ]
-    },
-    {
-      "assets": [
-        "BTC"
-      ],
-      "text": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
-      "urls": [
-        "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes"
+        "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales"
       ]
     }
   ],
